@@ -1,0 +1,545 @@
+[
+  {
+    "id": "salt",
+    "name": {
+      "ar": "ملح",
+      "en": "Salt"
+    },
+    "unit": "kg",
+    "icon": "🧂",
+    "category": "pantry",
+    "tags": []
+  },
+  {
+    "id": "pepper",
+    "name": {
+      "ar": "فلفل أسود",
+      "en": "Black pepper"
+    },
+    "unit": "kg",
+    "icon": "🌶️",
+    "category": "pantry",
+    "tags": []
+  },
+  {
+    "id": "oil",
+    "name": {
+      "ar": "زيت طبخ",
+      "en": "Cooking oil"
+    },
+    "unit": "litre",
+    "icon": "🥄",
+    "category": "pantry",
+    "tags": []
+  },
+  {
+    "id": "water",
+    "name": {
+      "ar": "ماء",
+      "en": "Water"
+    },
+    "unit": "litre",
+    "icon": "💧",
+    "category": "pantry",
+    "tags": []
+  },
+  {
+    "id": "chicken",
+    "name": {
+      "ar": "دجاج",
+      "en": "Chicken"
+    },
+    "unit": "kg",
+    "icon": "🍗",
+    "category": "meat",
+    "tags": [
+      "chicken"
+    ]
+  },
+  {
+    "id": "lamb",
+    "name": {
+      "ar": "لحم غنم",
+      "en": "Lamb"
+    },
+    "unit": "kg",
+    "icon": "🥩",
+    "category": "meat",
+    "tags": [
+      "lamb"
+    ]
+  },
+  {
+    "id": "beef",
+    "name": {
+      "ar": "لحم بقر مفروم",
+      "en": "Minced beef"
+    },
+    "unit": "kg",
+    "icon": "🥩",
+    "category": "meat",
+    "tags": [
+      "beef"
+    ]
+  },
+  {
+    "id": "shrimp",
+    "name": {
+      "ar": "روبيان",
+      "en": "Shrimp"
+    },
+    "unit": "kg",
+    "icon": "🦐",
+    "category": "seafood",
+    "tags": [
+      "shellfish"
+    ]
+  },
+  {
+    "id": "tuna",
+    "name": {
+      "ar": "تونة",
+      "en": "Tuna"
+    },
+    "unit": "kg",
+    "icon": "🐟",
+    "category": "seafood",
+    "tags": [
+      "fish"
+    ]
+  },
+  {
+    "id": "egg",
+    "name": {
+      "ar": "بيض",
+      "en": "Egg"
+    },
+    "unit": "piece",
+    "icon": "🥚",
+    "category": "dairy-eggs",
+    "tags": [
+      "eggs"
+    ]
+  },
+  {
+    "id": "cheese",
+    "name": {
+      "ar": "جبنة",
+      "en": "Cheese"
+    },
+    "unit": "kg",
+    "icon": "🧀",
+    "category": "dairy-eggs",
+    "tags": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "labneh",
+    "name": {
+      "ar": "لبنة",
+      "en": "Labneh"
+    },
+    "unit": "kg",
+    "icon": "🥛",
+    "category": "dairy-eggs",
+    "tags": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "milk",
+    "name": {
+      "ar": "حليب",
+      "en": "Milk"
+    },
+    "unit": "litre",
+    "icon": "🥛",
+    "category": "dairy-eggs",
+    "tags": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "rice",
+    "name": {
+      "ar": "أرز",
+      "en": "Rice"
+    },
+    "unit": "kg",
+    "icon": "🍚",
+    "category": "grains-bread",
+    "tags": []
+  },
+  {
+    "id": "flatbread",
+    "name": {
+      "ar": "خبز",
+      "en": "Flatbread"
+    },
+    "unit": "piece",
+    "icon": "🍞",
+    "category": "grains-bread",
+    "tags": [
+      "gluten"
+    ]
+  },
+  {
+    "id": "pasta",
+    "name": {
+      "ar": "معكرونة",
+      "en": "Pasta"
+    },
+    "unit": "kg",
+    "icon": "🍝",
+    "category": "grains-bread",
+    "tags": [
+      "gluten"
+    ]
+  },
+  {
+    "id": "bulgur",
+    "name": {
+      "ar": "برغل",
+      "en": "Bulgur"
+    },
+    "unit": "kg",
+    "icon": "🌾",
+    "category": "grains-bread",
+    "tags": [
+      "gluten"
+    ]
+  },
+  {
+    "id": "lentils",
+    "name": {
+      "ar": "عدس",
+      "en": "Lentils"
+    },
+    "unit": "kg",
+    "icon": "🥣",
+    "category": "legumes",
+    "tags": []
+  },
+  {
+    "id": "chickpeas",
+    "name": {
+      "ar": "حمص",
+      "en": "Chickpeas"
+    },
+    "unit": "kg",
+    "icon": "🥣",
+    "category": "legumes",
+    "tags": []
+  },
+  {
+    "id": "fava-beans",
+    "name": {
+      "ar": "فول",
+      "en": "Fava beans"
+    },
+    "unit": "kg",
+    "icon": "🥣",
+    "category": "legumes",
+    "tags": []
+  },
+  {
+    "id": "almonds",
+    "name": {
+      "ar": "لوز",
+      "en": "Almonds"
+    },
+    "unit": "kg",
+    "icon": "🌰",
+    "category": "nuts-seeds",
+    "tags": [
+      "nuts"
+    ]
+  },
+  {
+    "id": "peanuts",
+    "name": {
+      "ar": "فول سوداني",
+      "en": "Peanuts"
+    },
+    "unit": "kg",
+    "icon": "🥜",
+    "category": "nuts-seeds",
+    "tags": [
+      "peanuts"
+    ]
+  },
+  {
+    "id": "zaatar",
+    "name": {
+      "ar": "زعتر",
+      "en": "Zaatar"
+    },
+    "unit": "kg",
+    "icon": "🌿",
+    "category": "spices-sauces",
+    "tags": [
+      "sesame"
+    ]
+  },
+  {
+    "id": "onion",
+    "name": {
+      "ar": "بصل",
+      "en": "Onion"
+    },
+    "unit": "kg",
+    "icon": "🧅",
+    "category": "vegetables",
+    "tags": [
+      "onion"
+    ]
+  },
+  {
+    "id": "tomato",
+    "name": {
+      "ar": "طماطم",
+      "en": "Tomato"
+    },
+    "unit": "kg",
+    "icon": "🍅",
+    "category": "vegetables",
+    "tags": []
+  },
+  {
+    "id": "cucumber",
+    "name": {
+      "ar": "خيار",
+      "en": "Cucumber"
+    },
+    "unit": "kg",
+    "icon": "🥒",
+    "category": "vegetables",
+    "tags": []
+  },
+  {
+    "id": "lettuce",
+    "name": {
+      "ar": "خس",
+      "en": "Lettuce"
+    },
+    "unit": "kg",
+    "icon": "🥬",
+    "category": "vegetables",
+    "tags": []
+  },
+  {
+    "id": "carrot",
+    "name": {
+      "ar": "جزر",
+      "en": "Carrot"
+    },
+    "unit": "kg",
+    "icon": "🥕",
+    "category": "vegetables",
+    "tags": []
+  },
+  {
+    "id": "eggplant",
+    "name": {
+      "ar": "باذنجان",
+      "en": "Eggplant"
+    },
+    "unit": "kg",
+    "icon": "🍆",
+    "category": "vegetables",
+    "tags": []
+  },
+  {
+    "id": "okra",
+    "name": {
+      "ar": "بامية",
+      "en": "Okra"
+    },
+    "unit": "kg",
+    "icon": "🥒",
+    "category": "vegetables",
+    "tags": []
+  },
+  {
+    "id": "bell-pepper",
+    "name": {
+      "ar": "فلفل رومي",
+      "en": "Bell pepper"
+    },
+    "unit": "kg",
+    "icon": "🌶️",
+    "category": "vegetables",
+    "tags": []
+  },
+  {
+    "id": "garlic",
+    "name": {
+      "ar": "ثوم",
+      "en": "Garlic"
+    },
+    "unit": "kg",
+    "icon": "🧄",
+    "category": "vegetables",
+    "tags": []
+  },
+  {
+    "id": "parsley",
+    "name": {
+      "ar": "بقدونس",
+      "en": "Parsley"
+    },
+    "unit": "kg",
+    "icon": "🌿",
+    "category": "vegetables",
+    "tags": []
+  },
+  {
+    "id": "lemon",
+    "name": {
+      "ar": "ليمون",
+      "en": "Lemon"
+    },
+    "unit": "kg",
+    "icon": "🍋",
+    "category": "fruit",
+    "tags": []
+  },
+  {
+    "id": "dates",
+    "name": {
+      "ar": "تمر",
+      "en": "Dates"
+    },
+    "unit": "kg",
+    "icon": "🌴",
+    "category": "fruit",
+    "tags": []
+  },
+  {
+    "id": "wheat",
+    "name": {
+      "ar": "قمح مجروش",
+      "en": "Cracked wheat"
+    },
+    "unit": "kg",
+    "icon": "🌾",
+    "category": "grains-bread",
+    "tags": [
+      "gluten"
+    ]
+  },
+  {
+    "id": "potato",
+    "name": {
+      "ar": "بطاطس",
+      "en": "Potato"
+    },
+    "unit": "kg",
+    "icon": "🥔",
+    "category": "vegetables",
+    "tags": []
+  },
+  {
+    "id": "yogurt",
+    "name": {
+      "ar": "زبادي",
+      "en": "Yogurt"
+    },
+    "unit": "kg",
+    "icon": "🥛",
+    "category": "dairy-eggs",
+    "tags": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "tahini",
+    "name": {
+      "ar": "طحينة",
+      "en": "Tahini"
+    },
+    "unit": "kg",
+    "icon": "🥣",
+    "category": "spices-sauces",
+    "tags": [
+      "sesame"
+    ]
+  },
+  {
+    "id": "white-fish",
+    "name": {
+      "ar": "فيليه سمك أبيض",
+      "en": "White fish fillet"
+    },
+    "unit": "kg",
+    "icon": "🐟",
+    "category": "seafood",
+    "tags": [
+      "fish"
+    ]
+  },
+  {
+    "id": "burger-bun",
+    "name": {
+      "ar": "خبز برجر",
+      "en": "Burger bun"
+    },
+    "unit": "piece",
+    "icon": "🍞",
+    "category": "grains-bread",
+    "tags": [
+      "gluten"
+    ]
+  },
+  {
+    "id": "oats",
+    "name": {
+      "ar": "شوفان",
+      "en": "Oats"
+    },
+    "unit": "kg",
+    "icon": "🥣",
+    "category": "grains-bread",
+    "tags": [
+      "gluten"
+    ]
+  },
+  {
+    "id": "peanut-butter",
+    "name": {
+      "ar": "زبدة فول سوداني",
+      "en": "Peanut butter"
+    },
+    "unit": "kg",
+    "icon": "🥜",
+    "category": "nuts-seeds",
+    "tags": [
+      "peanuts"
+    ]
+  },
+  {
+    "id": "banana",
+    "name": {
+      "ar": "موز",
+      "en": "Banana"
+    },
+    "unit": "kg",
+    "icon": "🍌",
+    "category": "fruit",
+    "tags": []
+  },
+  {
+    "id": "sambousek-pastry",
+    "name": {
+      "ar": "عجينة سمبوسة",
+      "en": "Sambousek pastry sheet"
+    },
+    "unit": "piece",
+    "icon": "🥟",
+    "category": "grains-bread",
+    "tags": [
+      "gluten"
+    ]
+  }
+]

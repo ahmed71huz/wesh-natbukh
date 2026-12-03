@@ -1,0 +1,7 @@
+[
+  { "id": "airFryer", "name": { "ar": "قلاية هوائية", "en": "Air fryer" }, "icon": "svg:air-fryer" },
+  { "id": "oven", "name": { "ar": "فرن", "en": "Oven" }, "icon": "svg:oven" },
+  { "id": "microwave", "name": { "ar": "ميكروويف", "en": "Microwave" }, "icon": "svg:microwave" },
+  { "id": "pot", "name": { "ar": "قدر", "en": "Pot" }, "icon": "svg:pot" },
+  { "id": "pan", "name": { "ar": "مقلاة", "en": "Pan" }, "icon": "svg:pan" }
+]

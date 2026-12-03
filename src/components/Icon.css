@@ -1,0 +1,45 @@
+/*
+ * FILE: src/components/Icon.css
+ * PURPOSE: The fixed-size box every icon is drawn in, plus the look of our own UI glyphs (back, plus, minus, check).
+ * USED BY: Icon.tsx, UiIcons.tsx (imported there).
+ *
+ * WHY A FIXED BOX: different phones draw emoji with different font metrics. A box with a fixed width,
+ * height and line-height means no emoji can ever make the page layout move (no layout shift).
+ */
+
+.icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  inline-size: var(--icon-size);
+  block-size: var(--icon-size);
+  font-size: calc(var(--icon-size) * 0.8);
+  line-height: 1;
+  overflow: hidden;
+  font-family: 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', system-ui, sans-serif;
+  user-select: none;
+}
+
+/* An inline SVG glyph fills the box and takes the text colour. */
+.icon > svg {
+  inline-size: 100%;
+  block-size: 100%;
+  color: var(--color-text);
+}
+
+/* Our own UI glyphs (not data icons): they follow the text colour of their parent. */
+.ui-icon {
+  display: block;
+  flex: none;
+  fill: none;
+  stroke: currentcolor;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* The back arrow is drawn for left-to-right; in Arabic (right-to-left) it must point the other way. */
+[dir='rtl'] .icon-flip-rtl {
+  transform: scaleX(-1);
+}

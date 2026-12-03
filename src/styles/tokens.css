@@ -1,0 +1,67 @@
+/*
+ * FILE: src/styles/tokens.css
+ * PURPOSE: The design tokens: every colour, spacing, size and timing value used by the app, as CSS custom properties.
+ * USED BY: imported once by src/main.tsx; every other .css file reads these with var(--name).
+ *
+ * BEGINNER NOTES
+ * - A CSS custom property (variable) is declared as `--name: value;` and used as `var(--name)`.
+ * - Colours live ONLY here. A component's CSS never contains a raw colour like #0F766E, so changing the
+ *   look of the whole app means editing this one file.
+ * - Sizes use rem (1rem = 16px by default) so text and spacing follow the user's own font-size setting.
+ */
+
+:root {
+  /* ---- Colours (contrast checked against the page background) ---- */
+  --color-bg: #fff8f0; /* page background: warm cream */
+  --color-surface: #ffffff; /* cards and header */
+  --color-text: #1f2933; /* body text, about 14:1 on the page */
+  --color-text-muted: #52606d; /* secondary text, about 6:1 */
+  --color-primary: #0f766e; /* buttons and selected border; white text on it is 5.5:1 */
+  --color-primary-strong: #115e59; /* pressed / hover */
+  --color-on-primary: #ffffff; /* text and icons drawn on top of --color-primary */
+  --color-selected-bg: #e3f3f0; /* tint of a selected card */
+  --color-accent-text: #92400e; /* cost figures, about 7:1 on white */
+  --color-danger-text: #b42318; /* notices that block the user */
+  --color-notice-bg: #fef3c7; /* allergy notice background (its text uses --color-text) */
+  --color-border: #cbd2d9; /* borders and dividers ONLY, never text */
+  --color-focus: #1d4ed8; /* keyboard focus ring */
+  --color-disabled-bg: #e4e7eb; /* a disabled button's fill */
+  --color-disabled-text: #52606d; /* a disabled button's text */
+  --color-shadow: rgb(31 41 51 / 12%); /* soft card shadow */
+
+  /* ---- Spacing scale (4, 8, 12, 16, 20, 24, 32, 48 px) ---- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-7: 2rem;
+  --space-8: 3rem;
+
+  /* ---- Shape ---- */
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+  --border-width: 2px; /* selectable things keep this width in every state (no layout shift) */
+
+  /* ---- Sizes ---- */
+  --tap-min: 48px; /* minimum width and height of every control (44px is the accessibility floor) */
+  --choice-min: 88px; /* minimum height of a ChoiceButton */
+  --container-max: 36rem; /* the centred content column */
+  --header-h: 56px; /* fixed header height */
+
+  /* ---- Typography ---- */
+  /* System fonts only: no download, so no layout jump when a font "swaps in". */
+  --font-family: system-ui, -apple-system, 'Segoe UI', Tahoma, 'Noto Naskh Arabic', 'Noto Sans Arabic', Arial, sans-serif;
+  --font-size-base: 1.0625rem; /* 17px */
+  --font-size-h1: 1.5rem;
+  --font-size-h2: 1.25rem;
+  --font-size-small: 0.875rem; /* 14px: the smallest text allowed */
+  --line-height-base: 1.5;
+  --line-height-ar: 1.7; /* Arabic needs a little more room */
+
+  /* ---- Motion: only transform and opacity change, quickly ---- */
+  --duration: 150ms;
+  --ease: ease-out;
+}

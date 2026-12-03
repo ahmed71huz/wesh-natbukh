@@ -1,0 +1,13 @@
+/*
+ * FILE: src/screens/AllergiesScreen.css
+ * PURPOSE: Space between the allergy notice and the grid, and the card height for this screen.
+ * USED BY: AllergiesScreen.tsx
+ */
+
+.allergies__notice {
+  margin-block-end: var(--space-4);
+}
+
+.screen[data-testid='screen-allergies'] .choice-button {
+  min-block-size: var(--choice-min);
+}

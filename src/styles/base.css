@@ -1,0 +1,151 @@
+/*
+ * FILE: src/styles/base.css
+ * PURPOSE: Base styles for the whole page: reset, html/body, the centred .app-container, the keyboard focus ring,
+ *          reduced-motion rules, .visually-hidden, and the small LoadingBlock / ErrorBoundary looks.
+ * USED BY: imported once by src/main.tsx (after tokens.css).
+ *
+ * BEGINNER NOTES
+ * - Only LOGICAL properties are used (margin-inline, padding-block, inline-size...). "inline" is the reading
+ *   direction (right-to-left in Arabic) and "block" is top-to-bottom, so the same CSS works in both languages.
+ * - Nothing here is imported from the internet (no web fonts): the Content-Security-Policy would block it.
+ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  /* Stops phones from enlarging text on their own when the screen turns. */
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  line-height: var(--line-height-base);
+}
+
+/* Arabic gets taller lines so the marks above and below letters never collide. */
+html[lang='ar'] {
+  line-height: var(--line-height-ar);
+}
+
+body {
+  margin: 0;
+  min-block-size: 100vh;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-family);
+  font-size: var(--font-size-base);
+  /* Prevents one wide element from creating a sideways scrollbar. */
+  overflow-x: clip;
+}
+
+/* Form controls do not inherit the font by default; make them match the page. */
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-block: 0;
+}
+
+/* The centred column that holds the app content. */
+.app-container {
+  max-inline-size: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--space-4);
+}
+
+/* Keyboard focus ring: never removed, always visible (3px, offset 2px). */
+:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+/* The screen heading is focused by code after a route change; a ring on it would look odd on touch screens. */
+#screen-heading:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* Text that screen readers read but sighted users do not see. */
+.visually-hidden {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* People who ask their device for less motion get (almost) no animation. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ---- LoadingBlock: a placeholder that keeps its height so nothing jumps when content arrives ---- */
+.loading-block {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-block-size: var(--loading-min-h, 12rem);
+  color: var(--color-text-muted);
+  background: var(--color-surface);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-lg);
+}
+
+/* ---- ErrorBoundary fallback: friendly message + Reload button ---- */
+.error-fallback {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-7) var(--space-4);
+  text-align: center;
+}
+
+/* Shared look of the main (primary) buttons: Next, Reload, Start. */
+.btn-primary {
+  min-block-size: var(--tap-min);
+  min-inline-size: var(--tap-min);
+  padding-inline: var(--space-6);
+  border: var(--border-width) solid var(--color-primary);
+  border-radius: var(--radius-md);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform var(--duration) var(--ease);
+}
+
+.btn-primary:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+@media (hover: hover) {
+  .btn-primary:hover:not(:disabled) {
+    background: var(--color-primary-strong);
+    border-color: var(--color-primary-strong);
+  }
+}
+
+.btn-primary:disabled {
+  cursor: not-allowed;
+  background: var(--color-disabled-bg);
+  border-color: var(--color-disabled-bg);
+  color: var(--color-disabled-text);
+}

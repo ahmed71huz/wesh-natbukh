@@ -1,0 +1,125 @@
+/*
+ * FILE: src/screens/RecipeDetailScreen.css
+ * PURPOSE: Looks of the recipe detail screen: facts, buy/have rows, total, steps.
+ * USED BY: RecipeDetailScreen.tsx
+ *
+ * BEGINNER NOTES
+ * - Only logical properties (inline-/block-/margin-inline) so the page mirrors itself in Arabic.
+ * - Colours, spacing and sizes come from tokens.css. Rows reserve a minimum height so icons or emoji fonts
+ *   cannot make the list jump.
+ */
+
+.recipe-detail {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.recipe-detail__facts {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.recipe-detail__fact {
+  margin: 0;
+  min-block-size: var(--line-height-base);
+  color: var(--color-text-muted);
+}
+
+.recipe-detail__section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.recipe-detail__heading {
+  margin: 0;
+  font-size: var(--font-size-h2);
+}
+
+.recipe-detail__empty {
+  margin: 0;
+  color: var(--color-text-muted);
+}
+
+.recipe-detail__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.recipe-detail__row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-block-size: var(--tap-min);
+  padding: var(--space-2) var(--space-3);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+/* The name takes the free space and wraps when long, pushing quantity and price to the end. */
+.recipe-detail__name {
+  flex: 1;
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+
+.recipe-detail__qty,
+.recipe-detail__cost {
+  flex: none;
+  font-variant-numeric: tabular-nums;
+}
+
+.recipe-detail__cost {
+  font-weight: 700;
+  color: var(--color-accent-text);
+}
+
+.recipe-detail__badge {
+  flex: none;
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-pill);
+  background: var(--color-selected-bg);
+  color: var(--color-accent-text);
+  font-size: var(--font-size-small);
+}
+
+.recipe-detail__total {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  min-block-size: var(--tap-min);
+  margin: 0;
+  padding: var(--space-2) var(--space-3);
+  border: var(--border-width) solid var(--color-primary);
+  border-radius: var(--radius-md);
+  background: var(--color-selected-bg);
+  font-variant-numeric: tabular-nums;
+}
+
+.recipe-detail__steps {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin: 0;
+  padding-inline-start: var(--space-6);
+  line-height: var(--line-height-base);
+}
+
+.recipe-detail__missing {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-block-size: calc(var(--tap-min) * 2);
+}
+
+.recipe-detail__back {
+  min-block-size: var(--tap-min);
+}

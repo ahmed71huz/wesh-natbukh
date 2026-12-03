@@ -1,0 +1,16 @@
+node_modules
+dist
+dist-*
+.tmp
+test-results
+playwright-report
+coverage
+.env*
+!.env.example
+*.log
+
+# Private notes and price sheets: they stay on this computer only
+PROJECT_STATE.md
+TASKS.md
+BRIEF.md
+*.csv

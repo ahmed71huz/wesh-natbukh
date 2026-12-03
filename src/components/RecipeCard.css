@@ -1,0 +1,84 @@
+/*
+ * FILE: src/components/RecipeCard.css
+ * PURPOSE: Look of one result card: icon on the start side, text next to it, fixed minimum height.
+ * USED BY: RecipeCard.tsx.
+ *
+ * BEGINNER NOTES
+ * - Logical properties only, so the card mirrors itself in Arabic (right-to-left).
+ * - min-block-size reserves room for every line (name up to 2 lines, meals, cost, badge), so cards do not change
+ *   size when text differs between recipes.
+ */
+
+.recipe-card {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+  min-block-size: 9.5rem;
+  padding: var(--space-4);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: 0 1px 3px var(--color-shadow);
+  color: var(--color-text);
+  text-decoration: none;
+  transition: transform var(--duration) var(--ease);
+}
+
+.recipe-card:active {
+  transform: scale(0.99);
+}
+
+@media (hover: hover) {
+  .recipe-card:hover {
+    border-color: var(--color-primary);
+  }
+}
+
+.recipe-card__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: var(--space-1);
+  min-inline-size: 0; /* lets long words wrap instead of widening the card */
+}
+
+/* Name: at most 2 lines, and always room for 2 lines. */
+.recipe-card__name {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+  min-block-size: 2lh;
+  font-size: var(--font-size-h2);
+  font-weight: 600;
+}
+
+.recipe-card__meals {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-small);
+}
+
+.recipe-card__cost-line {
+  display: flex;
+  flex-direction: column;
+}
+
+.recipe-card__cost-label {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-small);
+}
+
+.recipe-card__cost {
+  color: var(--color-accent-text);
+  font-size: var(--font-size-h2);
+  font-weight: 600;
+}
+
+/* Reserved line for "You have everything" (empty text still keeps one line of height). */
+.recipe-card__badge {
+  min-block-size: 1lh;
+  color: var(--color-primary);
+  font-size: var(--font-size-small);
+  font-weight: 600;
+}

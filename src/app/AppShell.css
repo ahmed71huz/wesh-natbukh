@@ -1,0 +1,62 @@
+/*
+ * FILE: src/app/AppShell.css
+ * PURPOSE: Looks of the app frame: the fixed-height header (back slot + step text) and the main area.
+ * USED BY: AppShell.tsx
+ * Only logical properties are used, so the layout mirrors by itself in Arabic (right-to-left).
+ */
+
+.app-shell {
+  min-block-size: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-header {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 10;
+  block-size: var(--header-h);
+  background: var(--color-surface);
+  border-block-end: 1px solid var(--color-border);
+}
+
+.app-header__inner {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  block-size: 100%;
+}
+
+/* Reserved slot: same width whether or not the back button is inside. */
+.app-header__back {
+  flex: none;
+  inline-size: var(--tap-min);
+  block-size: var(--tap-min);
+}
+
+.app-header__back-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: var(--tap-min);
+  block-size: var(--tap-min);
+  padding: 0;
+  background: transparent;
+  border: 0;
+  border-radius: var(--radius-pill);
+  color: var(--color-text);
+  cursor: pointer;
+}
+
+.app-header__step {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-small);
+  /* Reserved line height so an empty step text does not change the header. */
+  min-block-size: 1.5rem;
+}
+
+.app-main {
+  flex: 1;
+  inline-size: 100%;
+}

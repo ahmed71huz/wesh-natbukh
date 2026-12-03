@@ -1,0 +1,35 @@
+/*
+ * FILE: src/screens/IngredientsScreen.css
+ * PURPOSE: Spacing for the category groups and the "N selected" line, and 4 columns on wider screens.
+ * USED BY: IngredientsScreen.tsx
+ */
+
+/* One line of text, height reserved so the number changing never moves the grid. */
+.ingredients__count {
+  min-block-size: 1.5rem;
+  margin-block-end: var(--space-3);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-small);
+  line-height: 1.5rem;
+}
+
+.ingredients__group {
+  margin-block-end: var(--space-5);
+}
+
+.ingredients__heading {
+  margin-block: 0 var(--space-3);
+  font-size: var(--font-size-h2);
+}
+
+/* Cards can be a little shorter here because there are many of them. */
+.ingredients__group .choice-button {
+  min-block-size: var(--choice-min);
+}
+
+/* ChoiceGrid gives 3 columns; from 30rem wide the group gets 4. */
+@media (min-width: 30rem) {
+  .ingredients__group .choice-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}

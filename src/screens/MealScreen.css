@@ -1,0 +1,10 @@
+/*
+ * FILE: src/screens/MealScreen.css
+ * PURPOSE: The Meal screen needs no styling of its own: ChoiceGrid and ChoiceButton draw the 2x2 cards and
+ *          ScreenLayout draws the title and bottom bar. This file only keeps the cards from growing too tall.
+ * USED BY: MealScreen.tsx
+ */
+
+.screen[data-testid='screen-meal'] .choice-button {
+  min-block-size: var(--choice-min);
+}

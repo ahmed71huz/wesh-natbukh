@@ -1,0 +1,9 @@
+/*
+ * FILE: src/screens/EquipmentScreen.css
+ * PURPOSE: ChoiceGrid and ChoiceButton draw the cards; this file only sets the card height for this screen.
+ * USED BY: EquipmentScreen.tsx
+ */
+
+.screen[data-testid='screen-equipment'] .choice-button {
+  min-block-size: var(--choice-min);
+}

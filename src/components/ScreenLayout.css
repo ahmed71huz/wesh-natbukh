@@ -1,0 +1,55 @@
+/*
+ * FILE: src/components/ScreenLayout.css
+ * PURPOSE: Looks of the screen frame: title, subtitle, content spacing and the sticky bottom bar.
+ * USED BY: ScreenLayout.tsx
+ */
+
+.screen {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding-block: var(--space-5) var(--space-4);
+}
+
+.screen__title {
+  font-size: var(--font-size-h1);
+  line-height: 1.3;
+  font-weight: 700;
+}
+
+.screen__subtitle {
+  color: var(--color-text-muted);
+}
+
+.screen__content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+/* Sticks to the bottom of the screen while the content scrolls, so Next is always reachable. */
+.screen__bar {
+  position: sticky;
+  inset-block-end: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  margin-inline: calc(var(--space-4) * -1);
+  padding: var(--space-2) var(--space-4) var(--space-3);
+  background: var(--color-bg);
+  border-block-start: 1px solid var(--color-border);
+}
+
+/* Reserved height (one line) even when empty, so the button never moves. */
+.screen__hint {
+  min-block-size: 1.5lh;
+  font-size: var(--font-size-small);
+  color: var(--color-text-muted);
+  text-align: center;
+}
+
+.screen__next {
+  inline-size: 100%;
+  min-block-size: 56px;
+  font-size: var(--font-size-base);
+}

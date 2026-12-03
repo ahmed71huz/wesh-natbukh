@@ -1,0 +1,65 @@
+/*
+ * FILE: src/screens/ResultsScreen.css
+ * PURPOSE: Layout of the Results screen: the card list, the small notes under it, and the empty state.
+ * USED BY: ResultsScreen.tsx.
+ *
+ * BEGINNER NOTES
+ * - Logical properties only (margin-block, padding-inline, text-align: start) so it works in both languages.
+ * - The list area keeps a minimum height so the page does not jump between loading and loaded.
+ */
+
+.results {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  min-block-size: 24rem;
+}
+
+.results__count {
+  color: var(--color-text-muted);
+  font-weight: 600;
+}
+
+/* Remove the default bullet list look. */
+.results__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.results__item {
+  margin: 0;
+}
+
+.results__meta {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-small);
+}
+
+/* ---- Empty state ---- */
+.results__empty {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding: var(--space-6) var(--space-4);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  text-align: start;
+}
+
+.results__empty-title {
+  font-size: var(--font-size-h2);
+}
+
+.results__empty-text {
+  color: var(--color-text-muted);
+}
+
+.results__change {
+  align-self: stretch;
+}

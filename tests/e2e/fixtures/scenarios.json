@@ -1,0 +1,251 @@
+{
+  "_note": "Pinned literals. Computed once with tests/e2e/helpers/expected.ts (independent of src/logic), reviewed by hand against src/data/json, then frozen. If the data changes on purpose, recompute, review and re-pin.",
+  "seeds": {
+    "lunch-basic": {
+      "choices": {
+        "meals": [
+          "lunch"
+        ],
+        "adults": 2,
+        "children": 0,
+        "onHand": [],
+        "equipment": [
+          "pot",
+          "pan"
+        ],
+        "excluded": [],
+        "budget": 100,
+        "lang": "ar"
+      },
+      "expected": [
+        "chicken-shawarma-wrap",
+        "tuna-sandwich",
+        "lentil-soup",
+        "saleeg",
+        "tabbouleh",
+        "fattoush",
+        "vegetable-soup",
+        "harees",
+        "cucumber-yogurt-salad",
+        "mujaddara",
+        "tuna-salad",
+        "pasta-red-sauce",
+        "eggplant-stew",
+        "chicken-kabsa",
+        "shrimp-rice",
+        "okra-stew"
+      ]
+    },
+    "light-meals": {
+      "choices": {
+        "meals": [
+          "breakfast",
+          "snack"
+        ],
+        "adults": 1,
+        "children": 0,
+        "onHand": [],
+        "equipment": [],
+        "excluded": [
+          "gluten",
+          "eggs"
+        ],
+        "budget": 50,
+        "lang": "ar"
+      },
+      "expected": [
+        "dates-peanut-milk",
+        "hummus",
+        "cucumber-yogurt-salad"
+      ]
+    },
+    "family-allergy": {
+      "choices": {
+        "meals": [
+          "breakfast",
+          "lunch",
+          "dinner",
+          "snack"
+        ],
+        "adults": 2,
+        "children": 2,
+        "onHand": [],
+        "equipment": [
+          "airFryer",
+          "oven",
+          "microwave",
+          "pot",
+          "pan"
+        ],
+        "excluded": [
+          "dairy",
+          "nuts"
+        ],
+        "budget": 300,
+        "lang": "ar"
+      },
+      "expected": [
+        "peanut-butter-banana-toast",
+        "hummus",
+        "falafel-airfryer",
+        "chicken-shawarma-wrap",
+        "tuna-sandwich",
+        "lentil-soup",
+        "tabbouleh",
+        "fattoush",
+        "foul-medames",
+        "chicken-tray-oven",
+        "harees",
+        "fish-airfryer",
+        "shakshuka",
+        "shrimp-garlic-pan",
+        "tuna-salad",
+        "kofta-oven",
+        "eggplant-stew",
+        "shrimp-rice",
+        "okra-stew",
+        "lamb-mandi-oven"
+      ]
+    },
+    "empty": {
+      "choices": {
+        "meals": [
+          "breakfast",
+          "lunch",
+          "dinner",
+          "snack"
+        ],
+        "adults": 6,
+        "children": 0,
+        "onHand": [],
+        "equipment": [],
+        "excluded": [],
+        "budget": 20,
+        "lang": "ar"
+      },
+      "expected": []
+    }
+  },
+  "ui": {
+    "ui-family-onhand": {
+      "choices": {
+        "meals": [
+          "lunch",
+          "dinner"
+        ],
+        "adults": 3,
+        "children": 1,
+        "onHand": [
+          "rice",
+          "chicken",
+          "onion",
+          "tomato"
+        ],
+        "equipment": [
+          "pot"
+        ],
+        "excluded": [],
+        "budget": 60,
+        "lang": "ar"
+      },
+      "expected": [
+        "saleeg",
+        "chicken-kabsa",
+        "tabbouleh",
+        "lentil-soup",
+        "fattoush",
+        "vegetable-soup",
+        "tuna-sandwich",
+        "cucumber-yogurt-salad",
+        "eggplant-stew",
+        "harees",
+        "pasta-red-sauce",
+        "tuna-salad",
+        "shrimp-rice",
+        "okra-stew"
+      ]
+    },
+    "ui-oven-no-peanuts": {
+      "choices": {
+        "meals": [
+          "dinner"
+        ],
+        "adults": 2,
+        "children": 2,
+        "onHand": [
+          "potato",
+          "lamb"
+        ],
+        "equipment": [
+          "oven",
+          "pot"
+        ],
+        "excluded": [
+          "peanuts"
+        ],
+        "budget": 150,
+        "lang": "en"
+      },
+      "expected": [
+        "harees",
+        "lamb-mandi-oven",
+        "vegetable-soup",
+        "chicken-tray-oven",
+        "lentil-soup",
+        "saleeg",
+        "tabbouleh",
+        "fattoush",
+        "okra-stew",
+        "cucumber-yogurt-salad",
+        "tuna-salad",
+        "kofta-oven",
+        "pasta-red-sauce",
+        "eggplant-stew",
+        "chicken-kabsa",
+        "shrimp-rice"
+      ]
+    },
+    "ui-tight-breakfast": {
+      "choices": {
+        "meals": [
+          "breakfast"
+        ],
+        "adults": 1,
+        "children": 0,
+        "onHand": [
+          "egg",
+          "tomato"
+        ],
+        "equipment": [
+          "pan"
+        ],
+        "excluded": [],
+        "budget": 20,
+        "lang": "en"
+      },
+      "expected": [
+        "shakshuka",
+        "omelette-vegetable",
+        "egg-cheese-sandwich",
+        "peanut-butter-banana-toast",
+        "dates-peanut-milk",
+        "labneh-zaatar-wrap"
+      ]
+    },
+    "ui-empty-path": {
+      "choices": {
+        "meals": [
+          "dinner"
+        ],
+        "adults": 6,
+        "children": 0,
+        "onHand": [],
+        "equipment": [],
+        "excluded": [],
+        "budget": 20,
+        "lang": "en"
+      },
+      "expected": []
+    }
+  }
+}

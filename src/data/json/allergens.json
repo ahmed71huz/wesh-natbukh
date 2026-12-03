@@ -1,0 +1,98 @@
+[
+  {
+    "id": "gluten",
+    "name": {
+      "ar": "غلوتين",
+      "en": "Gluten"
+    },
+    "icon": "🌾"
+  },
+  {
+    "id": "dairy",
+    "name": {
+      "ar": "ألبان",
+      "en": "Dairy"
+    },
+    "icon": "🥛"
+  },
+  {
+    "id": "eggs",
+    "name": {
+      "ar": "بيض",
+      "en": "Eggs"
+    },
+    "icon": "🥚"
+  },
+  {
+    "id": "nuts",
+    "name": {
+      "ar": "مكسرات",
+      "en": "Tree nuts"
+    },
+    "icon": "🌰"
+  },
+  {
+    "id": "peanuts",
+    "name": {
+      "ar": "فول سوداني",
+      "en": "Peanuts"
+    },
+    "icon": "🥜"
+  },
+  {
+    "id": "sesame",
+    "name": {
+      "ar": "سمسم",
+      "en": "Sesame"
+    },
+    "icon": "🌱"
+  },
+  {
+    "id": "fish",
+    "name": {
+      "ar": "سمك",
+      "en": "Fish"
+    },
+    "icon": "🐟"
+  },
+  {
+    "id": "shellfish",
+    "name": {
+      "ar": "قشريات",
+      "en": "Shellfish"
+    },
+    "icon": "🦐"
+  },
+  {
+    "id": "chicken",
+    "name": {
+      "ar": "دجاج",
+      "en": "Chicken"
+    },
+    "icon": "🍗"
+  },
+  {
+    "id": "beef",
+    "name": {
+      "ar": "لحم بقر",
+      "en": "Beef"
+    },
+    "icon": "🥩"
+  },
+  {
+    "id": "lamb",
+    "name": {
+      "ar": "لحم غنم",
+      "en": "Lamb"
+    },
+    "icon": "🐑"
+  },
+  {
+    "id": "onion",
+    "name": {
+      "ar": "بصل",
+      "en": "Onion"
+    },
+    "icon": "🧅"
+  }
+]

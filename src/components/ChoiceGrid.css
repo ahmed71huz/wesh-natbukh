@@ -1,0 +1,22 @@
+/*
+ * FILE: src/components/ChoiceGrid.css
+ * PURPOSE: Equal-width columns with a gap. minmax(0, 1fr) lets long labels shrink instead of widening the page.
+ * USED BY: ChoiceGrid.tsx
+ */
+
+.choice-grid {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.choice-grid--2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.choice-grid--3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.choice-grid--4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}

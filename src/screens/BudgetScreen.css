@@ -1,0 +1,129 @@
+/*
+ * FILE: src/screens/BudgetScreen.css
+ * PURPOSE: Looks of the Budget screen: big value, a slider with - / + buttons, and a range helper line.
+ * USED BY: BudgetScreen.tsx
+ *
+ * BEGINNER NOTES
+ * - `--pct` (set in BudgetScreen.tsx) is how full the slider is. The track is painted with a gradient that is
+ *   coloured up to --pct and grey after it. The angle is 90deg in left-to-right pages and 270deg in
+ *   right-to-left pages, because the browser flips a slider in Arabic.
+ * - Each browser needs its own pseudo-element for the track (-webkit-... and -moz-...), so the rules are doubled.
+ */
+
+.budget {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+/* Reserved width and height: going from 20 to 1000 SAR (2 to 4 digits) does not move anything. */
+.budget__value {
+  margin: 0;
+  min-block-size: calc(var(--line-height-base) * 2rem);
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: var(--line-height-base);
+  text-align: center;
+  color: var(--color-accent-text);
+  font-variant-numeric: tabular-nums;
+}
+
+/* The number sits in a box that is always 4 digits wide and is aligned to its start, so its first digit and
+   the currency word keep the same place whatever the digit count. */
+.budget__value bdi {
+  display: inline-block;
+  min-inline-size: 4ch;
+  text-align: start;
+}
+
+.budget__row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.budget__button {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: var(--tap-min);
+  block-size: var(--tap-min);
+  padding: 0;
+  border: var(--border-width) solid var(--color-primary);
+  border-radius: var(--radius-pill);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  cursor: pointer;
+  transition: transform var(--duration) var(--ease);
+}
+
+.budget__button:active:not(:disabled) {
+  transform: scale(0.94);
+}
+
+.budget__button:disabled {
+  cursor: not-allowed;
+  background: var(--color-disabled-bg);
+  border-color: var(--color-disabled-bg);
+  color: var(--color-disabled-text);
+}
+
+/* The slider fills the space between the two buttons; 48px tall so a finger can grab it. */
+.budget__slider {
+  flex: 1;
+  min-inline-size: 0;
+  block-size: var(--tap-min);
+  margin: 0;
+  background: transparent;
+  cursor: pointer;
+  appearance: none;
+  touch-action: pan-y; /* a sideways drag moves the slider; an up/down drag still scrolls the page */
+}
+
+.budget__slider::-webkit-slider-runnable-track {
+  block-size: 12px;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(90deg, var(--color-primary) var(--pct), var(--color-border) var(--pct));
+}
+
+.budget__slider::-moz-range-track {
+  block-size: 12px;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(90deg, var(--color-primary) var(--pct), var(--color-border) var(--pct));
+}
+
+[dir='rtl'] .budget__slider::-webkit-slider-runnable-track {
+  background: linear-gradient(270deg, var(--color-primary) var(--pct), var(--color-border) var(--pct));
+}
+
+[dir='rtl'] .budget__slider::-moz-range-track {
+  background: linear-gradient(270deg, var(--color-primary) var(--pct), var(--color-border) var(--pct));
+}
+
+.budget__slider::-webkit-slider-thumb {
+  appearance: none;
+  inline-size: 32px;
+  block-size: 32px;
+  margin-block-start: -10px; /* centres the 32px thumb on the 12px track */
+  border: var(--border-width) solid var(--color-on-primary);
+  border-radius: var(--radius-pill);
+  background: var(--color-primary);
+  box-shadow: 0 1px 4px var(--color-shadow);
+}
+
+.budget__slider::-moz-range-thumb {
+  inline-size: 28px;
+  block-size: 28px;
+  border: var(--border-width) solid var(--color-on-primary);
+  border-radius: var(--radius-pill);
+  background: var(--color-primary);
+  box-shadow: 0 1px 4px var(--color-shadow);
+}
+
+.budget__range {
+  margin: 0;
+  text-align: center;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-small);
+}

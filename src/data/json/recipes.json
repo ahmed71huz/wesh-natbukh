@@ -1,0 +1,2763 @@
+[
+  {
+    "id": "chicken-kabsa",
+    "name": {
+      "ar": "كبسة دجاج",
+      "en": "Chicken kabsa"
+    },
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "equipment": [
+      "pot"
+    ],
+    "allergens": [
+      "chicken",
+      "onion",
+      "nuts"
+    ],
+    "ingredients": [
+      {
+        "ingredientId": "chicken",
+        "quantityPerAdult": 250,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "rice",
+        "quantityPerAdult": 130,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "onion",
+        "quantityPerAdult": 60,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "tomato",
+        "quantityPerAdult": 80,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "carrot",
+        "quantityPerAdult": 50,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "garlic",
+        "quantityPerAdult": 5,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "almonds",
+        "quantityPerAdult": 15,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "oil",
+        "quantityPerAdult": 15,
+        "unit": "ml"
+      },
+      {
+        "ingredientId": "salt",
+        "quantityPerAdult": 4,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "pepper",
+        "quantityPerAdult": 1,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "water",
+        "quantityPerAdult": 250,
+        "unit": "ml"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "قطّع البصل واقلِه في الزيت في القدر حتى يذبل.",
+        "أضف الدجاج والثوم والفلفل الأسود والملح وقلّبه حتى يتحمّر.",
+        "أضف الطماطم والجزر والماء واتركه على نار هادئة 30 دقيقة.",
+        "أضف الأرز المغسول واتركه حتى ينضج.",
+        "قدّم الكبسة وفوقها اللوز."
+      ],
+      "en": [
+        "Fry the sliced onion in oil in the pot until soft.",
+        "Add the chicken, garlic, pepper and salt and stir until browned.",
+        "Add the tomato, carrot and water and simmer for 30 minutes.",
+        "Add the washed rice and cook until tender.",
+        "Serve the kabsa topped with almonds."
+      ]
+    },
+    "icon": "🍛"
+  },
+  {
+    "id": "mujaddara",
+    "name": {
+      "ar": "مجدرة",
+      "en": "Mujaddara"
+    },
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "equipment": [
+      "pot",
+      "pan"
+    ],
+    "allergens": [
+      "onion",
+      "dairy"
+    ],
+    "ingredients": [
+      {
+        "ingredientId": "lentils",
+        "quantityPerAdult": 80,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "rice",
+        "quantityPerAdult": 70,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "onion",
+        "quantityPerAdult": 150,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "labneh",
+        "quantityPerAdult": 80,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "cucumber",
+        "quantityPerAdult": 100,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "tomato",
+        "quantityPerAdult": 80,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "oil",
+        "quantityPerAdult": 20,
+        "unit": "ml"
+      },
+      {
+        "ingredientId": "salt",
+        "quantityPerAdult": 3,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "water",
+        "quantityPerAdult": 400,
+        "unit": "ml"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "اغسل العدس وضعه في القدر مع الماء واتركه يغلي.",
+        "أضف الأرز والملح واتركه حتى ينضج.",
+        "قطّع البصل وقلّه في الزيت حتى يصبح ذهبياً.",
+        "قطّع الخيار والطماطم وقدّمهما مع اللبنة.",
+        "قدّم العدس والأرز وفوقهما البصل المقلي."
+      ],
+      "en": [
+        "Rinse the lentils and boil them in the pot with water.",
+        "Add the rice and salt and cook until soft.",
+        "Slice the onion and fry it in oil until golden.",
+        "Chop the cucumber and tomato and serve with the labneh.",
+        "Serve the lentils and rice topped with the fried onion."
+      ]
+    },
+    "icon": "🍲"
+  },
+  {
+    "id": "shakshuka",
+    "name": {
+      "ar": "شكشوكة",
+      "en": "Shakshuka"
+    },
+    "mealTypes": [
+      "breakfast",
+      "dinner"
+    ],
+    "equipment": [
+      "pan"
+    ],
+    "allergens": [
+      "eggs",
+      "onion",
+      "gluten"
+    ],
+    "ingredients": [
+      {
+        "ingredientId": "egg",
+        "quantityPerAdult": 2,
+        "unit": "piece"
+      },
+      {
+        "ingredientId": "tomato",
+        "quantityPerAdult": 250,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "onion",
+        "quantityPerAdult": 80,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "bell-pepper",
+        "quantityPerAdult": 80,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "garlic",
+        "quantityPerAdult": 5,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "flatbread",
+        "quantityPerAdult": 1,
+        "unit": "piece"
+      },
+      {
+        "ingredientId": "oil",
+        "quantityPerAdult": 15,
+        "unit": "ml"
+      },
+      {
+        "ingredientId": "salt",
+        "quantityPerAdult": 2,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "pepper",
+        "quantityPerAdult": 1,
+        "unit": "g"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "قطّع البصل والفلفل الرومي واقلِهما في المقلاة بالزيت.",
+        "أضف الثوم والطماطم المقطّعة والملح والفلفل الأسود واتركها تتكثّف.",
+        "اصنع حفرتين في الصلصة واكسر فيهما البيض.",
+        "غطِّ المقلاة واتركها حتى ينضج البيض وقدّمها مع الخبز."
+      ],
+      "en": [
+        "Chop the onion and bell pepper and fry them in oil in the pan.",
+        "Add the garlic, chopped tomato, salt and pepper and let it thicken.",
+        "Make two wells in the sauce and crack the eggs into them.",
+        "Cover the pan until the eggs set and serve with bread."
+      ]
+    },
+    "icon": "🍳"
+  },
+  {
+    "id": "foul-medames",
+    "name": {
+      "ar": "فول مدمس",
+      "en": "Foul medames"
+    },
+    "mealTypes": [
+      "breakfast"
+    ],
+    "equipment": [
+      "pot"
+    ],
+    "allergens": [
+      "gluten",
+      "onion"
+    ],
+    "ingredients": [
+      {
+        "ingredientId": "fava-beans",
+        "quantityPerAdult": 250,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "flatbread",
+        "quantityPerAdult": 2,
+        "unit": "piece"
+      },
+      {
+        "ingredientId": "tomato",
+        "quantityPerAdult": 80,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "onion",
+        "quantityPerAdult": 30,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "lemon",
+        "quantityPerAdult": 20,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "parsley",
+        "quantityPerAdult": 10,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "oil",
+        "quantityPerAdult": 15,
+        "unit": "ml"
+      },
+      {
+        "ingredientId": "salt",
+        "quantityPerAdult": 2,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "pepper",
+        "quantityPerAdult": 1,
+        "unit": "g"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "سخّن الفول في القدر مع قليل من الماء.",
+        "اهرسه قليلاً وأضف الملح والفلفل الأسود.",
+        "قطّع الطماطم والبصل والبقدونس.",
+        "ضع الفول في الصحن وأضف الزيت وعصير الليمون والخضار وقدّمه مع الخبز."
+      ],
+      "en": [
+        "Warm the fava beans in the pot with a little water.",
+        "Mash them lightly and add salt and pepper.",
+        "Chop the tomato, onion and parsley.",
+        "Serve in a bowl with oil, lemon juice, the chopped vegetables and bread."
+      ]
+    },
+    "icon": "🥣"
+  },
+  {
+    "id": "labneh-zaatar-wrap",
+    "name": {
+      "ar": "لفافة لبنة وزعتر",
+      "en": "Labneh and zaatar wrap"
+    },
+    "mealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "equipment": [],
+    "allergens": [
+      "gluten",
+      "dairy",
+      "sesame"
+    ],
+    "ingredients": [
+      {
+        "ingredientId": "flatbread",
+        "quantityPerAdult": 2,
+        "unit": "piece"
+      },
+      {
+        "ingredientId": "labneh",
+        "quantityPerAdult": 100,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "zaatar",
+        "quantityPerAdult": 10,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "cucumber",
+        "quantityPerAdult": 80,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "tomato",
+        "quantityPerAdult": 80,
+        "unit": "g"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "افرد الخبز على طبق نظيف.",
+        "ادهن اللبنة على الخبز وانثر الزعتر فوقها.",
+        "أضف شرائح الخيار والطماطم.",
+        "لفّ الخبز وقدّمه مباشرة."
+      ],
+      "en": [
+        "Lay the bread flat on a clean plate.",
+        "Spread the labneh on the bread and sprinkle the zaatar on top.",
+        "Add slices of cucumber and tomato.",
+        "Roll up the bread and serve right away."
+      ]
+    },
+    "icon": "🌯"
+  },
+  {
+    "id": "omelette-vegetable",
+    "name": {
+      "ar": "عجّة الخضار",
+      "en": "Vegetable omelette"
+    },
+    "mealTypes": [
+      "breakfast",
+      "dinner"
+    ],
+    "equipment": [
+      "pan"
+    ],
+    "allergens": [
+      "eggs",
+      "onion",
+      "dairy"
+    ],
+    "ingredients": [
+      {
+        "ingredientId": "egg",
+        "quantityPerAdult": 3,
+        "unit": "piece"
+      },
+      {
+        "ingredientId": "bell-pepper",
+        "quantityPerAdult": 60,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "tomato",
+        "quantityPerAdult": 80,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "onion",
+        "quantityPerAdult": 50,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "cheese",
+        "quantityPerAdult": 30,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "parsley",
+        "quantityPerAdult": 10,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "oil",
+        "quantityPerAdult": 10,
+        "unit": "ml"
+      },
+      {
+        "ingredientId": "salt",
+        "quantityPerAdult": 2,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "pepper",
+        "quantityPerAdult": 1,
+        "unit": "g"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "قطّع الفلفل الرومي والطماطم والبصل والبقدونس.",
+        "اخفق البيض مع الملح والفلفل الأسود.",
+        "اقلِ الخضار في المقلاة بالزيت دقيقتين.",
+        "اسكب البيض وانثر الجبنة واتركها حتى تتماسك ثم اطوها."
+      ],
+      "en": [
+        "Chop the bell pepper, tomato, onion and parsley.",
+        "Whisk the eggs with salt and pepper.",
+        "Fry the vegetables in oil in the pan for two minutes.",
+        "Pour in the eggs, sprinkle the cheese, cook until set and fold."
+      ]
+    },
+    "icon": "🍳"
+  },
+  {
+    "id": "egg-cheese-sandwich",
+    "name": {
+      "ar": "ساندويتش بيض وجبنة",
+      "en": "Egg and cheese sandwich"
+    },
+    "mealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "equipment": [
+      "pan"
+    ],
+    "allergens": [
+      "eggs",
+      "dairy",
+      "gluten"
+    ],
+    "ingredients": [
+      {
+        "ingredientId": "egg",
+        "quantityPerAdult": 2,
+        "unit": "piece"
+      },
+      {
+        "ingredientId": "cheese",
+        "quantityPerAdult": 50,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "flatbread",
+        "quantityPerAdult": 2,
+        "unit": "piece"
+      },
+      {
+        "ingredientId": "tomato",
+        "quantityPerAdult": 60,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "oil",
+        "quantityPerAdult": 10,
+        "unit": "ml"
+      },
+      {
+        "ingredientId": "salt",
+        "quantityPerAdult": 2,
+        "unit": "g"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "اقلِ البيض في المقلاة بالزيت مع رشة ملح.",
+        "سخّن الخبز قليلاً في المقلاة.",
+        "ضع البيض والجبنة وشرائح الطماطم على الخبز.",
+        "أغلق الساندويتش وقدّمه ساخناً."
+      ],
+      "en": [
+        "Fry the eggs in oil in the pan with a pinch of salt.",
+        "Warm the bread briefly in the pan.",
+        "Put the eggs, cheese and tomato slices on the bread.",
+        "Close the sandwich and serve hot."
+      ]
+    },
+    "icon": "🥪"
+  },
+  {
+    "id": "lentil-soup",
+    "name": {
+      "ar": "شوربة عدس",
+      "en": "Lentil soup"
+    },
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "equipment": [
+      "pot"
+    ],
+    "allergens": [
+      "onion",
+      "gluten"
+    ],
+    "ingredients": [
+      {
+        "ingredientId": "lentils",
+        "quantityPerAdult": 100,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "onion",
+        "quantityPerAdult": 80,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "carrot",
+        "quantityPerAdult": 80,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "tomato",
+        "quantityPerAdult": 60,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "garlic",
+        "quantityPerAdult": 5,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "lemon",
+        "quantityPerAdult": 20,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "flatbread",
+        "quantityPerAdult": 2,
+        "unit": "piece"
+      },
+      {
+        "ingredientId": "cucumber",
+        "quantityPerAdult": 100,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "lettuce",
+        "quantityPerAdult": 60,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "oil",
+        "quantityPerAdult": 15,
+        "unit": "ml"
+      },
+      {
+        "ingredientId": "salt",
+        "quantityPerAdult": 3,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "pepper",
+        "quantityPerAdult": 1,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "water",
+        "quantityPerAdult": 500,
+        "unit": "ml"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "قطّع البصل والجزر والطماطم والثوم.",
+        "قلّب الخضار في القدر بالزيت خمس دقائق.",
+        "أضف العدس المغسول والماء والملح والفلفل الأسود واتركها تغلي حتى ينضج العدس.",
+        "اهرس الشوربة وأضف عصير الليمون.",
+        "قدّمها مع الخبز وسلطة الخيار والخس."
+      ],
+      "en": [
+        "Chop the onion, carrot, tomato and garlic.",
+        "Stir the vegetables in oil in the pot for five minutes.",
+        "Add the washed lentils, water, salt and pepper and boil until the lentils are soft.",
+        "Blend the soup and add the lemon juice.",
+        "Serve with bread and a cucumber and lettuce salad."
+      ]
+    },
+    "icon": "🍲"
+  },
+  {
+    "id": "fattoush",
+    "name": {
+      "ar": "فتوش",
+      "en": "Fattoush"
+    },
+    "mealTypes": [
+      "lunch",
+      "dinner",
+      "snack"
+    ],
+    "equipment": [],
+    "allergens": [
+      "gluten",
+      "onion"
+    ],
+    "ingredients": [
+      {
+        "ingredientId": "lettuce",
+        "quantityPerAdult": 100,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "tomato",
+        "quantityPerAdult": 100,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "cucumber",
+        "quantityPerAdult": 100,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "flatbread",
+        "quantityPerAdult": 1,
+        "unit": "piece"
+      },
+      {
+        "ingredientId": "parsley",
+        "quantityPerAdult": 15,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "lemon",
+        "quantityPerAdult": 25,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "onion",
+        "quantityPerAdult": 30,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "bell-pepper",
+        "quantityPerAdult": 50,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "chickpeas",
+        "quantityPerAdult": 80,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "oil",
+        "quantityPerAdult": 15,
+        "unit": "ml"
+      },
+      {
+        "ingredientId": "salt",
+        "quantityPerAdult": 2,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "pepper",
+        "quantityPerAdult": 1,
+        "unit": "g"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "قطّع الخس والطماطم والخيار والفلفل الرومي والبصل والبقدونس.",
+        "كسّر الخبز قطعاً صغيرة.",
+        "اخلط الزيت وعصير الليمون والملح والفلفل الأسود.",
+        "اخلط الخضار مع الحمص المسلوق وصلصة الليمون وأضف الخبز قبل التقديم."
+      ],
+      "en": [
+        "Chop the lettuce, tomato, cucumber, bell pepper, onion and parsley.",
+        "Break the bread into small pieces.",
+        "Mix the oil, lemon juice, salt and pepper.",
+        "Toss the vegetables with the boiled chickpeas and the dressing, then add the bread just before serving."
+      ]
+    },
+    "icon": "🥗"
+  },
+  {
+    "id": "tabbouleh",
+    "name": {
+      "ar": "تبولة",
+      "en": "Tabbouleh"
+    },
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "equipment": [],
+    "allergens": [
+      "gluten",
+      "onion"
+    ],
+    "ingredients": [
+      {
+        "ingredientId": "parsley",
+        "quantityPerAdult": 60,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "tomato",
+        "quantityPerAdult": 120,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "bulgur",
+        "quantityPerAdult": 40,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "onion",
+        "quantityPerAdult": 30,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "lemon",
+        "quantityPerAdult": 30,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "cucumber",
+        "quantityPerAdult": 80,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "flatbread",
+        "quantityPerAdult": 2,
+        "unit": "piece"
+      },
+      {
+        "ingredientId": "lettuce",
+        "quantityPerAdult": 80,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "oil",
+        "quantityPerAdult": 15,
+        "unit": "ml"
+      },
+      {
+        "ingredientId": "salt",
+        "quantityPerAdult": 2,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "pepper",
+        "quantityPerAdult": 1,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "water",
+        "quantityPerAdult": 100,
+        "unit": "ml"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "انقع البرغل في الماء حتى يلين ثم صفّه.",
+        "قطّع البقدونس والطماطم والخيار والبصل ناعماً.",
+        "اخلط الجميع مع البرغل والزيت وعصير الليمون والملح والفلفل الأسود.",
+        "قدّم التبولة مع الخس والخبز."
+      ],
+      "en": [
+        "Soak the bulgur in water until soft and drain it.",
+        "Chop the parsley, tomato, cucumber and onion finely.",
+        "Mix everything with the bulgur, oil, lemon juice, salt and pepper.",
+        "Serve the tabbouleh with lettuce and bread."
+      ]
+    },
+    "icon": "🥗"
+  },
+  {
+    "id": "tuna-salad",
+    "name": {
+      "ar": "سلطة تونة",
+      "en": "Tuna salad"
+    },
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "equipment": [],
+    "allergens": [
+      "fish",
+      "onion"
+    ],
+    "ingredients": [
+      {
+        "ingredientId": "tuna",
+        "quantityPerAdult": 100,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "lettuce",
+        "quantityPerAdult": 80,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "tomato",
+        "quantityPerAdult": 80,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "cucumber",
+        "quantityPerAdult": 80,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "lemon",
+        "quantityPerAdult": 20,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "onion",
+        "quantityPerAdult": 30,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "oil",
+        "quantityPerAdult": 10,
+        "unit": "ml"
+      },
+      {
+        "ingredientId": "salt",
+        "quantityPerAdult": 2,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "pepper",
+        "quantityPerAdult": 1,
+        "unit": "g"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "صفِّ التونة من السائل.",
+        "قطّع الخس والطماطم والخيار والبصل.",
+        "اخلط الخضار مع التونة.",
+        "أضف الزيت وعصير الليمون والملح والفلفل الأسود وقلّب."
+      ],
+      "en": [
+        "Drain the tuna.",
+        "Chop the lettuce, tomato, cucumber and onion.",
+        "Mix the vegetables with the tuna.",
+        "Add the oil, lemon juice, salt and pepper and toss."
+      ]
+    },
+    "icon": "🥗"
+  },
+  {
+    "id": "chicken-shawarma-wrap",
+    "name": {
+      "ar": "لفافة شاورما دجاج",
+      "en": "Chicken shawarma wrap"
+    },
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "equipment": [
+      "pan"
+    ],
+    "allergens": [
+      "chicken",
+      "gluten",
+      "onion"
+    ],
+    "ingredients": [
+      {
+        "ingredientId": "chicken",
+        "quantityPerAdult": 150,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "flatbread",
+        "quantityPerAdult": 2,
+        "unit": "piece"
+      },
+      {
+        "ingredientId": "tomato",
+        "quantityPerAdult": 60,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "cucumber",
+        "quantityPerAdult": 50,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "onion",
+        "quantityPerAdult": 30,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "garlic",
+        "quantityPerAdult": 5,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "lemon",
+        "quantityPerAdult": 15,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "oil",
+        "quantityPerAdult": 15,
+        "unit": "ml"
+      },
+      {
+        "ingredientId": "salt",
+        "quantityPerAdult": 3,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "pepper",
+        "quantityPerAdult": 1,
+        "unit": "g"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "قطّع الدجاج شرائح رفيعة واخلطه مع الثوم المهروس وعصير الليمون والملح والفلفل الأسود.",
+        "اقلِ الدجاج في المقلاة بالزيت حتى ينضج ويتحمّر.",
+        "قطّع الطماطم والخيار والبصل.",
+        "ضع الدجاج والخضار على الخبز ولفّه."
+      ],
+      "en": [
+        "Slice the chicken thinly and mix with crushed garlic, lemon juice, salt and pepper.",
+        "Fry the chicken in oil in the pan until cooked and browned.",
+        "Chop the tomato, cucumber and onion.",
+        "Put the chicken and vegetables on the bread and roll it up."
+      ]
+    },
+    "icon": "🌯"
+  },
+  {
+    "id": "falafel-airfryer",
+    "name": {
+      "ar": "فلافل بالقلاية الهوائية",
+      "en": "Air fryer falafel"
+    },
+    "mealTypes": [
+      "lunch",
+      "dinner",
+      "snack"
+    ],
+    "equipment": [
+      "airFryer"
+    ],
+    "allergens": [
+      "onion",
+      "gluten"
+    ],
+    "ingredients": [
+      {
+        "ingredientId": "chickpeas",
+        "quantityPerAdult": 150,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "onion",
+        "quantityPerAdult": 40,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "parsley",
+        "quantityPerAdult": 15,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "garlic",
+        "quantityPerAdult": 5,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "flatbread",
+        "quantityPerAdult": 2,
+        "unit": "piece"
+      },
+      {
+        "ingredientId": "tomato",
+        "quantityPerAdult": 80,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "cucumber",
+        "quantityPerAdult": 80,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "lettuce",
+        "quantityPerAdult": 50,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "lemon",
+        "quantityPerAdult": 20,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "oil",
+        "quantityPerAdult": 10,
+        "unit": "ml"
+      },
+      {
+        "ingredientId": "salt",
+        "quantityPerAdult": 3,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "pepper",
+        "quantityPerAdult": 1,
+        "unit": "g"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "انقع الحمص طوال الليل ثم صفّه.",
+        "افرمه مع البصل والبقدونس والثوم والملح والفلفل الأسود.",
+        "شكّل أقراصاً صغيرة وادهنها بالزيت.",
+        "اطبخها في القلاية الهوائية 15 دقيقة وقلّبها في المنتصف.",
+        "قدّمها مع الخبز والخضار وعصير الليمون."
+      ],
+      "en": [
+        "Soak the chickpeas overnight and drain them.",
+        "Grind them with the onion, parsley, garlic, salt and pepper.",
+        "Shape small patties and brush them with oil.",
+        "Cook in the air fryer for 15 minutes, turning once halfway.",
+        "Serve with bread, vegetables and lemon juice."
+      ]
+    },
+    "icon": "🌯"
+  },
+  {
+    "id": "okra-stew",
+    "name": {
+      "ar": "مرق بامية",
+      "en": "Okra stew"
+    },
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "equipment": [
+      "pot"
+    ],
+    "allergens": [
+      "lamb",
+      "onion"
+    ],
+    "ingredients": [
+      {
+        "ingredientId": "okra",
+        "quantityPerAdult": 200,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "lamb",
+        "quantityPerAdult": 80,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "tomato",
+        "quantityPerAdult": 100,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "onion",
+        "quantityPerAdult": 60,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "garlic",
+        "quantityPerAdult": 5,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "rice",
+        "quantityPerAdult": 100,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "oil",
+        "quantityPerAdult": 15,
+        "unit": "ml"
+      },
+      {
+        "ingredientId": "salt",
+        "quantityPerAdult": 3,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "pepper",
+        "quantityPerAdult": 1,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "water",
+        "quantityPerAdult": 300,
+        "unit": "ml"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "قطّع البصل واقلِه مع اللحم في القدر بالزيت حتى يتحمّر.",
+        "أضف الثوم والطماطم والماء والملح والفلفل الأسود واتركها تغلي 30 دقيقة.",
+        "أضف البامية واتركها على نار هادئة 15 دقيقة.",
+        "اسلق الأرز وقدّمه مع مرق البامية."
+      ],
+      "en": [
+        "Chop the onion and fry it with the lamb in oil in the pot until browned.",
+        "Add the garlic, tomato, water, salt and pepper and boil for 30 minutes.",
+        "Add the okra and simmer for 15 minutes.",
+        "Boil the rice and serve it with the okra stew."
+      ]
+    },
+    "icon": "🍲"
+  },
+  {
+    "id": "eggplant-stew",
+    "name": {
+      "ar": "مرق باذنجان",
+      "en": "Eggplant stew"
+    },
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "equipment": [
+      "pot"
+    ],
+    "allergens": [
+      "beef",
+      "onion"
+    ],
+    "ingredients": [
+      {
+        "ingredientId": "eggplant",
+        "quantityPerAdult": 200,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "beef",
+        "quantityPerAdult": 80,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "tomato",
+        "quantityPerAdult": 120,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "onion",
+        "quantityPerAdult": 60,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "garlic",
+        "quantityPerAdult": 5,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "rice",
+        "quantityPerAdult": 100,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "oil",
+        "quantityPerAdult": 20,
+        "unit": "ml"
+      },
+      {
+        "ingredientId": "salt",
+        "quantityPerAdult": 3,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "pepper",
+        "quantityPerAdult": 1,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "water",
+        "quantityPerAdult": 250,
+        "unit": "ml"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "قطّع الباذنجان مكعبات واقلِه في القدر بالزيت حتى يتحمّر ثم أخرجه.",
+        "اقلِ البصل واللحم المفروم والثوم في القدر نفسه.",
+        "أضف الطماطم والماء والملح والفلفل الأسود واتركها تغلي 15 دقيقة.",
+        "أعد الباذنجان واتركه 10 دقائق وقدّمه مع الأرز المسلوق."
+      ],
+      "en": [
+        "Cube the eggplant and fry it in oil in the pot until browned, then remove it.",
+        "Fry the onion, minced beef and garlic in the same pot.",
+        "Add the tomato, water, salt and pepper and boil for 15 minutes.",
+        "Return the eggplant, cook for 10 minutes and serve with boiled rice."
+      ]
+    },
+    "icon": "🍲"
+  },
+  {
+    "id": "pasta-red-sauce",
+    "name": {
+      "ar": "معكرونة بصلصة حمراء",
+      "en": "Pasta with red sauce"
+    },
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "equipment": [
+      "pot"
+    ],
+    "allergens": [
+      "gluten",
+      "beef",
+      "onion",
+      "dairy"
+    ],
+    "ingredients": [
+      {
+        "ingredientId": "pasta",
+        "quantityPerAdult": 100,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "tomato",
+        "quantityPerAdult": 150,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "beef",
+        "quantityPerAdult": 60,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "onion",
+        "quantityPerAdult": 50,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "garlic",
+        "quantityPerAdult": 5,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "cheese",
+        "quantityPerAdult": 30,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "oil",
+        "quantityPerAdult": 15,
+        "unit": "ml"
+      },
+      {
+        "ingredientId": "salt",
+        "quantityPerAdult": 3,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "pepper",
+        "quantityPerAdult": 1,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "water",
+        "quantityPerAdult": 1000,
+        "unit": "ml"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "اسلق المعكرونة في ماء مملّح حتى تنضج ثم صفّها.",
+        "اقلِ البصل والثوم واللحم المفروم في الزيت.",
+        "أضف الطماطم المقطّعة والملح والفلفل الأسود واتركها تتكثّف.",
+        "اخلط الصلصة مع المعكرونة وانثر الجبنة فوقها."
+      ],
+      "en": [
+        "Boil the pasta in salted water until tender and drain it.",
+        "Fry the onion, garlic and minced beef in oil.",
+        "Add the chopped tomato, salt and pepper and let it thicken.",
+        "Mix the sauce with the pasta and sprinkle the cheese on top."
+      ]
+    },
+    "icon": "🍝"
+  },
+  {
+    "id": "shrimp-rice",
+    "name": {
+      "ar": "مجبوس ربيان",
+      "en": "Shrimp rice"
+    },
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "equipment": [
+      "pot"
+    ],
+    "allergens": [
+      "shellfish",
+      "onion"
+    ],
+    "ingredients": [
+      {
+        "ingredientId": "shrimp",
+        "quantityPerAdult": 120,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "rice",
+        "quantityPerAdult": 120,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "tomato",
+        "quantityPerAdult": 80,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "onion",
+        "quantityPerAdult": 60,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "garlic",
+        "quantityPerAdult": 5,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "lemon",
+        "quantityPerAdult": 15,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "oil",
+        "quantityPerAdult": 15,
+        "unit": "ml"
+      },
+      {
+        "ingredientId": "salt",
+        "quantityPerAdult": 3,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "pepper",
+        "quantityPerAdult": 1,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "water",
+        "quantityPerAdult": 250,
+        "unit": "ml"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "اقلِ البصل والثوم في القدر بالزيت حتى يذبلا.",
+        "أضف الطماطم والملح والفلفل الأسود وقلّبها خمس دقائق.",
+        "أضف الأرز المغسول والماء واتركه حتى ينضج تقريباً.",
+        "أضف الروبيان وعصير الليمون واتركه مغطّى 8 دقائق."
+      ],
+      "en": [
+        "Fry the onion and garlic in oil in the pot until soft.",
+        "Add the tomato, salt and pepper and stir for five minutes.",
+        "Add the washed rice and water and cook until almost done.",
+        "Add the shrimp and lemon juice and cook covered for 8 minutes."
+      ]
+    },
+    "icon": "🍛"
+  },
+  {
+    "id": "dates-peanut-milk",
+    "name": {
+      "ar": "تمر وفول سوداني مع حليب",
+      "en": "Dates with peanuts and milk"
+    },
+    "mealTypes": [
+      "snack",
+      "breakfast"
+    ],
+    "equipment": [],
+    "allergens": [
+      "peanuts",
+      "dairy"
+    ],
+    "ingredients": [
+      {
+        "ingredientId": "dates",
+        "quantityPerAdult": 120,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "peanuts",
+        "quantityPerAdult": 30,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "milk",
+        "quantityPerAdult": 250,
+        "unit": "ml"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "اختر التمر وأزل النوى منه.",
+        "حمّص الفول السوداني قليلاً إن أردت.",
+        "قدّم التمر والفول السوداني مع كوب الحليب البارد."
+      ],
+      "en": [
+        "Pick the dates and remove the pits.",
+        "Lightly roast the peanuts if you like.",
+        "Serve the dates and peanuts with a glass of cold milk."
+      ]
+    },
+    "icon": "🥛"
+  },
+  {
+    "id": "saleeg",
+    "name": {
+      "ar": "سليق دجاج",
+      "en": "Saleeg (creamy chicken rice)"
+    },
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "equipment": [
+      "pot"
+    ],
+    "allergens": [
+      "chicken",
+      "dairy",
+      "onion"
+    ],
+    "ingredients": [
+      {
+        "ingredientId": "chicken",
+        "quantityPerAdult": 150,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "rice",
+        "quantityPerAdult": 100,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "milk",
+        "quantityPerAdult": 150,
+        "unit": "ml"
+      },
+      {
+        "ingredientId": "onion",
+        "quantityPerAdult": 40,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "water",
+        "quantityPerAdult": 250,
+        "unit": "ml"
+      },
+      {
+        "ingredientId": "salt",
+        "quantityPerAdult": 3,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "pepper",
+        "quantityPerAdult": 1,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "oil",
+        "quantityPerAdult": 10,
+        "unit": "ml"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "اسلق الدجاج في الماء مع الملح والفلفل ثم أخرجه.",
+        "أضف الأرز إلى مرق الدجاج واتركه حتى ينضج ويصبح طريًا.",
+        "أضف الحليب وقلّب على نار هادئة حتى يصبح القوام كريميًا.",
+        "قدّم الأرز مع قطع الدجاج وبصل مقلي بالزيت فوقه."
+      ],
+      "en": [
+        "Boil the chicken in water with salt and pepper, then take it out.",
+        "Add the rice to the chicken broth and cook until soft.",
+        "Stir in the milk and cook on low heat until creamy.",
+        "Serve the rice with the chicken and onion fried in oil on top."
+      ]
+    },
+    "icon": "🍚"
+  },
+  {
+    "id": "harees",
+    "name": {
+      "ar": "هريس لحم",
+      "en": "Harees (wheat and lamb porridge)"
+    },
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "equipment": [
+      "pot"
+    ],
+    "allergens": [
+      "gluten",
+      "lamb",
+      "onion"
+    ],
+    "ingredients": [
+      {
+        "ingredientId": "wheat",
+        "quantityPerAdult": 100,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "lamb",
+        "quantityPerAdult": 100,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "onion",
+        "quantityPerAdult": 30,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "water",
+        "quantityPerAdult": 400,
+        "unit": "ml"
+      },
+      {
+        "ingredientId": "salt",
+        "quantityPerAdult": 3,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "oil",
+        "quantityPerAdult": 10,
+        "unit": "ml"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "انقع القمح المجروش في الماء لمدة ساعتين.",
+        "ضع اللحم والبصل والماء والملح في القدر واتركه حتى ينضج اللحم.",
+        "أضف القمح وقلّب على نار هادئة حتى يصبح القوام متجانسًا.",
+        "قدّمه ساخنًا مع قليل من الزيت فوقه."
+      ],
+      "en": [
+        "Soak the cracked wheat in water for two hours.",
+        "Put the lamb, onion, water and salt in the pot and cook until the lamb is tender.",
+        "Add the wheat and stir on low heat until smooth and thick.",
+        "Serve hot with a little oil on top."
+      ]
+    },
+    "icon": "🍲"
+  },
+  {
+    "id": "chicken-tray-oven",
+    "name": {
+      "ar": "صينية دجاج بالفرن",
+      "en": "Oven chicken and potato tray"
+    },
+    "mealTypes": [
+      "dinner",
+      "lunch"
+    ],
+    "equipment": [
+      "oven"
+    ],
+    "allergens": [
+      "chicken",
+      "onion"
+    ],
+    "ingredients": [
+      {
+        "ingredientId": "chicken",
+        "quantityPerAdult": 200,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "potato",
+        "quantityPerAdult": 150,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "carrot",
+        "quantityPerAdult": 60,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "onion",
+        "quantityPerAdult": 50,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "garlic",
+        "quantityPerAdult": 5,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "oil",
+        "quantityPerAdult": 15,
+        "unit": "ml"
+      },
+      {
+        "ingredientId": "salt",
+        "quantityPerAdult": 3,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "pepper",
+        "quantityPerAdult": 1,
+        "unit": "g"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "سخّن الفرن إلى 200 درجة.",
+        "قطّع البطاطس والجزر والبصل وضعها في صينية مع الدجاج.",
+        "أضف الثوم والزيت والملح والفلفل وقلّب جيدًا.",
+        "اخبزها 45 دقيقة حتى يتحمّر الدجاج وتنضج الخضار."
+      ],
+      "en": [
+        "Heat the oven to 200 degrees.",
+        "Cut the potato, carrot and onion and put them in a tray with the chicken.",
+        "Add the garlic, oil, salt and pepper and mix well.",
+        "Bake for 45 minutes until the chicken is golden and the vegetables are soft."
+      ]
+    },
+    "icon": "🍗"
+  },
+  {
+    "id": "lamb-mandi-oven",
+    "name": {
+      "ar": "مندي لحم بالفرن",
+      "en": "Oven lamb mandi"
+    },
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "equipment": [
+      "oven"
+    ],
+    "allergens": [
+      "lamb",
+      "onion"
+    ],
+    "ingredients": [
+      {
+        "ingredientId": "lamb",
+        "quantityPerAdult": 150,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "rice",
+        "quantityPerAdult": 120,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "onion",
+        "quantityPerAdult": 40,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "tomato",
+        "quantityPerAdult": 50,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "garlic",
+        "quantityPerAdult": 5,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "oil",
+        "quantityPerAdult": 10,
+        "unit": "ml"
+      },
+      {
+        "ingredientId": "salt",
+        "quantityPerAdult": 4,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "pepper",
+        "quantityPerAdult": 1,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "water",
+        "quantityPerAdult": 240,
+        "unit": "ml"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "تبّل اللحم بالثوم والملح والفلفل والزيت.",
+        "لفّ اللحم بورق ألمنيوم واخبزه في فرن حرارته 180 درجة لمدة ساعتين.",
+        "اطبخ الأرز في الماء مع البصل والطماطم.",
+        "قدّم اللحم فوق الأرز."
+      ],
+      "en": [
+        "Season the lamb with garlic, salt, pepper and oil.",
+        "Wrap the lamb in foil and bake at 180 degrees for two hours.",
+        "Cook the rice in water with the onion and tomato.",
+        "Serve the lamb on top of the rice."
+      ]
+    },
+    "icon": "🍛"
+  },
+  {
+    "id": "shrimp-garlic-pan",
+    "name": {
+      "ar": "روبيان بالثوم",
+      "en": "Garlic shrimp in the pan"
+    },
+    "mealTypes": [
+      "dinner"
+    ],
+    "equipment": [
+      "pan"
+    ],
+    "allergens": [
+      "shellfish",
+      "gluten"
+    ],
+    "ingredients": [
+      {
+        "ingredientId": "shrimp",
+        "quantityPerAdult": 120,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "garlic",
+        "quantityPerAdult": 10,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "lemon",
+        "quantityPerAdult": 30,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "parsley",
+        "quantityPerAdult": 5,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "bell-pepper",
+        "quantityPerAdult": 60,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "flatbread",
+        "quantityPerAdult": 1,
+        "unit": "piece"
+      },
+      {
+        "ingredientId": "oil",
+        "quantityPerAdult": 10,
+        "unit": "ml"
+      },
+      {
+        "ingredientId": "salt",
+        "quantityPerAdult": 2,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "pepper",
+        "quantityPerAdult": 1,
+        "unit": "g"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "سخّن الزيت في المقلاة وأضف الثوم المفروم.",
+        "أضف الروبيان والفلفل الرومي المقطّع وقلّب 5 دقائق.",
+        "أضف الملح والفلفل وعصير الليمون والبقدونس.",
+        "قدّمه مع الخبز."
+      ],
+      "en": [
+        "Heat the oil in the pan and add the chopped garlic.",
+        "Add the shrimp and the sliced bell pepper and stir for 5 minutes.",
+        "Add salt, pepper, lemon juice and parsley.",
+        "Serve with the bread."
+      ]
+    },
+    "icon": "🦐"
+  },
+  {
+    "id": "kofta-oven",
+    "name": {
+      "ar": "كفتة لحم بالفرن",
+      "en": "Oven beef kofta"
+    },
+    "mealTypes": [
+      "dinner",
+      "lunch"
+    ],
+    "equipment": [
+      "oven"
+    ],
+    "allergens": [
+      "beef",
+      "onion",
+      "gluten"
+    ],
+    "ingredients": [
+      {
+        "ingredientId": "beef",
+        "quantityPerAdult": 120,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "onion",
+        "quantityPerAdult": 30,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "parsley",
+        "quantityPerAdult": 10,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "tomato",
+        "quantityPerAdult": 80,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "flatbread",
+        "quantityPerAdult": 1,
+        "unit": "piece"
+      },
+      {
+        "ingredientId": "salt",
+        "quantityPerAdult": 3,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "pepper",
+        "quantityPerAdult": 1,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "oil",
+        "quantityPerAdult": 5,
+        "unit": "ml"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "اخلط اللحم المفروم مع البصل المبشور والبقدونس والملح والفلفل.",
+        "شكّل الخليط على شكل أصابع.",
+        "ضعها في صينية مع شرائح الطماطم واخبزها في فرن حرارته 200 درجة لمدة 20 دقيقة.",
+        "قدّم الكفتة مع الخبز."
+      ],
+      "en": [
+        "Mix the minced beef with grated onion, parsley, salt and pepper.",
+        "Shape the mix into fingers.",
+        "Put them in a tray with sliced tomato and bake at 200 degrees for 20 minutes.",
+        "Serve the kofta with the bread."
+      ]
+    },
+    "icon": "🍖"
+  },
+  {
+    "id": "fish-airfryer",
+    "name": {
+      "ar": "سمك مقرمش بالقلاية الهوائية",
+      "en": "Air fryer fish with lemon"
+    },
+    "mealTypes": [
+      "dinner",
+      "lunch"
+    ],
+    "equipment": [
+      "airFryer"
+    ],
+    "allergens": [
+      "fish"
+    ],
+    "ingredients": [
+      {
+        "ingredientId": "white-fish",
+        "quantityPerAdult": 180,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "lemon",
+        "quantityPerAdult": 30,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "garlic",
+        "quantityPerAdult": 4,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "potato",
+        "quantityPerAdult": 120,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "oil",
+        "quantityPerAdult": 10,
+        "unit": "ml"
+      },
+      {
+        "ingredientId": "salt",
+        "quantityPerAdult": 3,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "pepper",
+        "quantityPerAdult": 1,
+        "unit": "g"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "تبّل السمك بالثوم والملح والفلفل وعصير الليمون.",
+        "قطّع البطاطس شرائح رفيعة وامزجها بالزيت.",
+        "ضع السمك والبطاطس في القلاية الهوائية على 190 درجة لمدة 12 دقيقة.",
+        "قدّم السمك مع شرائح الليمون."
+      ],
+      "en": [
+        "Season the fish with garlic, salt, pepper and lemon juice.",
+        "Cut the potato into thin slices and mix with the oil.",
+        "Cook the fish and potato in the air fryer at 190 degrees for 12 minutes.",
+        "Serve the fish with lemon slices."
+      ]
+    },
+    "icon": "🐟"
+  },
+  {
+    "id": "beef-burger-pan",
+    "name": {
+      "ar": "برجر لحم بالمقلاة",
+      "en": "Beef burger in the pan"
+    },
+    "mealTypes": [
+      "dinner"
+    ],
+    "equipment": [
+      "pan"
+    ],
+    "allergens": [
+      "beef",
+      "gluten",
+      "dairy",
+      "onion"
+    ],
+    "ingredients": [
+      {
+        "ingredientId": "beef",
+        "quantityPerAdult": 130,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "burger-bun",
+        "quantityPerAdult": 1,
+        "unit": "piece"
+      },
+      {
+        "ingredientId": "cheese",
+        "quantityPerAdult": 20,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "tomato",
+        "quantityPerAdult": 40,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "lettuce",
+        "quantityPerAdult": 20,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "onion",
+        "quantityPerAdult": 20,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "salt",
+        "quantityPerAdult": 2,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "pepper",
+        "quantityPerAdult": 1,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "oil",
+        "quantityPerAdult": 5,
+        "unit": "ml"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "تبّل اللحم المفروم بالملح والفلفل وشكّله على هيئة قرص.",
+        "اطهه في مقلاة بالزيت 4 دقائق من كل جهة.",
+        "أضف الجبنة فوقه حتى تذوب.",
+        "ضعه في الخبز مع الطماطم والخس والبصل."
+      ],
+      "en": [
+        "Season the minced beef with salt and pepper and shape it into a patty.",
+        "Cook it in an oiled pan for 4 minutes on each side.",
+        "Put the cheese on top until it melts.",
+        "Place it in the bun with tomato, lettuce and onion."
+      ]
+    },
+    "icon": "🍔"
+  },
+  {
+    "id": "vegetable-soup",
+    "name": {
+      "ar": "شوربة خضار",
+      "en": "Vegetable soup"
+    },
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "equipment": [
+      "pot"
+    ],
+    "allergens": [
+      "onion",
+      "gluten",
+      "dairy"
+    ],
+    "ingredients": [
+      {
+        "ingredientId": "potato",
+        "quantityPerAdult": 150,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "carrot",
+        "quantityPerAdult": 80,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "tomato",
+        "quantityPerAdult": 100,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "onion",
+        "quantityPerAdult": 40,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "lentils",
+        "quantityPerAdult": 50,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "oil",
+        "quantityPerAdult": 10,
+        "unit": "ml"
+      },
+      {
+        "ingredientId": "water",
+        "quantityPerAdult": 400,
+        "unit": "ml"
+      },
+      {
+        "ingredientId": "salt",
+        "quantityPerAdult": 3,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "pepper",
+        "quantityPerAdult": 1,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "flatbread",
+        "quantityPerAdult": 2,
+        "unit": "piece"
+      },
+      {
+        "ingredientId": "yogurt",
+        "quantityPerAdult": 100,
+        "unit": "g"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "قطّع الخضار إلى مكعبات صغيرة.",
+        "اقلِ البصل في الزيت في القدر ثم أضف باقي الخضار والعدس.",
+        "أضف الماء والملح والفلفل واتركها 30 دقيقة على نار هادئة.",
+        "قدّمها ساخنة مع الخبز وقليل من الزبادي."
+      ],
+      "en": [
+        "Cut the vegetables into small cubes.",
+        "Fry the onion in oil in the pot, then add the other vegetables and the lentils.",
+        "Add water, salt and pepper and simmer for 30 minutes.",
+        "Serve hot with the bread and a little yogurt."
+      ]
+    },
+    "icon": "🍲"
+  },
+  {
+    "id": "hummus",
+    "name": {
+      "ar": "حمص بالطحينة مع الخضار",
+      "en": "Hummus with vegetable sticks"
+    },
+    "mealTypes": [
+      "snack"
+    ],
+    "equipment": [],
+    "allergens": [
+      "sesame"
+    ],
+    "ingredients": [
+      {
+        "ingredientId": "chickpeas",
+        "quantityPerAdult": 150,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "tahini",
+        "quantityPerAdult": 40,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "lemon",
+        "quantityPerAdult": 30,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "garlic",
+        "quantityPerAdult": 5,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "cucumber",
+        "quantityPerAdult": 100,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "carrot",
+        "quantityPerAdult": 80,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "oil",
+        "quantityPerAdult": 10,
+        "unit": "ml"
+      },
+      {
+        "ingredientId": "salt",
+        "quantityPerAdult": 2,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "water",
+        "quantityPerAdult": 60,
+        "unit": "ml"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "استخدم حمصًا مسلوقًا ومصفّى.",
+        "اخلط الحمص والطحينة والثوم وعصير الليمون والملح والماء حتى يصبح ناعمًا.",
+        "ضعه في طبق وأضف الزيت فوقه.",
+        "قدّمه مع أصابع الخيار والجزر."
+      ],
+      "en": [
+        "Use boiled and drained chickpeas.",
+        "Blend the chickpeas, tahini, garlic, lemon juice, salt and water until smooth.",
+        "Put it in a bowl and pour the oil on top.",
+        "Serve with cucumber and carrot sticks."
+      ]
+    },
+    "icon": "🥣"
+  },
+  {
+    "id": "cucumber-yogurt-salad",
+    "name": {
+      "ar": "سلطة زبادي بالخيار واللوز",
+      "en": "Cucumber yogurt salad with almonds"
+    },
+    "mealTypes": [
+      "snack",
+      "lunch",
+      "dinner"
+    ],
+    "equipment": [],
+    "allergens": [
+      "dairy",
+      "nuts"
+    ],
+    "ingredients": [
+      {
+        "ingredientId": "yogurt",
+        "quantityPerAdult": 250,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "cucumber",
+        "quantityPerAdult": 150,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "tomato",
+        "quantityPerAdult": 80,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "garlic",
+        "quantityPerAdult": 3,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "almonds",
+        "quantityPerAdult": 15,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "salt",
+        "quantityPerAdult": 2,
+        "unit": "g"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "قطّع الخيار والطماطم إلى مكعبات صغيرة.",
+        "افرم الثوم واخلطه مع الزبادي والملح.",
+        "أضف الخضار إلى الزبادي وقلّب.",
+        "قدّمها باردة مع اللوز المقطّع فوقها."
+      ],
+      "en": [
+        "Cut the cucumber and tomato into small cubes.",
+        "Mince the garlic and mix it with the yogurt and salt.",
+        "Add the vegetables to the yogurt and stir.",
+        "Serve cold with chopped almonds on top."
+      ]
+    },
+    "icon": "🥗"
+  },
+  {
+    "id": "roasted-chickpeas-airfryer",
+    "name": {
+      "ar": "حمص مقرمش بالقلاية الهوائية",
+      "en": "Air fryer roasted chickpeas"
+    },
+    "mealTypes": [
+      "snack"
+    ],
+    "equipment": [
+      "airFryer"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "ingredients": [
+      {
+        "ingredientId": "chickpeas",
+        "quantityPerAdult": 150,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "oil",
+        "quantityPerAdult": 10,
+        "unit": "ml"
+      },
+      {
+        "ingredientId": "salt",
+        "quantityPerAdult": 2,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "pepper",
+        "quantityPerAdult": 1,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "lemon",
+        "quantityPerAdult": 60,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "cucumber",
+        "quantityPerAdult": 120,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "tomato",
+        "quantityPerAdult": 80,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "yogurt",
+        "quantityPerAdult": 100,
+        "unit": "g"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "استخدم حمصًا مسلوقًا وجفّفه جيدًا.",
+        "اخلطه مع الزيت والملح والفلفل.",
+        "ضعه في القلاية الهوائية على 190 درجة لمدة 15 دقيقة مع الرج مرة واحدة.",
+        "قدّمه مع الزبادي والخيار والطماطم وعصير الليمون."
+      ],
+      "en": [
+        "Use boiled chickpeas and dry them well.",
+        "Mix them with the oil, salt and pepper.",
+        "Cook in the air fryer at 190 degrees for 15 minutes, shaking once.",
+        "Serve with yogurt, cucumber, tomato and lemon juice."
+      ]
+    },
+    "icon": "🥜"
+  },
+  {
+    "id": "potato-wedges-airfryer",
+    "name": {
+      "ar": "بطاطس ودجز بالقلاية الهوائية",
+      "en": "Air fryer potato wedges"
+    },
+    "mealTypes": [
+      "snack",
+      "dinner"
+    ],
+    "equipment": [
+      "airFryer"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "ingredients": [
+      {
+        "ingredientId": "potato",
+        "quantityPerAdult": 350,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "oil",
+        "quantityPerAdult": 10,
+        "unit": "ml"
+      },
+      {
+        "ingredientId": "salt",
+        "quantityPerAdult": 3,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "pepper",
+        "quantityPerAdult": 1,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "garlic",
+        "quantityPerAdult": 3,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "cheese",
+        "quantityPerAdult": 50,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "yogurt",
+        "quantityPerAdult": 100,
+        "unit": "g"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "اغسل البطاطس وقطّعها إلى أصابع سميكة.",
+        "اخلطها مع الزيت والملح والفلفل والثوم.",
+        "ضعها في القلاية الهوائية على 200 درجة لمدة 20 دقيقة.",
+        "قدّمها ساخنة مع الجبنة المبشورة والزبادي."
+      ],
+      "en": [
+        "Wash the potatoes and cut them into thick wedges.",
+        "Mix them with the oil, salt, pepper and garlic.",
+        "Cook in the air fryer at 200 degrees for 20 minutes.",
+        "Serve hot with grated cheese and yogurt."
+      ]
+    },
+    "icon": "🍟"
+  },
+  {
+    "id": "cheese-sambousek-airfryer",
+    "name": {
+      "ar": "سمبوسة جبنة بالقلاية الهوائية",
+      "en": "Air fryer cheese sambousek"
+    },
+    "mealTypes": [
+      "snack"
+    ],
+    "equipment": [
+      "airFryer"
+    ],
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "ingredients": [
+      {
+        "ingredientId": "sambousek-pastry",
+        "quantityPerAdult": 5,
+        "unit": "piece"
+      },
+      {
+        "ingredientId": "cheese",
+        "quantityPerAdult": 60,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "parsley",
+        "quantityPerAdult": 5,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "oil",
+        "quantityPerAdult": 10,
+        "unit": "ml"
+      },
+      {
+        "ingredientId": "salt",
+        "quantityPerAdult": 1,
+        "unit": "g"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "اخلط الجبنة المبشورة مع البقدونس المفروم.",
+        "ضع الحشوة في وسط كل ورقة عجين واطوِها على شكل مثلث.",
+        "ادهنها بقليل من الزيت.",
+        "ضعها في القلاية الهوائية على 180 درجة لمدة 8 دقائق."
+      ],
+      "en": [
+        "Mix the grated cheese with the chopped parsley.",
+        "Put the filling in the middle of each pastry sheet and fold it into a triangle.",
+        "Brush them with a little oil.",
+        "Cook in the air fryer at 180 degrees for 8 minutes."
+      ]
+    },
+    "icon": "🥟"
+  },
+  {
+    "id": "tuna-sandwich",
+    "name": {
+      "ar": "ساندويش تونة",
+      "en": "Tuna sandwich"
+    },
+    "mealTypes": [
+      "snack",
+      "lunch"
+    ],
+    "equipment": [],
+    "allergens": [
+      "fish",
+      "gluten"
+    ],
+    "ingredients": [
+      {
+        "ingredientId": "tuna",
+        "quantityPerAdult": 60,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "flatbread",
+        "quantityPerAdult": 2,
+        "unit": "piece"
+      },
+      {
+        "ingredientId": "tomato",
+        "quantityPerAdult": 50,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "lettuce",
+        "quantityPerAdult": 20,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "cucumber",
+        "quantityPerAdult": 40,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "salt",
+        "quantityPerAdult": 1,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "pepper",
+        "quantityPerAdult": 1,
+        "unit": "g"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "صفّي التونة وفتّتها بالشوكة.",
+        "أضف الملح والفلفل وقليلًا من الطماطم المقطّعة.",
+        "وزّع الخليط على الخبز مع الخس والخيار.",
+        "لفّ الخبز وقدّمه."
+      ],
+      "en": [
+        "Drain the tuna and flake it with a fork.",
+        "Add salt, pepper and some chopped tomato.",
+        "Spread the mix on the bread with lettuce and cucumber.",
+        "Roll up the bread and serve."
+      ]
+    },
+    "icon": "🥪"
+  },
+  {
+    "id": "peanut-butter-banana-toast",
+    "name": {
+      "ar": "توست زبدة الفول السوداني والموز",
+      "en": "Peanut butter banana toast"
+    },
+    "mealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "equipment": [],
+    "allergens": [
+      "gluten",
+      "peanuts"
+    ],
+    "ingredients": [
+      {
+        "ingredientId": "flatbread",
+        "quantityPerAdult": 2,
+        "unit": "piece"
+      },
+      {
+        "ingredientId": "peanut-butter",
+        "quantityPerAdult": 50,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "banana",
+        "quantityPerAdult": 150,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "dates",
+        "quantityPerAdult": 40,
+        "unit": "g"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "حمّص الخبز إن أحببت.",
+        "ادهن زبدة الفول السوداني على الخبز.",
+        "قطّع الموز إلى شرائح ورتّبها فوق الزبدة.",
+        "أضف التمر المقطّع فوقه وقدّمه."
+      ],
+      "en": [
+        "Toast the bread if you like.",
+        "Spread the peanut butter on the bread.",
+        "Slice the banana and place it on the peanut butter.",
+        "Top with chopped dates and serve."
+      ]
+    },
+    "icon": "🍞"
+  },
+  {
+    "id": "date-oat-porridge",
+    "name": {
+      "ar": "شوفان بالتمر والحليب",
+      "en": "Date and oat porridge"
+    },
+    "mealTypes": [
+      "breakfast"
+    ],
+    "equipment": [
+      "microwave"
+    ],
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "ingredients": [
+      {
+        "ingredientId": "oats",
+        "quantityPerAdult": 60,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "milk",
+        "quantityPerAdult": 250,
+        "unit": "ml"
+      },
+      {
+        "ingredientId": "dates",
+        "quantityPerAdult": 50,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "banana",
+        "quantityPerAdult": 60,
+        "unit": "g"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "ضع الشوفان والحليب في وعاء مناسب للميكروويف.",
+        "سخّنه 3 دقائق وقلّبه في المنتصف.",
+        "أضف التمر المقطّع وشرائح الموز.",
+        "قدّمه دافئًا."
+      ],
+      "en": [
+        "Put the oats and milk in a microwave-safe bowl.",
+        "Heat for 3 minutes and stir halfway.",
+        "Add the chopped dates and banana slices.",
+        "Serve warm."
+      ]
+    },
+    "icon": "🥣"
+  },
+  {
+    "id": "egg-mug-microwave",
+    "name": {
+      "ar": "بيض بالجبنة في كوب",
+      "en": "Cheese egg mug"
+    },
+    "mealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "equipment": [
+      "microwave"
+    ],
+    "allergens": [
+      "eggs",
+      "dairy",
+      "gluten"
+    ],
+    "ingredients": [
+      {
+        "ingredientId": "egg",
+        "quantityPerAdult": 3,
+        "unit": "piece"
+      },
+      {
+        "ingredientId": "cheese",
+        "quantityPerAdult": 30,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "milk",
+        "quantityPerAdult": 30,
+        "unit": "ml"
+      },
+      {
+        "ingredientId": "flatbread",
+        "quantityPerAdult": 1,
+        "unit": "piece"
+      },
+      {
+        "ingredientId": "tomato",
+        "quantityPerAdult": 50,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "salt",
+        "quantityPerAdult": 1,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "pepper",
+        "quantityPerAdult": 1,
+        "unit": "g"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "اخفق البيض مع الحليب والملح والفلفل في كوب كبير.",
+        "أضف الجبنة المبشورة والطماطم المقطّعة.",
+        "سخّنه في الميكروويف دقيقتين مع التقليب مرة واحدة.",
+        "قدّمه مع الخبز."
+      ],
+      "en": [
+        "Whisk the eggs with the milk, salt and pepper in a large mug.",
+        "Add the grated cheese and chopped tomato.",
+        "Microwave for two minutes, stirring once.",
+        "Serve with the bread."
+      ]
+    },
+    "icon": "🍳"
+  }
+]

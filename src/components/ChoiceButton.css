@@ -1,0 +1,79 @@
+/*
+ * FILE: src/components/ChoiceButton.css
+ * PURPOSE: Looks of the toggle card. Everything that could change size (border, font weight, height) is CONSTANT
+ *          between selected and not selected, so tapping never moves the page.
+ * USED BY: ChoiceButton.tsx
+ */
+
+.choice-button {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  inline-size: 100%;
+  min-block-size: var(--choice-min);
+  padding: var(--space-3) var(--space-2);
+  background: var(--color-surface);
+  color: var(--color-text);
+  /* Constant 2px border: only the colour changes when selected. */
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 1px 3px var(--color-shadow);
+  /* Constant weight: bold on select would make the text wider and re-wrap it. */
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+  transition: transform var(--duration) var(--ease);
+}
+
+.choice-button.is-selected {
+  border-color: var(--color-primary);
+  background: var(--color-selected-bg);
+}
+
+.choice-button:active {
+  transform: scale(0.97);
+}
+
+@media (hover: hover) {
+  .choice-button:hover {
+    border-color: var(--color-primary);
+  }
+}
+
+/* The label is at most 2 lines; 2lh keeps 1-line and 2-line labels the same height. */
+.choice-button__label {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+  min-block-size: 2lh;
+  max-inline-size: 100%;
+  font-size: var(--font-size-small);
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+/* Check badge: slot always present at the top corner, only its opacity changes. */
+.choice-button__badge {
+  position: absolute;
+  inset-block-start: var(--space-1);
+  inset-inline-end: var(--space-1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: 22px;
+  block-size: 22px;
+  border-radius: var(--radius-pill);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  opacity: 0;
+  transition: opacity var(--duration) var(--ease);
+}
+
+.choice-button.is-selected .choice-button__badge {
+  opacity: 1;
+}

@@ -1,0 +1,294 @@
+{
+  "lastUpdated": "2026-11-28",
+  "currency": "SAR",
+  "isSample": true,
+  "prices": {
+    "chicken": {
+      "general": {
+        "unit": "kg",
+        "priceSAR": 17.5,
+        "needs_review": false
+      }
+    },
+    "lamb": {
+      "general": {
+        "unit": "kg",
+        "priceSAR": 50,
+        "needs_review": false
+      }
+    },
+    "beef": {
+      "general": {
+        "unit": "kg",
+        "priceSAR": 55,
+        "needs_review": false
+      }
+    },
+    "shrimp": {
+      "general": {
+        "unit": "kg",
+        "priceSAR": 55,
+        "needs_review": true
+      }
+    },
+    "tuna": {
+      "general": {
+        "unit": "kg",
+        "priceSAR": 52.63,
+        "needs_review": false
+      }
+    },
+    "egg": {
+      "general": {
+        "unit": "piece",
+        "priceSAR": 1,
+        "needs_review": false
+      }
+    },
+    "cheese": {
+      "general": {
+        "unit": "kg",
+        "priceSAR": 42.86,
+        "needs_review": false
+      }
+    },
+    "labneh": {
+      "general": {
+        "unit": "kg",
+        "priceSAR": 40,
+        "needs_review": false
+      }
+    },
+    "milk": {
+      "general": {
+        "unit": "litre",
+        "priceSAR": 6,
+        "needs_review": false
+      }
+    },
+    "rice": {
+      "general": {
+        "unit": "kg",
+        "priceSAR": 8.8,
+        "needs_review": false
+      }
+    },
+    "flatbread": {
+      "general": {
+        "unit": "piece",
+        "priceSAR": 0.2,
+        "needs_review": false
+      }
+    },
+    "pasta": {
+      "general": {
+        "unit": "kg",
+        "priceSAR": 13.33,
+        "needs_review": false
+      }
+    },
+    "bulgur": {
+      "general": {
+        "unit": "kg",
+        "priceSAR": 9,
+        "needs_review": true
+      }
+    },
+    "lentils": {
+      "general": {
+        "unit": "kg",
+        "priceSAR": 7.5,
+        "needs_review": false
+      }
+    },
+    "chickpeas": {
+      "general": {
+        "unit": "kg",
+        "priceSAR": 9,
+        "needs_review": true
+      }
+    },
+    "fava-beans": {
+      "general": {
+        "unit": "kg",
+        "priceSAR": 13,
+        "needs_review": false
+      }
+    },
+    "almonds": {
+      "general": {
+        "unit": "kg",
+        "priceSAR": 70,
+        "needs_review": true
+      }
+    },
+    "peanuts": {
+      "general": {
+        "unit": "kg",
+        "priceSAR": 16,
+        "needs_review": true
+      }
+    },
+    "zaatar": {
+      "general": {
+        "unit": "kg",
+        "priceSAR": 60,
+        "needs_review": false
+      }
+    },
+    "onion": {
+      "general": {
+        "unit": "kg",
+        "priceSAR": 7.5,
+        "needs_review": false
+      }
+    },
+    "tomato": {
+      "general": {
+        "unit": "kg",
+        "priceSAR": 13,
+        "needs_review": false
+      }
+    },
+    "cucumber": {
+      "general": {
+        "unit": "kg",
+        "priceSAR": 8,
+        "needs_review": false
+      }
+    },
+    "lettuce": {
+      "general": {
+        "unit": "kg",
+        "priceSAR": 8,
+        "needs_review": false
+      }
+    },
+    "carrot": {
+      "general": {
+        "unit": "kg",
+        "priceSAR": 8,
+        "needs_review": false
+      }
+    },
+    "eggplant": {
+      "general": {
+        "unit": "kg",
+        "priceSAR": 5,
+        "needs_review": true
+      }
+    },
+    "okra": {
+      "general": {
+        "unit": "kg",
+        "priceSAR": 14,
+        "needs_review": true
+      }
+    },
+    "bell-pepper": {
+      "general": {
+        "unit": "kg",
+        "priceSAR": 9,
+        "needs_review": false
+      }
+    },
+    "garlic": {
+      "general": {
+        "unit": "kg",
+        "priceSAR": 10,
+        "needs_review": false
+      }
+    },
+    "parsley": {
+      "general": {
+        "unit": "kg",
+        "priceSAR": 12,
+        "needs_review": true
+      }
+    },
+    "lemon": {
+      "general": {
+        "unit": "kg",
+        "priceSAR": 10,
+        "needs_review": false
+      }
+    },
+    "dates": {
+      "general": {
+        "unit": "kg",
+        "priceSAR": 15,
+        "needs_review": false
+      }
+    },
+    "wheat": {
+      "general": {
+        "unit": "kg",
+        "priceSAR": 9,
+        "needs_review": true
+      }
+    },
+    "potato": {
+      "general": {
+        "unit": "kg",
+        "priceSAR": 8.5,
+        "needs_review": false
+      }
+    },
+    "yogurt": {
+      "general": {
+        "unit": "kg",
+        "priceSAR": 12.5,
+        "needs_review": false
+      }
+    },
+    "tahini": {
+      "general": {
+        "unit": "kg",
+        "priceSAR": 35,
+        "needs_review": true
+      }
+    },
+    "white-fish": {
+      "general": {
+        "unit": "kg",
+        "priceSAR": 30,
+        "needs_review": true
+      }
+    },
+    "burger-bun": {
+      "general": {
+        "unit": "piece",
+        "priceSAR": 1,
+        "needs_review": true
+      }
+    },
+    "oats": {
+      "general": {
+        "unit": "kg",
+        "priceSAR": 17,
+        "needs_review": false
+      }
+    },
+    "peanut-butter": {
+      "general": {
+        "unit": "kg",
+        "priceSAR": 34.31,
+        "needs_review": false
+      }
+    },
+    "banana": {
+      "general": {
+        "unit": "kg",
+        "priceSAR": 7,
+        "needs_review": false
+      }
+    },
+    "sambousek-pastry": {
+      "general": {
+        "unit": "piece",
+        "priceSAR": 0.6,
+        "needs_review": true
+      }
+    }
+  }
+}

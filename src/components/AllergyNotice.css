@@ -1,0 +1,13 @@
+/*
+ * FILE: src/components/AllergyNotice.css
+ * PURPOSE: A soft yellow box for the allergy reminder (text keeps the normal dark colour for contrast).
+ * USED BY: AllergyNotice.tsx
+ */
+
+.allergy-notice {
+  padding: var(--space-3) var(--space-4);
+  background: var(--color-notice-bg);
+  color: var(--color-text);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-small);
+}
