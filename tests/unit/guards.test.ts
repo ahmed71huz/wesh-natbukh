@@ -224,10 +224,15 @@ describe('guard 5: no dangerous or tracking-capable APIs in src', () => {
 const URL_RE = /https?:\/\/[^\s'"`)<>]*/g;
 const ALLOWED_URL = ['http', '://www.w3.org/2000/svg'].join('');
 
+// The one outside address the app links to (owner-approved WhatsApp sharing), allowed in this one file only.
+const SHARE_FILE = 'src/logic/share.ts';
+const SHARE_URL = ['http', 's://wa.me/'].join('');
+
 function badUrls(path: string, text: string): string[] {
   const hits: string[] = [];
   text.split('\n').forEach((line, i) => {
     for (const m of line.matchAll(URL_RE)) {
+      if (path === SHARE_FILE && m[0] === SHARE_URL) continue;
       if (m[0] !== ALLOWED_URL) hits.push(`${path}:${i + 1} ${m[0]}`);
     }
   });
@@ -252,6 +257,9 @@ describe('guard 6: no external URLs (only the SVG namespace)', () => {
     const bad = ['const u = "ht', 'tps://example.com/a";'].join('');
     expect(badUrls('s.ts', bad)).toHaveLength(1);
     expect(badUrls('s.ts', `<svg xmlns="${ALLOWED_URL}">`)).toHaveLength(0);
+    expect(badUrls(SHARE_FILE, `const u = '${SHARE_URL}';`)).toHaveLength(0);
+    expect(badUrls('s.ts', `const u = '${SHARE_URL}';`)).toHaveLength(1);
+    expect(badUrls(SHARE_FILE, `const u = '${SHARE_URL}9660000';`)).toHaveLength(1);
   });
 });
 

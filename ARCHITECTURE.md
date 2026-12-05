@@ -786,3 +786,8 @@ L-1 budget over a measured baseline; L-2/L-8/L-9/L-14/L-15/L-22/L-45/L-49/L-57/L
 10. Ingredient grid shows about 60-80 buttons grouped by `category` (a data field added to the Ingredient entity for usability); this is organisation, not a new feature.
 11. (Removed: T-16 no longer needs npm or GitHub; the SVG glyphs are drawn in the repo.)
 12. Emoji look differs per OS and is rendered in the user's system emoji font. Risks: (a) a different picture or colour per device (accepted, labels carry the meaning); (b) very old systems may show an empty box for newer emoji (mitigated by the Emoji 12.0 allowlist in `scripts/emoji-allowlist.json`); (c) glyph metrics differ, which could shift layout (mitigated by the fixed-size `.icon` box, `line-height: 1`, `overflow: hidden`, and the layout-shift gate in T-19); (d) screenshots and Lighthouse runs on a machine without an emoji font show boxes (the e2e machine must have one; Playwright Chromium on Windows has Segoe UI Emoji). Test that no icon needs a network request: T-07 unit test and T-19 privacy test (section 9).
+
+## Send by WhatsApp (added 2026-12-05)
+
+- `src/logic/share.ts`: pure `mergeMissing`, `buildShareText`, `whatsappUrl`. `src/components/ShareBar.tsx`: the sticky bar on the results screen. `WizardState.picked` holds the ticked recipe ids.
+- Guard 6 (no outside addresses) has one exception: the exact `wa.me` base address, only in `src/logic/share.ts`. It is a link the user opens, not a request, so the CSP is unchanged.

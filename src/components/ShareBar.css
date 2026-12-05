@@ -1,0 +1,36 @@
+/*
+ * FILE: src/components/ShareBar.css
+ * PURPOSE: Look of the WhatsApp bar: it sticks to the bottom of the screen while the results scroll.
+ * USED BY: ShareBar.tsx.
+ */
+
+.share-bar {
+  position: sticky;
+  inset-block-end: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  margin-inline: calc(var(--space-4) * -1);
+  padding: var(--space-2) var(--space-4) var(--space-3);
+  background: var(--color-bg);
+  border-block-start: 1px solid var(--color-border);
+}
+
+/* Reserved height even when empty, so the button never moves. */
+.share-bar__hint {
+  min-block-size: 1.5lh;
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-small);
+  text-align: center;
+}
+
+.share-bar__button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  inline-size: 100%;
+  min-block-size: 56px;
+  text-decoration: none;
+}

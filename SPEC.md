@@ -192,3 +192,11 @@ US-11: As a visitor, I want a back option on every screen without losing my choi
 - 2026-11-23: created
 - 2026-11-23: spec-gap, icon approach changed by architect (native emoji + original CC0 SVG glyphs, no icon files or third-party icon set); reworded AC-A1, AC-A2 and A-18 only, no thresholds or methods changed.
 - 2026-11-28: owner decision, AC-D4 relaxed (was: 100 percent of entries `needs_review: true` while sample); matching D-SAMPLE rule in ARCHITECTURE.md and validator.
+
+## Added after v1: send meals by WhatsApp (owner request, 2026-12-05)
+
+- AC-W1: each result card has a tick box under it; ticks stay while moving between screens (kept in memory only).
+- AC-W2: with nothing ticked the send button is disabled; with one or more it is a link to `wa.me` with the ticked meals, people, one combined list of missing ingredients, the approximate total, the allergy notice, the sample-price notice while it applies, and the site address.
+- AC-W3: nothing is sent or requested until the user opens the link; no phone number is asked for or stored.
+- AC-W4: only meals still shown in the results are included.
+- The site is now deployed at https://wesh-natbukh.vercel.app/ (this replaces the version-1 "no deploy" limit).

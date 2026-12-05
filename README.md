@@ -2,6 +2,10 @@
 
 A small phone-first website (Arabic by default, English too) that helps budget-conscious people decide what to cook. You pick the meal type, how many people, what you already have, your kitchen equipment, allergies and a budget. The app shows recipes you can make and what you still need to buy, with approximate prices. It is a static React + Vite site: no backend, no database, no accounts. All data lives in JSON files inside the project.
 
+**Live demo:** https://wesh-natbukh.vercel.app/
+
+Tick one or more meals on the results screen and send them by WhatsApp with one combined shopping list.
+
 <img src="docs/screenshot.png" alt="Results screen on a phone: recipes with the cost of the missing ingredients" width="300">
 
 ## Run it
@@ -92,7 +96,7 @@ PORT=4200 DIST_DIR=.tmp/dist-qa npm run test:e2e
 - Some prices are still SAMPLE prices (`needs_review: true`). The app says so on the results screen while any remain.
 - Emoji icons look different on each device and operating system (the user's own emoji font draws them). Labels carry the meaning, not the picture.
 - There are no stores yet: prices are one general price per ingredient, not per shop.
-- The site is not deployed anywhere. It runs on your computer (`npm run dev`, or `npm run build` then `npm run preview`).
+- The WhatsApp message is only prepared by the site: you pick the contact and press send. The budget is checked for each meal on its own, so several ticked meals together can cost more than the budget.
 - Choices are kept in memory only. Reloading the page returns to the Welcome screen.
 
 ## Decisions

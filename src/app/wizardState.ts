@@ -35,6 +35,7 @@ export interface WizardState {
   equipment: EquipmentId[];
   excludedTags: AllergenTagId[];
   budget: number; // in SAR
+  picked: string[]; // recipe ids ticked on the results screen, to send by WhatsApp
 }
 
 export type WizardAction =
@@ -47,6 +48,7 @@ export type WizardAction =
   | { type: 'toggleEquipment'; id: EquipmentId }
   | { type: 'toggleAllergen'; tag: AllergenTagId }
   | { type: 'setBudget'; value: number }
+  | { type: 'togglePicked'; id: string }
   | { type: 'applySeed'; state: Partial<WizardState> }; // sets started: true
 
 // The state when the app opens. Arrays are empty; numbers come from config.ts.
@@ -60,6 +62,7 @@ export const initialWizardState: WizardState = {
   equipment: [],
   excludedTags: [],
   budget: DEFAULT_BUDGET,
+  picked: [],
 };
 
 /** Keeps `value` between `min` and `max` (inclusive). */
@@ -127,6 +130,8 @@ export function wizardReducer(state: WizardState, action: WizardAction): WizardS
       if (Number.isNaN(action.value)) return state;
       return { ...state, budget: snapBudget(action.value) };
     }
+    case 'togglePicked':
+      return { ...state, picked: toggle(state.picked, action.id) };
     case 'applySeed': {
       const next = { ...state, ...pickKnownKeys(action.state), started: true };
       // Make sure a seed can never break the household-size rule.
