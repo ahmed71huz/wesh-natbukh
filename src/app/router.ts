@@ -23,12 +23,14 @@ export type Route =
   | { name: 'allergies' }
   | { name: 'budget' }
   | { name: 'results' }
-  | { name: 'recipe'; id: string };
+  | { name: 'recipe'; id: string }
+  | { name: 'dishes' } // the list of all meals (skips the wizard questions)
+  | { name: 'dish'; id: string }; // one meal opened from that list
 
 // Routes that have no extra parameter, in wizard order. Used for parsing.
-type SimpleName = Exclude<Route['name'], 'recipe'>;
+type SimpleName = Exclude<Route['name'], 'recipe' | 'dish'>;
 const SIMPLE_ROUTES: readonly SimpleName[] = [
-  'welcome', 'meal', 'people', 'ingredients', 'equipment', 'allergies', 'budget', 'results',
+  'welcome', 'meal', 'people', 'ingredients', 'equipment', 'allergies', 'budget', 'results', 'dishes',
 ];
 // Only safe recipe ids are accepted: lowercase letters, digits, dashes, up to 60 characters.
 const RECIPE_ID = /^[a-z0-9-]{1,60}$/;
@@ -42,8 +44,8 @@ export function parseRoute(hash: string): Route {
   if (!match) return { name: 'welcome' };
   const first = match[1];
   const rest = match[2];
-  if (first === 'recipe') {
-    return rest !== undefined && RECIPE_ID.test(rest) ? { name: 'recipe', id: rest } : { name: 'welcome' };
+  if (first === 'recipe' || first === 'dish') {
+    return rest !== undefined && RECIPE_ID.test(rest) ? { name: first, id: rest } : { name: 'welcome' };
   }
   const found = SIMPLE_ROUTES.find((n) => n === first);
   // Simple routes take no extra path part ('#/meal/x' is unknown).
@@ -53,7 +55,7 @@ export function parseRoute(hash: string): Route {
 /** The opposite of parseRoute: { name: 'meal' } -> '#/meal'. */
 export function routeToHash(route: Route): string {
   if (route.name === 'welcome') return '#/';
-  if (route.name === 'recipe') return `#/recipe/${route.id}`;
+  if (route.name === 'recipe' || route.name === 'dish') return `#/${route.name}/${route.id}`;
   return `#/${route.name}`;
 }
 
@@ -69,6 +71,8 @@ export function parentRoute(route: Route): Route | null {
     case 'budget': return { name: 'allergies' };
     case 'results': return { name: 'budget' };
     case 'recipe': return { name: 'results' };
+    case 'dishes': return { name: 'welcome' };
+    case 'dish': return { name: 'dishes' };
   }
 }
 

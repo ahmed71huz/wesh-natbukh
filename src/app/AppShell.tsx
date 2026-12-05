@@ -22,7 +22,7 @@ import './AppShell.css';
 // The wizard steps shown in the header: meal = 1 ... budget = 6. Other screens show no step text.
 const STEP_ROUTES: readonly Route['name'][] = ['meal', 'people', 'ingredients', 'equipment', 'allergies', 'budget'];
 // Screens that need the recipe data. If loading it failed, we show the error state instead of them.
-const DATA_ROUTES: readonly Route['name'][] = ['ingredients', 'equipment', 'allergies', 'results', 'recipe'];
+const DATA_ROUTES: readonly Route['name'][] = ['ingredients', 'equipment', 'allergies', 'results', 'recipe', 'dishes', 'dish'];
 
 /** Friendly message with a Reload button, shown when the data could not be loaded. */
 function DataErrorState() {

@@ -26,6 +26,9 @@ import { AllergyNotice } from '@/components/AllergyNotice';
 import { Icon } from '@/components/Icon';
 import { Money } from '@/components/Money';
 import { Num } from '@/components/Num';
+import { DishExtras } from '@/components/DishExtras';
+import { ShareBar } from '@/components/ShareBar';
+import { hasUnreviewedPrices } from '@/logic/prices';
 import './RecipeDetailScreen.css';
 
 export function RecipeDetailScreen() {
@@ -33,7 +36,9 @@ export function RecipeDetailScreen() {
   const wizard = useWizard();
   const data = useData();
   const route = useRoute();
-  const id = route.name === 'recipe' ? route.id : '';
+  const id = route.name === 'recipe' || route.name === 'dish' ? route.id : '';
+  // 'dish' = opened from the list of all meals: we know nothing about the kitchen, so everything is to be bought.
+  const direct = route.name === 'dish';
 
   const recipe = data.status === 'ready' ? data.data.recipes.find((r) => r.id === id) : undefined;
 
@@ -45,13 +50,13 @@ export function RecipeDetailScreen() {
       return calculateRecipeCost(recipe, {
         adults: wizard.adults,
         children: wizard.children,
-        onHand: new Set(wizard.onHand),
+        onHand: new Set(direct ? [] : wizard.onHand),
         prices: data.data.prices,
       });
     } catch {
       return null;
     }
-  }, [data, recipe, wizard.adults, wizard.children, wizard.onHand]);
+  }, [data, recipe, direct, wizard.adults, wizard.children, wizard.onHand]);
 
   if (data.status !== 'ready') {
     // 'loading' (the 'error' case is replaced by AppShell before this screen is shown).
@@ -70,9 +75,9 @@ export function RecipeDetailScreen() {
             type="button"
             className="btn-primary recipe-detail__back"
             data-testid="back-to-results-button"
-            onClick={() => navigate({ name: 'results' }, { replace: true })}
+            onClick={() => navigate({ name: direct ? 'dishes' : 'results' }, { replace: true })}
           >
-            {t('detail.back_to_results')}
+            {t(direct ? 'dishes.back' : 'detail.back_to_results')}
           </button>
         </div>
       </ScreenLayout>
@@ -108,10 +113,21 @@ export function RecipeDetailScreen() {
   return (
     <ScreenLayout testId="screen-recipe" title={pick(recipe.name)}>
       <div className="recipe-detail" data-testid="recipe-detail">
+        {direct ? (
+          <DishExtras
+            allergenNames={recipe.allergens.map((tag) => {
+              const found = data.data.allergenTags.find((a) => a.id === tag);
+              return found ? pick(found.name) : tag;
+            })}
+          />
+        ) : null}
         <div className="recipe-detail__facts">
+          {/* In direct mode the steppers above already show the numbers. */}
+          {direct ? null : (
           <p className="recipe-detail__fact" data-testid="people-used">
             {t('detail.people', { adults: wizard.adults, children: wizard.children })}
           </p>
+          )}
           <p className="recipe-detail__fact" data-testid="meals-used">
             {t('detail.meal_types')}: {recipe.mealTypes.map((m) => t(`meal.${m}`)).join(' / ')}
           </p>
@@ -178,7 +194,14 @@ export function RecipeDetailScreen() {
           </ol>
         </section>
 
+        {direct && hasUnreviewedPrices(data.data.prices) ? (
+          <p className="recipe-detail__fact" data-testid="sample-prices-notice">
+            {t('results.sample_notice')}
+          </p>
+        ) : null}
+
         <AllergyNotice />
+        {direct ? <ShareBar chosen={[{ recipe, cost }]} samplePrices={hasUnreviewedPrices(data.data.prices)} /> : null}
       </div>
     </ScreenLayout>
   );

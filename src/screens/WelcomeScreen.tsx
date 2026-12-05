@@ -33,6 +33,12 @@ export function WelcomeScreen() {
     navigate({ name: 'meal' });
   }, [dispatch]);
 
+  // Straight to the list of meals, without the questions.
+  const onDishes = useCallback(() => {
+    dispatch({ type: 'start' });
+    navigate({ name: 'dishes' });
+  }, [dispatch]);
+
   return (
     <ScreenLayout testId="screen-welcome" title={t('welcome.title')}>
       <div className="welcome">
@@ -62,6 +68,9 @@ export function WelcomeScreen() {
 
         <button type="button" className="btn-primary welcome__start" data-testid="start-button" onClick={onStart}>
           {t('welcome.start')}
+        </button>
+        <button type="button" className="welcome__dishes" data-testid="dishes-button" onClick={onDishes}>
+          {t('welcome.dishes')}
         </button>
       </div>
     </ScreenLayout>

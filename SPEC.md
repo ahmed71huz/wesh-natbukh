@@ -200,3 +200,9 @@ US-11: As a visitor, I want a back option on every screen without losing my choi
 - AC-W3: nothing is sent or requested until the user opens the link; no phone number is asked for or stored.
 - AC-W4: only meals still shown in the results are included.
 - The site is now deployed at https://wesh-natbukh.vercel.app/ (this replaces the version-1 "no deploy" limit).
+
+## Added after v1: choose a specific meal (owner request, 2026-12-05)
+
+- AC-M1: Welcome has a second button that opens a list of every meal with a name search (Arabic spelling differences ignored).
+- AC-M2: a meal opened there lets the user set adults and children, prices every non-staple ingredient, and can be sent by WhatsApp.
+- AC-M3: because this path skips the allergy question, the meal page shows its allergen tags (or says there are none and to check the ingredients) plus the allergy notice.

@@ -28,6 +28,7 @@ import { AllergiesScreen } from '@/screens/AllergiesScreen';
 import { BudgetScreen } from '@/screens/BudgetScreen';
 import { ResultsScreen } from '@/screens/ResultsScreen';
 import { RecipeDetailScreen } from '@/screens/RecipeDetailScreen';
+import { DishesScreen } from '@/screens/DishesScreen';
 
 /** The screen registry: which component shows for each route. */
 export function renderScreen(route: Route): ReactNode {
@@ -49,7 +50,10 @@ export function renderScreen(route: Route): ReactNode {
     case 'results':
       return <ResultsScreen />;
     case 'recipe':
+    case 'dish':
       return <RecipeDetailScreen />;
+    case 'dishes':
+      return <DishesScreen />;
   }
 }
 

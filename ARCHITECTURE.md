@@ -791,3 +791,7 @@ L-1 budget over a measured baseline; L-2/L-8/L-9/L-14/L-15/L-22/L-45/L-49/L-57/L
 
 - `src/logic/share.ts`: pure `mergeMissing`, `buildShareText`, `whatsappUrl`. `src/components/ShareBar.tsx`: the sticky bar on the results screen. `WizardState.picked` holds the ticked recipe ids.
 - Guard 6 (no outside addresses) has one exception: the exact `wa.me` base address, only in `src/logic/share.ts`. It is a link the user opens, not a request, so the CSP is unchanged.
+
+## Choose a specific meal (added 2026-12-05)
+
+- Routes `#/dishes` (`screens/DishesScreen.tsx`, `logic/search.ts`) and `#/dish/<id>` (`RecipeDetailScreen` in direct mode: nothing on hand, `components/DishExtras.tsx` for people and allergens, `ShareBar`).

@@ -1,0 +1,50 @@
+/*
+ * FILE: src/screens/DishesScreen.css
+ * PURPOSE: Search box and meal list of the "specific meal" screen.
+ * USED BY: DishesScreen.tsx.
+ */
+
+.dishes {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  min-block-size: 24rem;
+}
+
+.dishes__search {
+  box-sizing: border-box;
+  inline-size: 100%;
+  min-block-size: var(--tap-min);
+  padding-inline: var(--space-4);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+.dishes__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.dishes__item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-block-size: var(--choice-min);
+  padding-inline: var(--space-4);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.dishes__empty {
+  color: var(--color-text-muted);
+}

@@ -60,3 +60,15 @@
   min-block-size: 56px;
   font-size: var(--font-size-h2);
 }
+
+/* Second choice: outlined, so Start stays the main button. */
+.welcome__dishes {
+  inline-size: 100%;
+  min-block-size: 56px;
+  border: var(--border-width) solid var(--color-primary);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-primary);
+  font-weight: 600;
+  cursor: pointer;
+}

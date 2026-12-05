@@ -4,6 +4,8 @@ A small phone-first website (Arabic by default, English too) that helps budget-c
 
 **Live demo:** https://wesh-natbukh.vercel.app/
 
+Already know what you want? Search all meals by name, set how many people, and see what to buy.
+
 Tick one or more meals on the results screen and send them by WhatsApp with one combined shopping list.
 
 <img src="docs/screenshot.png" alt="Results screen on a phone: recipes with the cost of the missing ingredients" width="300">
