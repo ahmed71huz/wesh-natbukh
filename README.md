@@ -98,7 +98,7 @@ PORT=4200 DIST_DIR=.tmp/dist-qa npm run test:e2e
 - Some prices are still SAMPLE prices (`needs_review: true`). The app says so on the results screen while any remain.
 - Emoji icons look different on each device and operating system (the user's own emoji font draws them). Labels carry the meaning, not the picture.
 - There are no stores yet: prices are one general price per ingredient, not per shop.
-- The WhatsApp message is only prepared by the site: you pick the contact and press send. The budget is checked for each meal on its own, so several ticked meals together can cost more than the budget.
+- Pressing the WhatsApp button opens WhatsApp with the message ready: the text goes to WhatsApp at that moment (inside the link), and it reaches a contact only when you pick one and press send. The budget is checked for each meal on its own, so several ticked meals together can cost more than the budget.
 - Choices are kept in memory only. Reloading the page returns to the Welcome screen.
 
 ## Decisions

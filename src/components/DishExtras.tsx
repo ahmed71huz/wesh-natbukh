@@ -5,6 +5,7 @@
  *
  * BEGINNER NOTES
  * - This path skips the people and allergy questions, so we ask for the people here and always SHOW the allergen tags.
+ * - Allergies chosen earlier are still remembered: if the meal has one of them we show a warning first.
  * - The same limits as the People screen apply; the reducer in wizardState.ts also enforces them.
  */
 import { useWizard, useWizardDispatch } from '@/app/WizardContext';
@@ -12,7 +13,7 @@ import { useI18n } from '@/i18n/i18n';
 import { MAX_PEOPLE, MIN_ADULTS } from '@/config/config';
 import { Stepper } from './Stepper';
 
-export function DishExtras({ allergenNames }: { allergenNames: string[] }) {
+export function DishExtras({ allergenNames, excludedNames }: { allergenNames: string[]; excludedNames: string[] }) {
   const { t } = useI18n();
   const { adults, children } = useWizard();
   const dispatch = useWizardDispatch();
@@ -20,6 +21,11 @@ export function DishExtras({ allergenNames }: { allergenNames: string[] }) {
 
   return (
     <>
+      {excludedNames.length > 0 ? (
+        <p className="recipe-detail__warning" role="alert" data-testid="dish-excluded-warning">
+          {t('dishes.excluded')}: {excludedNames.join(t('dishes.separator'))}
+        </p>
+      ) : null}
       <p className="recipe-detail__contains" data-testid="dish-allergens">
         {allergenNames.length > 0 ? `${t('dishes.contains')}: ${allergenNames.join(t('dishes.separator'))}` : t('dishes.no_tags')}
       </p>

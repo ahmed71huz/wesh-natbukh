@@ -27,4 +27,4 @@ No font file is bundled or downloaded.
 
 ## No supermarket names or logos
 
-The app never shows a supermarket name or logo. Prices are sample values and are not taken from any store.
+The app never shows a supermarket name or logo. Prices are approximate general values; no store is named. Some are still marked as samples.

@@ -196,7 +196,7 @@ US-11: As a visitor, I want a back option on every screen without losing my choi
 ## Added after v1: send meals by WhatsApp (owner request, 2026-12-05)
 
 - AC-W1: each result card has a tick box under it; ticks stay while moving between screens (kept in memory only).
-- AC-W2: with nothing ticked the send button is disabled; with one or more it is a link to `wa.me` with the ticked meals, people, one combined list of missing ingredients, the approximate total, the allergy notice, the sample-price notice while it applies, and the site address.
+- AC-W2: with nothing ticked the send button is disabled; with one or more it is a link to `wa.me` with the ticked meals, people, one combined list of missing ingredients, the approximate total, the allergy notice, the sample-price notice while it applies, and the site address. Each meal in the message is followed by the allergens it contains.
 - AC-W3: nothing is sent or requested until the user opens the link; no phone number is asked for or stored.
 - AC-W4: only meals still shown in the results are included.
 - The site is now deployed at https://wesh-natbukh.vercel.app/ (this replaces the version-1 "no deploy" limit).
@@ -205,4 +205,4 @@ US-11: As a visitor, I want a back option on every screen without losing my choi
 
 - AC-M1: Welcome has a second button that opens a list of every meal with a name search (Arabic spelling differences ignored).
 - AC-M2: a meal opened there lets the user set adults and children, prices every non-staple ingredient, and can be sent by WhatsApp.
-- AC-M3: because this path skips the allergy question, the meal page shows its allergen tags (or says there are none and to check the ingredients) plus the allergy notice.
+- AC-M3: because this path skips the allergy question, the meal page shows its allergen tags (or says there are none and to check the ingredients) plus the allergy notice. If allergens were excluded earlier in the same visit, a meal that has one of them stays available but is marked in the list and shows a warning naming them on its page.

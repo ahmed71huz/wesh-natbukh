@@ -1,7 +1,7 @@
 /**
  * FILE: src/components/ShareBar.tsx
  * PURPOSE: The bar at the bottom of the results: sends the ticked meals to WhatsApp.
- * USED BY: ResultsScreen.
+ * USED BY: ResultsScreen, and RecipeDetailScreen for a meal opened from the list of all meals.
  *
  * BEGINNER NOTES
  * - With nothing ticked we show a disabled button; with one or more we show a link. Both have the same size, so the
@@ -37,7 +37,15 @@ export function ShareBar({ chosen, samplePrices }: { chosen: ResultItem[]; sampl
       buildShareText({
         title: t('share.title'),
         people: t('detail.people', { adults, children }),
-        meals: chosen.map((item) => pick(item.recipe.name)),
+        // Each meal says what it contains: the person who receives the message may be the one cooking.
+        meals: chosen.map((item) => {
+          const contains = item.recipe.allergens.map((tag) => {
+            const found = data.data.allergenTags.find((a) => a.id === tag);
+            return found ? pick(found.name) : tag;
+          });
+          const name = pick(item.recipe.name);
+          return contains.length > 0 ? `${name}\n   ${t('dishes.contains')}: ${contains.join(t('dishes.separator'))}` : name;
+        }),
         buyHeading: t('detail.buy'),
         buyRows,
         nothingToBuy: t('share.nothing'),

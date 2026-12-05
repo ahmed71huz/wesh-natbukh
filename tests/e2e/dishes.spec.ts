@@ -58,3 +58,33 @@ test('English: the list and a meal page have no Arabic left', async ({ page }) =
   await expect(tid(page, 'recipe-detail')).toBeVisible();
   expect(/[؀-ۿ]/.test(await textWithoutLangButtons(page))).toBe(false);
 });
+
+test('a meal with something the user excluded is marked, warned about, and the message says what it contains', async ({ page }) => {
+  // This seed excludes dairy and nuts. Kabsa has nuts (and no dairy).
+  await gotoApp(page, { seed: 'family-allergy' });
+  await tid(page, 'dishes-button').click();
+  await expect(tid(page, 'dish-excluded-chicken-kabsa')).toContainText('مكسرات');
+  await expect(tid(page, 'dish-excluded-chicken-kabsa')).not.toContainText('ألبان');
+  await expectAccessible(page);
+  await expectNoSidewaysScroll(page);
+
+  await tid(page, 'dish-chicken-kabsa').click();
+  await expect(tid(page, 'dish-excluded-warning')).toContainText('مكسرات');
+  await expect(tid(page, 'dish-excluded-warning')).not.toContainText('ألبان');
+  await expectAccessible(page);
+  await expectNoSidewaysScroll(page);
+
+  const href = await tid(page, 'share-button').getAttribute('href');
+  const text = new URL(href ?? '').searchParams.get('text') ?? '';
+  expect(text).toContain('تحتوي على: دجاج، بصل، مكسرات');
+});
+
+test('with nothing excluded there is no mark and no warning', async ({ page }) => {
+  await gotoApp(page);
+  await tid(page, 'dishes-button').click();
+  await expect(tid(page, 'dish-chicken-kabsa')).toBeVisible();
+  await expect(page.locator('[data-testid^="dish-excluded-"]')).toHaveCount(0);
+  await tid(page, 'dish-chicken-kabsa').click();
+  await expect(tid(page, 'dish-allergens')).toContainText('مكسرات');
+  await expect(tid(page, 'dish-excluded-warning')).toHaveCount(0);
+});

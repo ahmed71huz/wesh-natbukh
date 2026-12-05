@@ -6,7 +6,8 @@
  * BEGINNER NOTES
  * - Pure functions: no React and no network. The same input always gives the same text.
  * - "wa.me" is WhatsApp's own link. Opening it shows WhatsApp with the text ready; the user picks the contact and
- *   presses send. We never see a phone number and nothing is sent until the user does it.
+ *   presses send. We never see a phone number. The text travels to WhatsApp as soon as the link is opened (it is part
+ *   of the address); it reaches a contact only when the user presses send.
  * - This is the ONLY file allowed to contain an outside address (guard 6 in tests/unit/guards.test.ts).
  */
 import type { PriceUnit } from '@/data/types';

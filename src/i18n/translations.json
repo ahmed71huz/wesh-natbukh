@@ -81,6 +81,7 @@
   "dishes.empty": { "ar": "لا توجد وجبة بهذا الاسم حتى الآن.", "en": "No meal with this name yet." },
   "dishes.back": { "ar": "العودة إلى الوجبات", "en": "Back to all meals" },
   "dishes.contains": { "ar": "تحتوي على", "en": "Contains" },
+  "dishes.excluded": { "ar": "تنبيه: فيها ما استبعدته", "en": "Warning: has what you excluded" },
   "dishes.separator": { "ar": "، ", "en": ", " },
   "dishes.no_tags": { "ar": "لا توجد وسوم حساسية لهذه الوجبة. راجع المكونات.", "en": "No allergen tags for this meal. Check the ingredients." },
   "detail.have": { "ar": "لديك بالفعل", "en": "You already have" },

@@ -57,3 +57,8 @@ export function findMatchingRecipes(recipes: readonly Recipe[], prices: PriceMap
   });
   return items;
 }
+
+/** The allergen tags of a meal that the user chose to exclude. Used where a meal is shown without being filtered. */
+export function excludedIn<T extends string>(allergens: readonly T[], excludedTags: readonly string[]): T[] {
+  return allergens.filter((tag) => excludedTags.includes(tag));
+}

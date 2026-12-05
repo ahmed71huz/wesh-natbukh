@@ -45,6 +45,18 @@
   text-decoration: none;
 }
 
+.dishes__text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-inline-size: 0;
+}
+
+.dishes__warning {
+  color: var(--color-danger-text);
+  font-size: var(--font-size-small);
+}
+
 .dishes__empty {
   color: var(--color-text-muted);
 }

@@ -29,6 +29,7 @@ import { Num } from '@/components/Num';
 import { DishExtras } from '@/components/DishExtras';
 import { ShareBar } from '@/components/ShareBar';
 import { hasUnreviewedPrices } from '@/logic/prices';
+import { excludedIn } from '@/logic/filter';
 import './RecipeDetailScreen.css';
 
 export function RecipeDetailScreen() {
@@ -90,6 +91,10 @@ export function RecipeDetailScreen() {
     return ing ? pick(ing.name) : ingredientId;
   };
   const iconOf = (ingredientId: string): string => ingredientById.get(ingredientId)?.icon ?? '';
+  const allergenName = (tag: string): string => {
+    const found = data.data.allergenTags.find((a) => a.id === tag);
+    return found ? pick(found.name) : tag;
+  };
 
   // Quantity text such as "600 g" (the number is isolated for right-to-left).
   const quantityText = (line: CostLine) => {
@@ -115,10 +120,8 @@ export function RecipeDetailScreen() {
       <div className="recipe-detail" data-testid="recipe-detail">
         {direct ? (
           <DishExtras
-            allergenNames={recipe.allergens.map((tag) => {
-              const found = data.data.allergenTags.find((a) => a.id === tag);
-              return found ? pick(found.name) : tag;
-            })}
+            allergenNames={recipe.allergens.map(allergenName)}
+            excludedNames={excludedIn(recipe.allergens, wizard.excludedTags).map(allergenName)}
           />
         ) : null}
         <div className="recipe-detail__facts">
