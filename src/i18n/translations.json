@@ -2,6 +2,7 @@
   "app.brand": { "ar": "وش نطبخ؟", "en": "Wesh Natbukh" },
   "app.title": { "ar": "وش نطبخ؟", "en": "Wesh Natbukh: what can we cook?" },
   "nav.back": { "ar": "رجوع", "en": "Back" },
+  "nav.home": { "ar": "الرئيسية", "en": "Home" },
   "nav.next": { "ar": "التالي", "en": "Next" },
   "nav.step": { "ar": "الخطوة {current} من {total}", "en": "Step {current} of {total}" },
   "lang.choose": { "ar": "اختر لغتك", "en": "Choose your language" },

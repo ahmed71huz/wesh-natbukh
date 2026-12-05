@@ -16,7 +16,7 @@ import { goBack, navigate, saveScroll, takeScroll, useRoute, type Route } from '
 import { useWizard } from '@/app/WizardContext';
 import { useData } from '@/app/DataContext';
 import { useI18n } from '@/i18n/i18n';
-import { BackIcon } from '@/components/UiIcons';
+import { BackIcon, HomeIcon } from '@/components/UiIcons';
 import './AppShell.css';
 
 // The wizard steps shown in the header: meal = 1 ... budget = 6. Other screens show no step text.
@@ -103,6 +103,18 @@ export function AppShell(props: { renderScreen: (route: Route) => ReactNode }) {
           <p className="app-header__step" data-testid="step-indicator">
             {stepText}
           </p>
+          {/* One press back to the first page. The choices stay in memory. */}
+          {route.name !== 'welcome' ? (
+            <button
+              type="button"
+              className="app-header__home-button"
+              data-testid="home-button"
+              aria-label={t('nav.home')}
+              onClick={() => navigate({ name: 'welcome' })}
+            >
+              <HomeIcon size={24} />
+            </button>
+          ) : null}
         </div>
       </header>
       <main id="main" data-testid="main" className="app-main app-container">

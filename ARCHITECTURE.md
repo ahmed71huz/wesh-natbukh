@@ -795,3 +795,5 @@ L-1 budget over a measured baseline; L-2/L-8/L-9/L-14/L-15/L-22/L-45/L-49/L-57/L
 ## Choose a specific meal (added 2026-12-05)
 
 - Routes `#/dishes` (`screens/DishesScreen.tsx`, `logic/search.ts`) and `#/dish/<id>` (`RecipeDetailScreen` in direct mode: nothing on hand, `components/DishExtras.tsx` for people and allergens, `ShareBar`).
+
+- Header Home button (added 2026-12-05): on every screen except Welcome, at the inline end; goes to `#/` and keeps the wizard choices in memory.

@@ -34,7 +34,8 @@
   block-size: var(--tap-min);
 }
 
-.app-header__back-button {
+.app-header__back-button,
+.app-header__home-button {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -46,6 +47,12 @@
   border-radius: var(--radius-pill);
   color: var(--color-text);
   cursor: pointer;
+}
+
+/* Pushed to the far end of the header, opposite the back button. */
+.app-header__home-button {
+  flex: none;
+  margin-inline-start: auto;
 }
 
 .app-header__step {
