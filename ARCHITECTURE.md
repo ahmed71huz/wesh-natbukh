@@ -539,7 +539,7 @@ A screen builder needing another key reports a CONTRACT ISSUE. No tatweel; Arabi
 | unit.kg / unit.g / unit.litre / unit.ml / unit.piece | kg / g / L / ml / pcs (Arabic: كجم / جم / لتر / مل / حبة) |
 | results.title | Meals for you |
 | results.count | Results: {count} |
-| results.approx_cost | Approximate cost of what you need to buy |
+| results.approx_cost | Approximate cost of the missing amount (not the pack price) |
 | results.have_everything | You have everything |
 | results.prices_updated | Prices last updated: {date} |
 | results.sample_notice | Sample prices, not final. |
@@ -550,7 +550,7 @@ A screen builder needing another key reports a CONTRACT ISSUE. No tatweel; Arabi
 | detail.have | You already have |
 | detail.buy | You need to buy |
 | detail.at_home | At home |
-| detail.total | Total to buy (approximate) |
+| detail.total | Approximate total for the missing amount (not pack prices) |
 | detail.nothing_to_buy | You have everything for this meal. |
 | detail.nothing_have | Nothing from your list yet. |
 | detail.people | Adults: {adults}, Children: {children} |

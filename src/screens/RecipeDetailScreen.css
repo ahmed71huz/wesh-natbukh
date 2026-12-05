@@ -104,6 +104,11 @@
   font-variant-numeric: tabular-nums;
 }
 
+/* The label beside it is long: keep the amount and its currency on one line. */
+.recipe-detail__total strong {
+  white-space: nowrap;
+}
+
 .recipe-detail__steps {
   display: flex;
   flex-direction: column;
