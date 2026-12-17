@@ -1,6 +1,6 @@
 /*
  * FILE: src/screens/WelcomeScreen.css
- * PURPOSE: Layout of the Welcome screen: centred brand, two language toggle buttons, a wide Start button.
+ * PURPOSE: Layout of the Welcome screen: centred brand, the language drop-down, a wide Start button.
  * USED BY: WelcomeScreen.tsx
  * Only design tokens and logical properties (inline/block, never left/right) so it works in RTL and LTR.
  */
@@ -28,31 +28,6 @@
 .welcome__lang-label {
   margin: 0;
   font-weight: 600;
-}
-
-.welcome__langs {
-  display: flex;
-  gap: var(--space-3);
-  inline-size: 100%;
-}
-
-/* A toggle button. The border width never changes, only its colour, so nothing shifts when it is pressed. */
-.welcome__lang-button {
-  flex: 1 1 0;
-  min-block-size: var(--tap-min);
-  min-inline-size: var(--tap-min);
-  padding-inline: var(--space-4);
-  border: var(--border-width) solid var(--color-border);
-  border-radius: var(--radius-md);
-  background: var(--color-surface);
-  color: var(--color-text);
-  font-weight: 600;
-  cursor: pointer;
-}
-
-.welcome__lang-button[aria-pressed='true'] {
-  border-color: var(--color-primary);
-  background: var(--color-selected-bg);
 }
 
 .welcome__start {

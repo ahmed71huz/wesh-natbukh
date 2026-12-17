@@ -61,6 +61,7 @@ export async function waitForScreen(page: Page, name: ScreenName): Promise<void>
 export async function openScreen(page: Page, opts: { seed: SeedId; lang: Lang; hash: string; screen: ScreenName }): Promise<void> {
   await page.goto(`/?seed=${opts.seed}#/`);
   await waitForScreen(page, 'welcome');
+  await page.getByTestId('lang-menu').click();
   await page.getByTestId(`lang-${opts.lang}`).click();
   await expect(page.locator('html')).toHaveAttribute('lang', opts.lang);
   await page.evaluate((h) => {
@@ -94,6 +95,7 @@ export async function walkWizard(page: Page, lang: Lang, visit: ScreenVisitor): 
   let step = 0;
   await page.goto('/');
   await waitForScreen(page, 'welcome');
+  await page.getByTestId('lang-menu').click();
   await page.getByTestId(`lang-${lang}`).click();
   await expect(page.locator('html')).toHaveAttribute('lang', lang);
   await visit('welcome', step++);

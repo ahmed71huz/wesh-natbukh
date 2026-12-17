@@ -77,6 +77,7 @@ function buildStates(): State[] {
       await page.route('**/assets/recipes-*.js', (route) => route.abort());
       await page.goto('/?seed=lunch-basic#/');
       await waitForScreen(page, 'welcome');
+      await page.getByTestId('lang-menu').click();
       await page.getByTestId('lang-' + lang).click();
       await page.evaluate(() => {
         window.location.hash = '#/results';

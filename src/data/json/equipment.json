@@ -1,7 +1,7 @@
 [
-  { "id": "airFryer", "name": { "ar": "قلاية هوائية", "en": "Air fryer" }, "icon": "svg:air-fryer" },
-  { "id": "oven", "name": { "ar": "فرن", "en": "Oven" }, "icon": "svg:oven" },
-  { "id": "microwave", "name": { "ar": "ميكروويف", "en": "Microwave" }, "icon": "svg:microwave" },
-  { "id": "pot", "name": { "ar": "قدر", "en": "Pot" }, "icon": "svg:pot" },
-  { "id": "pan", "name": { "ar": "مقلاة", "en": "Pan" }, "icon": "svg:pan" }
+  { "id": "airFryer", "name": { "ar": "قلاية هوائية", "en": "Air fryer", "fil": "Air fryer" }, "icon": "svg:air-fryer" },
+  { "id": "oven", "name": { "ar": "فرن", "en": "Oven", "fil": "Oven" }, "icon": "svg:oven" },
+  { "id": "microwave", "name": { "ar": "ميكروويف", "en": "Microwave", "fil": "Microwave" }, "icon": "svg:microwave" },
+  { "id": "pot", "name": { "ar": "قدر", "en": "Pot", "fil": "Kaldero" }, "icon": "svg:pot" },
+  { "id": "pan", "name": { "ar": "مقلاة", "en": "Pan", "fil": "Kawali" }, "icon": "svg:pan" }
 ]

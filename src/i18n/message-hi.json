@@ -1,0 +1,41 @@
+{
+  "ui": {
+    "share.title": "Wesh Natbukh से मेरे खाने",
+    "share.nothing": "सारा सामान पहले से मेरे पास है।",
+    "detail.people": "बड़े: {adults}, बच्चे: {children}",
+    "detail.buy": "यह सामान खरीदना है",
+    "detail.total": "कम पड़ रहे सामान की अनुमानित कीमत (पैकेट की कीमत नहीं)",
+    "dishes.contains": "इसमें है",
+    "dishes.separator": ", ",
+    "notice.allergy": "अगर आपको एलर्जी है तो सामान का लेबल ज़रूर पढ़ें।",
+    "results.sample_notice": "कीमतें अंदाज़न हैं, पक्की नहीं।",
+    "currency.sar": "रियाल",
+    "unit.kg": "किलो",
+    "unit.g": "ग्राम",
+    "unit.litre": "लीटर",
+    "unit.ml": "मि.ली.",
+    "unit.piece": "पीस",
+    "category.vegetables": "सब्ज़ियाँ",
+    "category.fruit": "फल",
+    "category.canned": "डिब्बाबंद सामान",
+    "category.bakery": "ब्रेड",
+    "category.meat": "मांस और मुर्ग़ी",
+    "category.seafood": "मछली और झींगा",
+    "category.dairy-eggs": "दूध का सामान और अंडे",
+    "category.grains-bread": "चावल और अनाज",
+    "category.legumes": "दालें",
+    "category.nuts-seeds": "मेवे और बीज",
+    "category.spices-sauces": "मसाले और सॉस",
+    "category.pantry": "रसोई का सामान",
+    "category.other": "अन्य"
+  },
+  "recipes": {
+    "chicken-kabsa": "चिकन कबसा", "mujaddara": "मुजद्दरा (मसूर-चावल)", "shakshuka": "शक्शुका (अंडे और टमाटर)", "foul-medames": "फूल मेदमस (बाकला)", "labneh-zaatar-wrap": "लबनेह ज़ातर रैप", "omelette-vegetable": "सब्ज़ी ऑमलेट", "egg-cheese-sandwich": "अंडा चीज़ सैंडविच", "lentil-soup": "मसूर का सूप", "fattoush": "फ़त्तूश सलाद", "tabbouleh": "तब्बूलेह सलाद", "tuna-salad": "टूना सलाद", "chicken-shawarma-wrap": "चिकन शावरमा रैप", "falafel-airfryer": "एयर फ्रायर फ़लाफ़ल", "okra-stew": "भिंडी की सब्ज़ी (मांस के साथ)", "eggplant-stew": "बैंगन की सब्ज़ी (कीमा के साथ)", "pasta-red-sauce": "लाल सॉस पास्ता", "shrimp-rice": "झींगा चावल", "dates-peanut-milk": "खजूर, मूंगफली और दूध", "saleeg": "सलीक़ (चिकन चावल)", "harees": "हरीस (गेहूँ और मांस)", "chicken-tray-oven": "ओवन चिकन और आलू", "lamb-mandi-oven": "ओवन लैम्ब मंदी", "shrimp-garlic-pan": "लहसुन झींगा", "kofta-oven": "ओवन कोफ़्ता", "fish-airfryer": "एयर फ्रायर मछली", "beef-burger-pan": "बीफ़ बर्गर", "vegetable-soup": "सब्ज़ी का सूप", "hummus": "हुम्मुस और सब्ज़ियाँ", "cucumber-yogurt-salad": "खीरा दही सलाद", "roasted-chickpeas-airfryer": "एयर फ्रायर भुने चने", "potato-wedges-airfryer": "एयर फ्रायर आलू वेजेस", "cheese-sambousek-airfryer": "एयर फ्रायर चीज़ समोसा", "tuna-sandwich": "टूना सैंडविच", "peanut-butter-banana-toast": "पीनट बटर केला टोस्ट", "date-oat-porridge": "खजूर ओट्स", "dates-peanut-butter": "पीनट बटर भरे खजूर"
+  },
+  "ingredients": {
+    "salt": "नमक", "pepper": "काली मिर्च", "oil": "खाने का तेल", "water": "पानी", "chicken": "चिकन", "lamb": "बकरे/भेड़ का मांस", "beef": "बीफ़ कीमा", "shrimp": "झींगा", "tuna": "टूना", "egg": "अंडे", "cheese": "चीज़", "labneh": "लबनेह (गाढ़ा दही)", "milk": "दूध", "rice": "चावल", "flatbread": "रोटी (अरबी खुबूज़)", "pasta": "पास्ता", "bulgur": "दलिया (बुलगुर)", "lentils": "मसूर दाल", "chickpeas": "काबुली चना", "fava-beans": "फूल (बाकला)", "almonds": "बादाम", "peanuts": "मूंगफली", "zaatar": "ज़ातर", "onion": "प्याज़", "tomato": "टमाटर", "cucumber": "खीरा", "lettuce": "सलाद पत्ता", "carrot": "गाजर", "eggplant": "बैंगन", "okra": "भिंडी", "bell-pepper": "शिमला मिर्च", "garlic": "लहसुन", "parsley": "पार्सले", "lemon": "नींबू", "dates": "खजूर", "wheat": "टूटा गेहूँ", "potato": "आलू", "yogurt": "दही", "tahini": "ताहिनी (तिल का पेस्ट)", "white-fish": "सफ़ेद मछली फ़िले", "burger-bun": "बर्गर बन", "oats": "ओट्स", "peanut-butter": "पीनट बटर", "banana": "केला", "sambousek-pastry": "समोसा पट्टी"
+  },
+  "allergens": {
+    "gluten": "ग्लूटेन", "dairy": "दूध का सामान", "eggs": "अंडे", "nuts": "मेवे (बादाम, अखरोट)", "peanuts": "मूंगफली", "sesame": "तिल", "fish": "मछली", "shellfish": "झींगा/शेलफ़िश", "chicken": "चिकन", "beef": "बीफ़", "lamb": "बकरे/भेड़ का मांस", "onion": "प्याज़"
+  }
+}

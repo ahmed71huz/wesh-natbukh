@@ -31,6 +31,7 @@ function states(): State[] {
     open: async (page, lang) => {
       await page.goto('/');
       await waitForScreen(page, 'welcome');
+      await page.getByTestId('lang-menu').click();
       await page.getByTestId(`lang-${lang}`).click();
       await page.getByTestId('start-button').click();
       await waitForScreen(page, 'meal');
@@ -84,6 +85,7 @@ function states(): State[] {
       await page.route('**/assets/recipes-*.js', (route) => route.abort());
       await page.goto('/?seed=lunch-basic#/');
       await waitForScreen(page, 'welcome');
+      await page.getByTestId('lang-menu').click();
       await page.getByTestId(`lang-${lang}`).click();
       await page.evaluate(() => {
         window.location.hash = '#/results';

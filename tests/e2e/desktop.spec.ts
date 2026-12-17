@@ -48,7 +48,7 @@ test.describe('desktop 1280x800', () => {
   test('Welcome: centred narrow column, language buttons and Start do not overlap', async ({ page }) => {
     await gotoApp(page);
     await expectCentredAndNarrow(page);
-    await expectNoOverlap(page, '[data-testid="lang-ar"], [data-testid="lang-en"], [data-testid="start-button"]');
+    await expectNoOverlap(page, '[data-testid="lang-menu"], [data-testid="start-button"]');
   });
 
   test('wizard screens keep the same centred column', async ({ page }) => {

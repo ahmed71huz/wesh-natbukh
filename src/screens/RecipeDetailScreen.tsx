@@ -109,7 +109,7 @@ export function RecipeDetailScreen() {
 
   const haveLines = cost.lines.filter((l) => l.status === 'have' || l.status === 'staple');
   const buyLines = cost.lines.filter((l) => l.status === 'buy');
-  const steps = recipe.steps[lang];
+  const steps = recipe.steps[lang] ?? recipe.steps.en;
   const equipmentNames = recipe.equipment.map((eid) => {
     const eq = data.data.equipment.find((e) => e.id === eid);
     return eq ? pick(eq.name) : eid;

@@ -45,6 +45,6 @@ export function formatDate(isoDate: string, lang: Lang): string {
   const date = new Date(Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3])));
   // Date.UTC rolls month 13 into the next year, so confirm the date round-trips to the same text.
   if (Number.isNaN(date.getTime()) || date.toISOString().slice(0, 10) !== isoDate) return isoDate;
-  const locale = lang === 'ar' ? 'ar-SA-u-nu-latn-ca-gregory' : 'en-GB';
+  const locale = { ar: 'ar-SA-u-nu-latn-ca-gregory', en: 'en-GB', fil: 'fil-PH' }[lang];
   return new Intl.DateTimeFormat(locale, { dateStyle: 'long', timeZone: 'UTC' }).format(date);
 }

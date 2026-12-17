@@ -4,10 +4,11 @@
  * USED BY: dataSource, logic, i18n, screens, components, validate-data script, tests.
  */
 
-// The two supported languages.
-export type Lang = 'ar' | 'en';
-// A piece of text written in both languages.
-export interface LocalizedText { ar: string; en: string }
+// The languages of the site.
+export type Lang = 'ar' | 'en' | 'fil';
+// A piece of text in every language. "fil" is optional so small test data stays short; languages.test.ts requires it
+// in the real data, and the screen falls back to English without it.
+export interface LocalizedText { ar: string; en: string; fil?: string }
 
 // The four meal types a user can pick. "as const" keeps the exact values as a type.
 export const MEAL_TYPES = ['breakfast', 'lunch', 'dinner', 'snack'] as const;
@@ -58,7 +59,7 @@ export interface Recipe {
   equipment: EquipmentId[];    // may be empty
   allergens: AllergenTagId[];  // MUST equal the union of the tags of its ingredients
   ingredients: RecipeIngredient[];
-  steps: { ar: string[]; en: string[] }; // 3-6 each, same length
+  steps: { ar: string[]; en: string[]; fil?: string[] }; // 3-6 each, same length
   icon: string;
 }
 

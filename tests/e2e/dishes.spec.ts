@@ -50,6 +50,7 @@ test('Arabic: search for kabsa, open it, change people and get a WhatsApp link',
 
 test('English: the list and a meal page have no Arabic left', async ({ page }) => {
   await gotoApp(page);
+  await tid(page, 'lang-menu').click();
   await tid(page, 'lang-en').click();
   await tid(page, 'dishes-button').click();
   await tid(page, 'dishes-search').fill('kabsa');
@@ -87,4 +88,20 @@ test('with nothing excluded there is no mark and no warning', async ({ page }) =
   await tid(page, 'dish-chicken-kabsa').click();
   await expect(tid(page, 'dish-allergens')).toContainText('مكسرات');
   await expect(tid(page, 'dish-excluded-warning')).toHaveCount(0);
+});
+
+test('the message can be sent in Hindi while the screen stays Arabic', async ({ page }) => {
+  await gotoApp(page);
+  await tid(page, 'dishes-button').click();
+  await tid(page, 'dish-chicken-kabsa').click();
+  await tid(page, 'share-lang-menu').click();
+  await tid(page, 'share-lang-hi').click();
+  await expect(tid(page, 'share-lang-hi')).toHaveAttribute('aria-pressed', 'true');
+  const href = await tid(page, 'share-button').getAttribute('href');
+  const text = new URL(href ?? '').searchParams.get('text') ?? '';
+  expect(text).toContain('चिकन कबसा');
+  expect(text).toContain('प्याज़');
+  await expect(page.locator('html')).toHaveAttribute('lang', 'ar');
+  await expectAccessible(page);
+  await expectNoSidewaysScroll(page);
 });

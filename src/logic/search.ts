@@ -25,7 +25,7 @@ export function simplify(text: string): string {
 export function searchRecipes(recipes: readonly Recipe[], query: string): Recipe[] {
   const words = simplify(query).split(/\s+/).filter(Boolean);
   return recipes.filter((r) => {
-    const names = `${simplify(r.name.ar)} ${simplify(r.name.en)}`;
+    const names = `${simplify(r.name.ar)} ${simplify(r.name.en)} ${simplify(r.name.fil ?? '')}`;
     return words.every((w) => names.includes(w));
   });
 }

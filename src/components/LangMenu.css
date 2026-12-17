@@ -1,0 +1,72 @@
+/*
+ * FILE: src/components/LangMenu.css
+ * PURPOSE: Look of the language drop-down.
+ * USED BY: LangMenu.tsx.
+ * Only design tokens and logical properties, so it works in RTL and LTR.
+ */
+
+.lang-menu {
+  position: relative; /* the open list is placed relative to this box */
+  inline-size: 100%;
+  text-align: center;
+}
+
+.lang-menu__current {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-block-size: var(--tap-min);
+  padding-inline: var(--space-4);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+
+.lang-menu__current::-webkit-details-marker {
+  display: none;
+}
+
+.lang-menu__current::after {
+  content: '▾';
+  content: '▾' / ''; /* decoration: screen readers skip it */
+}
+
+/* Floats over the page, so opening it moves nothing else. */
+.lang-menu__list {
+  position: absolute;
+  inset-block-start: 100%;
+  inset-inline: 0;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding: var(--space-1);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+.lang-menu--up .lang-menu__list {
+  inset-block-start: auto;
+  inset-block-end: 100%;
+}
+
+.lang-menu__option {
+  min-block-size: var(--tap-min);
+  border: var(--border-width) solid transparent;
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-text);
+  cursor: pointer;
+}
+
+.lang-menu__option[aria-pressed='true'] {
+  border-color: var(--color-primary);
+  background: var(--color-selected-bg);
+  font-weight: 700;
+}

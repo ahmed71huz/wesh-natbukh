@@ -53,7 +53,7 @@ export function findMatchingRecipes(recipes: readonly Recipe[], prices: PriceMap
     // so this is a valid total order for any realistic data.
     const diff = a.cost.missingCostSAR - b.cost.missingCostSAR;
     if (Math.abs(diff) > COST_EPSILON) return diff;
-    return a.recipe.name[lang].localeCompare(b.recipe.name[lang], lang);
+    return (a.recipe.name[lang] ?? a.recipe.name.en).localeCompare(b.recipe.name[lang] ?? b.recipe.name.en, lang);
   });
   return items;
 }

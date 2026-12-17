@@ -3,7 +3,8 @@
     "id": "salt",
     "name": {
       "ar": "ملح",
-      "en": "Salt"
+      "en": "Salt",
+      "fil": "Asin"
     },
     "unit": "kg",
     "icon": "🧂",
@@ -14,7 +15,8 @@
     "id": "pepper",
     "name": {
       "ar": "فلفل أسود",
-      "en": "Black pepper"
+      "en": "Black pepper",
+      "fil": "Paminta"
     },
     "unit": "kg",
     "icon": "🌶️",
@@ -25,7 +27,8 @@
     "id": "oil",
     "name": {
       "ar": "زيت طبخ",
-      "en": "Cooking oil"
+      "en": "Cooking oil",
+      "fil": "Mantika"
     },
     "unit": "litre",
     "icon": "🥄",
@@ -36,7 +39,8 @@
     "id": "water",
     "name": {
       "ar": "ماء",
-      "en": "Water"
+      "en": "Water",
+      "fil": "Tubig"
     },
     "unit": "litre",
     "icon": "💧",
@@ -47,7 +51,8 @@
     "id": "chicken",
     "name": {
       "ar": "دجاج",
-      "en": "Chicken"
+      "en": "Chicken",
+      "fil": "Manok"
     },
     "unit": "kg",
     "icon": "🍗",
@@ -60,7 +65,8 @@
     "id": "lamb",
     "name": {
       "ar": "لحم غنم",
-      "en": "Lamb"
+      "en": "Lamb",
+      "fil": "Karne ng tupa"
     },
     "unit": "kg",
     "icon": "🥩",
@@ -73,7 +79,8 @@
     "id": "beef",
     "name": {
       "ar": "لحم بقر مفروم",
-      "en": "Minced beef"
+      "en": "Minced beef",
+      "fil": "Giniling na baka"
     },
     "unit": "kg",
     "icon": "🥩",
@@ -86,7 +93,8 @@
     "id": "shrimp",
     "name": {
       "ar": "روبيان",
-      "en": "Shrimp"
+      "en": "Shrimp",
+      "fil": "Hipon"
     },
     "unit": "kg",
     "icon": "🦐",
@@ -99,7 +107,8 @@
     "id": "tuna",
     "name": {
       "ar": "تونة",
-      "en": "Tuna"
+      "en": "Tuna",
+      "fil": "Tuna"
     },
     "unit": "kg",
     "icon": "🐟",
@@ -112,7 +121,8 @@
     "id": "egg",
     "name": {
       "ar": "بيض",
-      "en": "Egg"
+      "en": "Egg",
+      "fil": "Itlog"
     },
     "unit": "piece",
     "icon": "🥚",
@@ -125,7 +135,8 @@
     "id": "cheese",
     "name": {
       "ar": "جبنة",
-      "en": "Cheese"
+      "en": "Cheese",
+      "fil": "Keso"
     },
     "unit": "kg",
     "icon": "🧀",
@@ -138,7 +149,8 @@
     "id": "labneh",
     "name": {
       "ar": "لبنة",
-      "en": "Labneh"
+      "en": "Labneh",
+      "fil": "Labneh"
     },
     "unit": "kg",
     "icon": "🥛",
@@ -151,7 +163,8 @@
     "id": "milk",
     "name": {
       "ar": "حليب",
-      "en": "Milk"
+      "en": "Milk",
+      "fil": "Gatas"
     },
     "unit": "litre",
     "icon": "🥛",
@@ -164,7 +177,8 @@
     "id": "rice",
     "name": {
       "ar": "أرز",
-      "en": "Rice"
+      "en": "Rice",
+      "fil": "Bigas"
     },
     "unit": "kg",
     "icon": "🍚",
@@ -175,7 +189,8 @@
     "id": "flatbread",
     "name": {
       "ar": "خبز",
-      "en": "Flatbread"
+      "en": "Flatbread",
+      "fil": "Tinapay na manipis"
     },
     "unit": "piece",
     "icon": "🍞",
@@ -188,7 +203,8 @@
     "id": "pasta",
     "name": {
       "ar": "معكرونة",
-      "en": "Pasta"
+      "en": "Pasta",
+      "fil": "Pasta"
     },
     "unit": "kg",
     "icon": "🍝",
@@ -201,7 +217,8 @@
     "id": "bulgur",
     "name": {
       "ar": "برغل",
-      "en": "Bulgur"
+      "en": "Bulgur",
+      "fil": "Bulgur"
     },
     "unit": "kg",
     "icon": "🌾",
@@ -214,7 +231,8 @@
     "id": "lentils",
     "name": {
       "ar": "عدس",
-      "en": "Lentils"
+      "en": "Lentils",
+      "fil": "Lentil"
     },
     "unit": "kg",
     "icon": "🥣",
@@ -225,7 +243,8 @@
     "id": "chickpeas",
     "name": {
       "ar": "حمص",
-      "en": "Chickpeas"
+      "en": "Chickpeas",
+      "fil": "Garbanzos"
     },
     "unit": "kg",
     "icon": "🥣",
@@ -236,7 +255,8 @@
     "id": "fava-beans",
     "name": {
       "ar": "فول",
-      "en": "Fava beans"
+      "en": "Fava beans",
+      "fil": "Fava beans"
     },
     "unit": "kg",
     "icon": "🥣",
@@ -247,7 +267,8 @@
     "id": "almonds",
     "name": {
       "ar": "لوز",
-      "en": "Almonds"
+      "en": "Almonds",
+      "fil": "Almendras"
     },
     "unit": "kg",
     "icon": "🌰",
@@ -260,7 +281,8 @@
     "id": "peanuts",
     "name": {
       "ar": "فول سوداني",
-      "en": "Peanuts"
+      "en": "Peanuts",
+      "fil": "Mani"
     },
     "unit": "kg",
     "icon": "🥜",
@@ -273,7 +295,8 @@
     "id": "zaatar",
     "name": {
       "ar": "زعتر",
-      "en": "Zaatar"
+      "en": "Zaatar",
+      "fil": "Zaatar"
     },
     "unit": "kg",
     "icon": "🌿",
@@ -286,7 +309,8 @@
     "id": "onion",
     "name": {
       "ar": "بصل",
-      "en": "Onion"
+      "en": "Onion",
+      "fil": "Sibuyas"
     },
     "unit": "kg",
     "icon": "🧅",
@@ -299,7 +323,8 @@
     "id": "tomato",
     "name": {
       "ar": "طماطم",
-      "en": "Tomato"
+      "en": "Tomato",
+      "fil": "Kamatis"
     },
     "unit": "kg",
     "icon": "🍅",
@@ -310,7 +335,8 @@
     "id": "cucumber",
     "name": {
       "ar": "خيار",
-      "en": "Cucumber"
+      "en": "Cucumber",
+      "fil": "Pipino"
     },
     "unit": "kg",
     "icon": "🥒",
@@ -321,7 +347,8 @@
     "id": "lettuce",
     "name": {
       "ar": "خس",
-      "en": "Lettuce"
+      "en": "Lettuce",
+      "fil": "Letsugas"
     },
     "unit": "kg",
     "icon": "🥬",
@@ -332,7 +359,8 @@
     "id": "carrot",
     "name": {
       "ar": "جزر",
-      "en": "Carrot"
+      "en": "Carrot",
+      "fil": "Karot"
     },
     "unit": "kg",
     "icon": "🥕",
@@ -343,7 +371,8 @@
     "id": "eggplant",
     "name": {
       "ar": "باذنجان",
-      "en": "Eggplant"
+      "en": "Eggplant",
+      "fil": "Talong"
     },
     "unit": "kg",
     "icon": "🍆",
@@ -354,7 +383,8 @@
     "id": "okra",
     "name": {
       "ar": "بامية",
-      "en": "Okra"
+      "en": "Okra",
+      "fil": "Okra"
     },
     "unit": "kg",
     "icon": "🥒",
@@ -365,7 +395,8 @@
     "id": "bell-pepper",
     "name": {
       "ar": "فلفل رومي",
-      "en": "Bell pepper"
+      "en": "Bell pepper",
+      "fil": "Bell pepper"
     },
     "unit": "kg",
     "icon": "🌶️",
@@ -376,7 +407,8 @@
     "id": "garlic",
     "name": {
       "ar": "ثوم",
-      "en": "Garlic"
+      "en": "Garlic",
+      "fil": "Bawang"
     },
     "unit": "kg",
     "icon": "🧄",
@@ -387,7 +419,8 @@
     "id": "parsley",
     "name": {
       "ar": "بقدونس",
-      "en": "Parsley"
+      "en": "Parsley",
+      "fil": "Parsley"
     },
     "unit": "kg",
     "icon": "🌿",
@@ -398,7 +431,8 @@
     "id": "lemon",
     "name": {
       "ar": "ليمون",
-      "en": "Lemon"
+      "en": "Lemon",
+      "fil": "Lemon"
     },
     "unit": "kg",
     "icon": "🍋",
@@ -409,7 +443,8 @@
     "id": "dates",
     "name": {
       "ar": "تمر",
-      "en": "Dates"
+      "en": "Dates",
+      "fil": "Datiles"
     },
     "unit": "kg",
     "icon": "🌴",
@@ -420,7 +455,8 @@
     "id": "wheat",
     "name": {
       "ar": "قمح مجروش",
-      "en": "Cracked wheat"
+      "en": "Cracked wheat",
+      "fil": "Dinurog na trigo"
     },
     "unit": "kg",
     "icon": "🌾",
@@ -433,7 +469,8 @@
     "id": "potato",
     "name": {
       "ar": "بطاطس",
-      "en": "Potato"
+      "en": "Potato",
+      "fil": "Patatas"
     },
     "unit": "kg",
     "icon": "🥔",
@@ -444,7 +481,8 @@
     "id": "yogurt",
     "name": {
       "ar": "زبادي",
-      "en": "Yogurt"
+      "en": "Yogurt",
+      "fil": "Yogurt"
     },
     "unit": "kg",
     "icon": "🥛",
@@ -457,7 +495,8 @@
     "id": "tahini",
     "name": {
       "ar": "طحينة",
-      "en": "Tahini"
+      "en": "Tahini",
+      "fil": "Tahini"
     },
     "unit": "kg",
     "icon": "🥣",
@@ -470,7 +509,8 @@
     "id": "white-fish",
     "name": {
       "ar": "فيليه سمك أبيض",
-      "en": "White fish fillet"
+      "en": "White fish fillet",
+      "fil": "Fillet ng puting isda"
     },
     "unit": "kg",
     "icon": "🐟",
@@ -483,7 +523,8 @@
     "id": "burger-bun",
     "name": {
       "ar": "خبز برجر",
-      "en": "Burger bun"
+      "en": "Burger bun",
+      "fil": "Burger bun"
     },
     "unit": "piece",
     "icon": "🍞",
@@ -496,7 +537,8 @@
     "id": "oats",
     "name": {
       "ar": "شوفان",
-      "en": "Oats"
+      "en": "Oats",
+      "fil": "Oats"
     },
     "unit": "kg",
     "icon": "🥣",
@@ -509,7 +551,8 @@
     "id": "peanut-butter",
     "name": {
       "ar": "زبدة فول سوداني",
-      "en": "Peanut butter"
+      "en": "Peanut butter",
+      "fil": "Peanut butter"
     },
     "unit": "kg",
     "icon": "🥜",
@@ -522,7 +565,8 @@
     "id": "banana",
     "name": {
       "ar": "موز",
-      "en": "Banana"
+      "en": "Banana",
+      "fil": "Saging"
     },
     "unit": "kg",
     "icon": "🍌",
@@ -533,7 +577,8 @@
     "id": "sambousek-pastry",
     "name": {
       "ar": "عجينة سمبوسة",
-      "en": "Sambousek pastry sheet"
+      "en": "Sambousek pastry sheet",
+      "fil": "Balat ng sambousek"
     },
     "unit": "piece",
     "icon": "🥟",

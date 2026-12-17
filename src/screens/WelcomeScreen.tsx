@@ -1,6 +1,6 @@
 /**
  * FILE: src/screens/WelcomeScreen.tsx
- * PURPOSE: The first screen: shows the brand, lets the user pick Arabic or English, and has the Start button.
+ * PURPOSE: The first screen: shows the brand, lets the user pick Arabic, English or Filipino, and has the Start button.
  * USED BY: AppShell (shown for the route "welcome").
  *
  * BEGINNER NOTES
@@ -9,19 +9,20 @@
  * - The brand changes with the language (Arabic name or Latin name), so it is wrapped in <bdi> (bidirectional
  *   isolation). Without it the browser could reorder the words in a right-to-left sentence.
  * - Each language button has its own `lang` attribute so a screen reader pronounces "English" and the Arabic
- *   word with the correct voice, even when the page is in the other language.
+ *   word with the correct voice (the list itself is components/LangMenu.tsx), even when the page is in the other language.
  * - `aria-pressed` marks which language button is currently on.
  */
 import { useCallback } from 'react';
 import { useWizard, useWizardDispatch } from '@/app/WizardContext';
 import { navigate } from '@/app/router';
+import { LangMenu } from '@/components/LangMenu';
 import { ScreenLayout } from '@/components/ScreenLayout';
 import { useI18n } from '@/i18n/i18n';
 import type { Lang } from '@/data/types';
 import './WelcomeScreen.css';
 
-// The two languages, in the order the buttons are shown.
-const LANGS: readonly Lang[] = ['ar', 'en'];
+// The languages of the site, in the order the buttons are shown.
+const LANGS: readonly Lang[] = ['ar', 'en', 'fil'];
 
 export function WelcomeScreen() {
   const { t } = useI18n();
@@ -50,21 +51,14 @@ export function WelcomeScreen() {
         <p id="lang-label" className="welcome__lang-label">
           {t('lang.choose')}
         </p>
-        <div role="group" aria-labelledby="lang-label" className="welcome__langs">
-          {LANGS.map((code) => (
-            <button
-              key={code}
-              type="button"
-              lang={code}
-              className="welcome__lang-button"
-              aria-pressed={lang === code}
-              data-testid={`lang-${code}`}
-              onClick={() => dispatch({ type: 'setLang', lang: code })}
-            >
-              {t(code === 'ar' ? 'lang.button.ar' : 'lang.button.en')}
-            </button>
-          ))}
-        </div>
+        <LangMenu
+          labelledBy="lang-label"
+          menuTestId="lang-menu"
+          optionTestId={(code) => `lang-${code}`}
+          value={lang}
+          options={LANGS.map((code) => ({ code, lang: code, label: t(`lang.button.${code}`) }))}
+          onChange={(code) => dispatch({ type: 'setLang', lang: code })}
+        />
 
         <button type="button" className="btn-primary welcome__start" data-testid="start-button" onClick={onStart}>
           {t('welcome.start')}

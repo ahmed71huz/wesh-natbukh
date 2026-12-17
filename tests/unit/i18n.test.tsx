@@ -54,8 +54,8 @@ describe('dictionary', () => {
     for (const k of keys) expect(/[٠-٩۰-۹]/.test(dict[k]!.ar), k).toBe(false);
   });
   it('keeps language button labels identical in both languages', () => {
-    expect(dict['lang.button.ar']).toEqual({ ar: 'العربية', en: 'العربية' });
-    expect(dict['lang.button.en']).toEqual({ ar: 'English', en: 'English' });
+    expect(dict['lang.button.ar']).toEqual({ ar: 'العربية', en: 'العربية', fil: 'العربية' });
+    expect(dict['lang.button.en']).toEqual({ ar: 'English', en: 'English', fil: 'English' });
   });
   it('tells the user to check the product label', () => {
     expect(dict['notice.allergy']!.en).toBe('Always check the product label if you have an allergy.');

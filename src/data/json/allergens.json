@@ -3,7 +3,8 @@
     "id": "gluten",
     "name": {
       "ar": "غلوتين",
-      "en": "Gluten"
+      "en": "Gluten",
+      "fil": "Gluten"
     },
     "icon": "🌾"
   },
@@ -11,7 +12,8 @@
     "id": "dairy",
     "name": {
       "ar": "ألبان",
-      "en": "Dairy"
+      "en": "Dairy",
+      "fil": "Gatas at produkto nito (dairy)"
     },
     "icon": "🥛"
   },
@@ -19,7 +21,8 @@
     "id": "eggs",
     "name": {
       "ar": "بيض",
-      "en": "Eggs"
+      "en": "Eggs",
+      "fil": "Itlog"
     },
     "icon": "🥚"
   },
@@ -27,7 +30,8 @@
     "id": "nuts",
     "name": {
       "ar": "مكسرات",
-      "en": "Tree nuts"
+      "en": "Tree nuts",
+      "fil": "Mga nuts (almendras, walnut at iba pa)"
     },
     "icon": "🌰"
   },
@@ -35,7 +39,8 @@
     "id": "peanuts",
     "name": {
       "ar": "فول سوداني",
-      "en": "Peanuts"
+      "en": "Peanuts",
+      "fil": "Mani"
     },
     "icon": "🥜"
   },
@@ -43,7 +48,8 @@
     "id": "sesame",
     "name": {
       "ar": "سمسم",
-      "en": "Sesame"
+      "en": "Sesame",
+      "fil": "Linga (sesame)"
     },
     "icon": "🌱"
   },
@@ -51,7 +57,8 @@
     "id": "fish",
     "name": {
       "ar": "سمك",
-      "en": "Fish"
+      "en": "Fish",
+      "fil": "Isda"
     },
     "icon": "🐟"
   },
@@ -59,7 +66,8 @@
     "id": "shellfish",
     "name": {
       "ar": "قشريات",
-      "en": "Shellfish"
+      "en": "Shellfish",
+      "fil": "Hipon at shellfish"
     },
     "icon": "🦐"
   },
@@ -67,7 +75,8 @@
     "id": "chicken",
     "name": {
       "ar": "دجاج",
-      "en": "Chicken"
+      "en": "Chicken",
+      "fil": "Manok"
     },
     "icon": "🍗"
   },
@@ -75,7 +84,8 @@
     "id": "beef",
     "name": {
       "ar": "لحم بقر",
-      "en": "Beef"
+      "en": "Beef",
+      "fil": "Karne ng baka"
     },
     "icon": "🥩"
   },
@@ -83,7 +93,8 @@
     "id": "lamb",
     "name": {
       "ar": "لحم غنم",
-      "en": "Lamb"
+      "en": "Lamb",
+      "fil": "Karne ng tupa"
     },
     "icon": "🐑"
   },
@@ -91,7 +102,8 @@
     "id": "onion",
     "name": {
       "ar": "بصل",
-      "en": "Onion"
+      "en": "Onion",
+      "fil": "Sibuyas"
     },
     "icon": "🧅"
   }

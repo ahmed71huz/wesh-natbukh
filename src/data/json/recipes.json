@@ -3,7 +3,8 @@
     "id": "chicken-kabsa",
     "name": {
       "ar": "كبسة دجاج",
-      "en": "Chicken kabsa"
+      "en": "Chicken kabsa",
+      "fil": "Chicken kabsa"
     },
     "mealTypes": [
       "lunch",
@@ -85,6 +86,14 @@
         "Add the water and let it cook for half an hour.",
         "If there is too much broth, take some out, then add the washed rice and cook until tender.",
         "Serve the kabsa topped with the almonds and the fried onion."
+      ],
+      "fil": [
+        "Hiwain ang sibuyas at igisa sa mantika sa kaldero hanggang maging mapula-pulang ginintuan. Maaaring magtabi ng kaunti pang-garnish.",
+        "Ilagay ang kamatis, dinikdik na bawang, luyang dilaw (turmeric), tuyong dayap (loomi), paminta, halo-halong pampalasa at asin, at pulot ng datiles kung gusto.",
+        "Ilagay ang manok at haluin hanggang magkulay at mamula.",
+        "Lagyan ng tubig at pakuluan nang kalahating oras.",
+        "Kung sobra ang sabaw, bawasan, saka ilagay ang hinugasang bigas at lutuin hanggang lumambot.",
+        "Ihain ang kabsa na may almendras at pritong sibuyas sa ibabaw."
       ]
     },
     "icon": "🍛"
@@ -93,7 +102,8 @@
     "id": "mujaddara",
     "name": {
       "ar": "مجدرة",
-      "en": "Mujaddara"
+      "en": "Mujaddara",
+      "fil": "Mujaddara (kanin at lentil)"
     },
     "mealTypes": [
       "lunch",
@@ -168,6 +178,13 @@
         "Slice the onion and fry it in oil until golden.",
         "Chop the cucumber and tomato and serve with the labneh.",
         "Serve the lentils and rice topped with the fried onion."
+      ],
+      "fil": [
+        "Hugasan ang lentil at pakuluan sa kaldero na may tubig.",
+        "Ilagay ang bigas at asin at lutuin hanggang lumambot.",
+        "Hiwain ang sibuyas at iprito sa mantika hanggang maging ginintuan.",
+        "Hiwain ang pipino at kamatis at ihain kasama ng labneh.",
+        "Ihain ang lentil at kanin na may pritong sibuyas sa ibabaw."
       ]
     },
     "icon": "🍲"
@@ -176,7 +193,8 @@
     "id": "shakshuka",
     "name": {
       "ar": "شكشوكة",
-      "en": "Shakshuka"
+      "en": "Shakshuka",
+      "fil": "Shakshuka (itlog sa sarsang kamatis)"
     },
     "mealTypes": [
       "breakfast",
@@ -249,6 +267,12 @@
         "Add the garlic, chopped tomato, salt and pepper and let it thicken.",
         "Make two wells in the sauce and crack the eggs into them.",
         "Cover the pan until the eggs set and serve with bread."
+      ],
+      "fil": [
+        "Hiwain ang sibuyas at bell pepper at igisa sa mantika sa kawali.",
+        "Ilagay ang bawang, hiniwang kamatis, asin at paminta at hayaang lumapot.",
+        "Gumawa ng dalawang butas sa sarsa at basagin doon ang mga itlog.",
+        "Takpan ang kawali hanggang maluto ang itlog at ihain kasama ng tinapay."
       ]
     },
     "icon": "🍳"
@@ -257,7 +281,8 @@
     "id": "foul-medames",
     "name": {
       "ar": "فول مدمس",
-      "en": "Foul medames"
+      "en": "Foul medames",
+      "fil": "Foul medames (fava beans)"
     },
     "mealTypes": [
       "breakfast"
@@ -328,6 +353,12 @@
         "Mash them lightly and add salt and pepper.",
         "Chop the tomato, onion and parsley.",
         "Serve in a bowl with oil, lemon juice, the chopped vegetables and bread."
+      ],
+      "fil": [
+        "Initin ang fava beans sa kaldero na may kaunting tubig.",
+        "Ligisin nang bahagya at lagyan ng asin at paminta.",
+        "Hiwain ang kamatis, sibuyas at parsley.",
+        "Ihain sa mangkok na may mantika, katas ng lemon, hiniwang gulay at tinapay."
       ]
     },
     "icon": "🥣"
@@ -336,7 +367,8 @@
     "id": "labneh-zaatar-wrap",
     "name": {
       "ar": "لفافة لبنة وزعتر",
-      "en": "Labneh and zaatar wrap"
+      "en": "Labneh and zaatar wrap",
+      "fil": "Wrap na labneh at zaatar"
     },
     "mealTypes": [
       "breakfast",
@@ -387,6 +419,12 @@
         "Spread the labneh on the bread and sprinkle the zaatar on top.",
         "Add slices of cucumber and tomato.",
         "Roll up the bread and serve right away."
+      ],
+      "fil": [
+        "Ilatag ang tinapay sa malinis na plato.",
+        "Ipahid ang labneh sa tinapay at budburan ng zaatar.",
+        "Ilagay ang hiniwang pipino at kamatis.",
+        "Irolyo ang tinapay at ihain agad."
       ]
     },
     "icon": "🌯"
@@ -395,7 +433,8 @@
     "id": "omelette-vegetable",
     "name": {
       "ar": "عجّة الخضار",
-      "en": "Vegetable omelette"
+      "en": "Vegetable omelette",
+      "fil": "Omelette na may gulay"
     },
     "mealTypes": [
       "breakfast",
@@ -468,6 +507,12 @@
         "Whisk the eggs with salt and pepper.",
         "Fry the vegetables in oil in the pan for two minutes.",
         "Pour in the eggs, sprinkle the cheese, cook until set and fold."
+      ],
+      "fil": [
+        "Hiwain ang bell pepper, kamatis, sibuyas at parsley.",
+        "Batihin ang itlog na may asin at paminta.",
+        "Igisa ang gulay sa mantika sa kawali nang dalawang minuto.",
+        "Ibuhos ang itlog, budburan ng keso, lutuin hanggang mabuo at tiklupin."
       ]
     },
     "icon": "🍳"
@@ -476,7 +521,8 @@
     "id": "egg-cheese-sandwich",
     "name": {
       "ar": "ساندويتش بيض وجبنة",
-      "en": "Egg and cheese sandwich"
+      "en": "Egg and cheese sandwich",
+      "fil": "Sandwich na itlog at keso"
     },
     "mealTypes": [
       "breakfast",
@@ -534,6 +580,12 @@
         "Warm the bread briefly in the pan.",
         "Put the eggs, cheese and tomato slices on the bread.",
         "Close the sandwich and serve hot."
+      ],
+      "fil": [
+        "Iprito ang itlog sa mantika sa kawali na may kaunting asin.",
+        "Initin sandali ang tinapay sa kawali.",
+        "Ilagay sa tinapay ang itlog, keso at hiniwang kamatis.",
+        "Isara ang sandwich at ihain nang mainit."
       ]
     },
     "icon": "🥪"
@@ -542,7 +594,8 @@
     "id": "lentil-soup",
     "name": {
       "ar": "شوربة عدس",
-      "en": "Lentil soup"
+      "en": "Lentil soup",
+      "fil": "Sopas na lentil"
     },
     "mealTypes": [
       "lunch",
@@ -638,6 +691,14 @@
         "Blend the soup in a blender or with a hand blender. Careful, it is hot.",
         "After blending, add salt, black pepper, soup spice and cumin, one vegetable stock cube if you like, then the lemon juice.",
         "Serve with the bread and the cucumber and lettuce salad."
+      ],
+      "fil": [
+        "Hiwain ang sibuyas, karot, kamatis at bawang.",
+        "Igisa ang mga gulay sa kaldero na may mantika nang limang minuto.",
+        "Ilagay ang hinugasang lentil at tubig at pakuluan hanggang lumambot ang lentil.",
+        "Durugin ang sopas sa blender o hand blender. Mag-ingat, mainit ito.",
+        "Pagkatapos i-blend, lagyan ng asin, paminta, pampalasa ng sopas at comino, isang vegetable cube kung gusto, saka katas ng lemon.",
+        "Ihain kasama ng tinapay at salad na pipino at letsugas."
       ]
     },
     "icon": "🍲"
@@ -646,7 +707,8 @@
     "id": "fattoush",
     "name": {
       "ar": "فتوش",
-      "en": "Fattoush"
+      "en": "Fattoush",
+      "fil": "Fattoush (salad na may tinapay)"
     },
     "mealTypes": [
       "lunch",
@@ -732,6 +794,12 @@
         "Break the bread into small pieces.",
         "Mix the oil, lemon juice, salt and pepper.",
         "Toss the vegetables with the boiled chickpeas and the dressing, then add the bread just before serving."
+      ],
+      "fil": [
+        "Hiwain ang letsugas, kamatis, pipino, bell pepper, sibuyas at parsley.",
+        "Pira-pirasuhin ang tinapay.",
+        "Paghaluin ang mantika, katas ng lemon, asin at paminta.",
+        "Haluin ang gulay, pinakuluang garbanzos at dressing, at ilagay ang tinapay bago ihain."
       ]
     },
     "icon": "🥗"
@@ -740,7 +808,8 @@
     "id": "tabbouleh",
     "name": {
       "ar": "تبولة",
-      "en": "Tabbouleh"
+      "en": "Tabbouleh",
+      "fil": "Tabbouleh (salad na parsley)"
     },
     "mealTypes": [
       "lunch",
@@ -825,6 +894,12 @@
         "Chop the parsley, tomato, cucumber and onion finely.",
         "Mix everything with the bulgur, oil, lemon juice, salt and pepper.",
         "Serve the tabbouleh with lettuce and bread."
+      ],
+      "fil": [
+        "Ibabad ang bulgur sa tubig hanggang lumambot at salain.",
+        "Hiwain nang pino ang parsley, kamatis, pipino at sibuyas.",
+        "Haluin lahat kasama ng bulgur, mantika, katas ng lemon, asin at paminta.",
+        "Ihain ang tabbouleh kasama ng letsugas at tinapay."
       ]
     },
     "icon": "🥗"
@@ -833,7 +908,8 @@
     "id": "tuna-salad",
     "name": {
       "ar": "سلطة تونة",
-      "en": "Tuna salad"
+      "en": "Tuna salad",
+      "fil": "Tuna salad"
     },
     "mealTypes": [
       "lunch",
@@ -903,6 +979,12 @@
         "Chop the lettuce, tomato, cucumber and onion.",
         "Mix the vegetables with the tuna.",
         "Add the oil, lemon juice, salt and pepper and toss."
+      ],
+      "fil": [
+        "Patuluin ang tuna.",
+        "Hiwain ang letsugas, kamatis, pipino at sibuyas.",
+        "Haluin ang mga gulay at tuna.",
+        "Lagyan ng mantika, katas ng lemon, asin at paminta at haluin."
       ]
     },
     "icon": "🥗"
@@ -911,7 +993,8 @@
     "id": "chicken-shawarma-wrap",
     "name": {
       "ar": "لفافة شاورما دجاج",
-      "en": "Chicken shawarma wrap"
+      "en": "Chicken shawarma wrap",
+      "fil": "Chicken shawarma wrap"
     },
     "mealTypes": [
       "lunch",
@@ -989,6 +1072,12 @@
         "Fry the chicken in oil in the pan until cooked and browned.",
         "Chop the tomato, cucumber and onion.",
         "Put the chicken and vegetables on the bread and roll it up."
+      ],
+      "fil": [
+        "Hiwain nang manipis ang manok at ihalo sa dinikdik na bawang, katas ng lemon, asin at paminta.",
+        "Iprito ang manok sa mantika sa kawali hanggang maluto at mamula.",
+        "Hiwain ang kamatis, pipino at sibuyas.",
+        "Ilagay ang manok at gulay sa tinapay at irolyo."
       ]
     },
     "icon": "🌯"
@@ -997,7 +1086,8 @@
     "id": "falafel-airfryer",
     "name": {
       "ar": "فلافل بالقلاية الهوائية",
-      "en": "Air fryer falafel"
+      "en": "Air fryer falafel",
+      "fil": "Falafel sa air fryer"
     },
     "mealTypes": [
       "lunch",
@@ -1087,6 +1177,13 @@
         "Shape small patties and brush them with oil.",
         "Cook in the air fryer for 15 minutes, turning once halfway.",
         "Serve with bread, vegetables and lemon juice."
+      ],
+      "fil": [
+        "Ibabad ang garbanzos magdamag at salain.",
+        "Gilingin kasama ng sibuyas, parsley, bawang, asin at paminta.",
+        "Hubugin nang maliliit na bilog at pahiran ng mantika.",
+        "Lutuin sa air fryer nang 15 minuto, baligtarin sa kalagitnaan.",
+        "Ihain kasama ng tinapay, gulay at katas ng lemon."
       ]
     },
     "icon": "🌯"
@@ -1095,7 +1192,8 @@
     "id": "okra-stew",
     "name": {
       "ar": "مرق بامية",
-      "en": "Okra stew"
+      "en": "Okra stew",
+      "fil": "Nilagang okra"
     },
     "mealTypes": [
       "lunch",
@@ -1172,6 +1270,12 @@
         "Add the garlic, tomato, water, salt and pepper and boil for 30 minutes.",
         "Add the okra and simmer for 15 minutes.",
         "Boil the rice and serve it with the okra stew."
+      ],
+      "fil": [
+        "Hiwain ang sibuyas at igisa kasama ng karne ng tupa sa mantika sa kaldero hanggang mamula.",
+        "Ilagay ang bawang, kamatis, tubig, asin at paminta at pakuluan nang 30 minuto.",
+        "Ilagay ang okra at pakuluan sa mahinang apoy nang 15 minuto.",
+        "Isaing ang bigas at ihain kasama ng nilagang okra."
       ]
     },
     "icon": "🍲"
@@ -1180,7 +1284,8 @@
     "id": "eggplant-stew",
     "name": {
       "ar": "مرق باذنجان",
-      "en": "Eggplant stew"
+      "en": "Eggplant stew",
+      "fil": "Nilagang talong"
     },
     "mealTypes": [
       "lunch",
@@ -1259,6 +1364,13 @@
         "Add the tomato, water, salt and pepper and boil for 15 minutes.",
         "Return the eggplant and cook for 10 minutes.",
         "Boil the washed rice in salted water until tender, drain it and serve with the stew."
+      ],
+      "fil": [
+        "Hiwain nang pakuwadrado ang talong at iprito sa mantika sa kaldero hanggang mamula, saka hanguin.",
+        "Igisa ang sibuyas, giniling na baka at bawang sa parehong kaldero.",
+        "Ilagay ang kamatis, tubig, asin at paminta at pakuluan nang 15 minuto.",
+        "Ibalik ang talong at lutuin nang 10 minuto.",
+        "Pakuluan ang hinugasang bigas sa tubig na may asin hanggang lumambot, salain at ihain kasama ng nilaga."
       ]
     },
     "icon": "🍲"
@@ -1267,7 +1379,8 @@
     "id": "pasta-red-sauce",
     "name": {
       "ar": "معكرونة بصلصة حمراء",
-      "en": "Pasta with red sauce"
+      "en": "Pasta with red sauce",
+      "fil": "Pasta na may pulang sarsa"
     },
     "mealTypes": [
       "lunch",
@@ -1346,6 +1459,12 @@
         "Fry the onion, garlic and minced beef in oil.",
         "Add the chopped tomato, salt and pepper and let it thicken.",
         "Mix the sauce with the pasta and sprinkle the cheese on top."
+      ],
+      "fil": [
+        "Pakuluan ang pasta sa tubig na may asin hanggang lumambot at salain.",
+        "Igisa sa mantika ang sibuyas, bawang at giniling na baka.",
+        "Ilagay ang hiniwang kamatis, asin at paminta at hayaang lumapot.",
+        "Ihalo ang sarsa sa pasta at budburan ng keso."
       ]
     },
     "icon": "🍝"
@@ -1354,7 +1473,8 @@
     "id": "shrimp-rice",
     "name": {
       "ar": "مجبوس ربيان",
-      "en": "Shrimp rice"
+      "en": "Shrimp rice",
+      "fil": "Kanin na may hipon"
     },
     "mealTypes": [
       "lunch",
@@ -1431,6 +1551,12 @@
         "Add the tomato, salt and pepper and stir for five minutes.",
         "Add the washed rice and water and cook until almost done.",
         "Add the shrimp and lemon juice and cook covered for 8 minutes."
+      ],
+      "fil": [
+        "Igisa ang sibuyas at bawang sa mantika sa kaldero hanggang lumambot.",
+        "Ilagay ang kamatis, asin at paminta at haluin nang limang minuto.",
+        "Ilagay ang hinugasang bigas at tubig at lutuin hanggang halos maluto.",
+        "Ilagay ang hipon at katas ng lemon at lutuin nang may takip nang 8 minuto."
       ]
     },
     "icon": "🍛"
@@ -1439,7 +1565,8 @@
     "id": "dates-peanut-milk",
     "name": {
       "ar": "تمر وفول سوداني مع حليب",
-      "en": "Dates with peanuts and milk"
+      "en": "Dates with peanuts and milk",
+      "fil": "Datiles at mani na may gatas"
     },
     "mealTypes": [
       "snack",
@@ -1477,6 +1604,11 @@
         "Pick the dates and remove the pits.",
         "Lightly roast the peanuts if you like.",
         "Serve the dates and peanuts with a glass of cold milk."
+      ],
+      "fil": [
+        "Pumili ng datiles at alisin ang buto.",
+        "Isangag nang bahagya ang mani kung gusto.",
+        "Ihain ang datiles at mani na may isang basong malamig na gatas."
       ]
     },
     "icon": "🥛"
@@ -1485,7 +1617,8 @@
     "id": "saleeg",
     "name": {
       "ar": "سليق دجاج",
-      "en": "Saleeg (creamy chicken rice)"
+      "en": "Saleeg (creamy chicken rice)",
+      "fil": "Saleeg (malambot na kanin at manok)"
     },
     "mealTypes": [
       "lunch",
@@ -1553,6 +1686,12 @@
         "Add the rice to the chicken broth and cook until soft.",
         "Stir in the milk and cook on low heat until creamy.",
         "Serve the rice with the chicken and onion fried in oil on top."
+      ],
+      "fil": [
+        "Pakuluan ang manok sa tubig na may asin at paminta, saka hanguin.",
+        "Ilagay ang bigas sa sabaw ng manok at lutuin hanggang lumambot.",
+        "Ihalo ang gatas at lutuin sa mahinang apoy hanggang maging malapot at malinamnam.",
+        "Ihain ang kanin na may manok at sibuyas na ipinrito sa mantika sa ibabaw."
       ]
     },
     "icon": "🍚"
@@ -1561,7 +1700,8 @@
     "id": "harees",
     "name": {
       "ar": "هريس لحم",
-      "en": "Harees (wheat and lamb porridge)"
+      "en": "Harees (wheat and lamb porridge)",
+      "fil": "Harees (lugaw na trigo at tupa)"
     },
     "mealTypes": [
       "lunch",
@@ -1621,6 +1761,13 @@
         "Add the wheat and simmer for about an hour, stirring now and then, adding hot water if it gets dry.",
         "Mash it well until the texture is smooth.",
         "Serve hot with a little oil on top."
+      ],
+      "fil": [
+        "Ibabad ang dinurog na trigo sa tubig nang dalawang oras.",
+        "Ilagay ang karne ng tupa, sibuyas, tubig at asin sa kaldero at pakuluan sa mahinang apoy nang mga isang oras hanggang lumambot.",
+        "Ilagay ang trigo at lutuin sa mahinang apoy nang mga isang oras, haluin paminsan-minsan, at dagdagan ng mainit na tubig kung matuyo.",
+        "Ligisin nang mabuti hanggang maging pino.",
+        "Ihain nang mainit na may kaunting mantika sa ibabaw."
       ]
     },
     "icon": "🍲"
@@ -1629,7 +1776,8 @@
     "id": "chicken-tray-oven",
     "name": {
       "ar": "صينية دجاج بالفرن",
-      "en": "Oven chicken and potato tray"
+      "en": "Oven chicken and potato tray",
+      "fil": "Manok at patatas sa oven"
     },
     "mealTypes": [
       "dinner",
@@ -1696,6 +1844,12 @@
         "Cut the potato, carrot and onion and put them in a tray with the chicken.",
         "Add the garlic, oil, salt and pepper and mix well.",
         "Bake for 45 minutes until the chicken is golden and the vegetables are soft."
+      ],
+      "fil": [
+        "Painitin ang oven sa 200 degrees.",
+        "Hiwain ang patatas, karot at sibuyas at ilagay sa tray kasama ng manok.",
+        "Ilagay ang bawang, mantika, asin at paminta at haluing mabuti.",
+        "Lutuin sa oven nang 45 minuto hanggang mamula ang manok at lumambot ang gulay."
       ]
     },
     "icon": "🍗"
@@ -1704,7 +1858,8 @@
     "id": "lamb-mandi-oven",
     "name": {
       "ar": "مندي لحم بالفرن",
-      "en": "Oven lamb mandi"
+      "en": "Oven lamb mandi",
+      "fil": "Lamb mandi sa oven"
     },
     "mealTypes": [
       "lunch",
@@ -1776,6 +1931,12 @@
         "Wrap the lamb in foil and bake at 180 degrees for two hours.",
         "Cook the rice in water with the onion and tomato.",
         "Serve the lamb on top of the rice."
+      ],
+      "fil": [
+        "Timplahan ang karne ng tupa ng bawang, asin, paminta at mantika.",
+        "Balutin ang karne sa foil at lutuin sa oven sa 180 degrees nang dalawang oras.",
+        "Isaing ang bigas sa tubig kasama ng sibuyas at kamatis.",
+        "Ihain ang karne sa ibabaw ng kanin."
       ]
     },
     "icon": "🍛"
@@ -1784,7 +1945,8 @@
     "id": "shrimp-garlic-pan",
     "name": {
       "ar": "روبيان بالثوم",
-      "en": "Garlic shrimp in the pan"
+      "en": "Garlic shrimp in the pan",
+      "fil": "Hipon na may bawang"
     },
     "mealTypes": [
       "dinner"
@@ -1855,6 +2017,12 @@
         "Add the shrimp and the sliced bell pepper and stir for 5 minutes.",
         "Add salt, pepper, lemon juice and parsley.",
         "Serve with the bread."
+      ],
+      "fil": [
+        "Initin ang mantika sa kawali at ilagay ang tinadtad na bawang.",
+        "Ilagay ang hipon at hiniwang bell pepper at haluin nang 5 minuto.",
+        "Lagyan ng asin, paminta, katas ng lemon at parsley.",
+        "Ihain kasama ng tinapay."
       ]
     },
     "icon": "🦐"
@@ -1863,7 +2031,8 @@
     "id": "kofta-oven",
     "name": {
       "ar": "كفتة لحم بالفرن",
-      "en": "Oven beef kofta"
+      "en": "Oven beef kofta",
+      "fil": "Kofta na baka sa oven"
     },
     "mealTypes": [
       "dinner",
@@ -1931,6 +2100,12 @@
         "Shape the mix into fingers.",
         "Grease a tray with the oil, add the kofta and tomato slices and bake at 200°C for 20 minutes.",
         "Serve the kofta with the bread."
+      ],
+      "fil": [
+        "Haluin ang giniling na baka, ginadgad na sibuyas, parsley, asin at paminta.",
+        "Hubugin nang pahaba na parang daliri.",
+        "Pahiran ng mantika ang tray, ilagay ang kofta at hiniwang kamatis at lutuin sa oven sa 200°C nang 20 minuto.",
+        "Ihain ang kofta kasama ng tinapay."
       ]
     },
     "icon": "🍖"
@@ -1939,7 +2114,8 @@
     "id": "fish-airfryer",
     "name": {
       "ar": "سمك مقرمش بالقلاية الهوائية",
-      "en": "Air fryer fish with lemon"
+      "en": "Air fryer fish with lemon",
+      "fil": "Isda sa air fryer na may lemon"
     },
     "mealTypes": [
       "dinner",
@@ -2002,6 +2178,13 @@
         "Put the potatoes alone in the air fryer at 190°C for 8 minutes.",
         "Add the fish next to the potatoes and cook both for 12 minutes.",
         "Serve the fish with lemon slices."
+      ],
+      "fil": [
+        "Timplahan ang isda ng bawang, asin, paminta at katas ng lemon.",
+        "Hiwain nang manipis ang patatas at haluan ng mantika.",
+        "Ilagay muna ang patatas lamang sa air fryer sa 190°C nang 8 minuto.",
+        "Ilagay ang isda sa tabi ng patatas at lutuin pareho nang 12 minuto.",
+        "Ihain ang isda na may hiwa ng lemon."
       ]
     },
     "icon": "🐟"
@@ -2010,7 +2193,8 @@
     "id": "beef-burger-pan",
     "name": {
       "ar": "برجر لحم بالمقلاة",
-      "en": "Beef burger in the pan"
+      "en": "Beef burger in the pan",
+      "fil": "Beef burger sa kawali"
     },
     "mealTypes": [
       "dinner"
@@ -2083,6 +2267,12 @@
         "Cook it in an oiled pan for 4 minutes on each side.",
         "Put the cheese on top until it melts.",
         "Place it in the bun with tomato, lettuce and onion."
+      ],
+      "fil": [
+        "Timplahan ang giniling na baka ng asin at paminta at hubugin na patty.",
+        "Lutuin sa kawaling may mantika nang 4 na minuto bawat panig.",
+        "Lagyan ng keso sa ibabaw hanggang matunaw.",
+        "Ilagay sa burger bun kasama ng kamatis, letsugas at sibuyas."
       ]
     },
     "icon": "🍔"
@@ -2091,7 +2281,8 @@
     "id": "vegetable-soup",
     "name": {
       "ar": "شوربة خضار",
-      "en": "Vegetable soup"
+      "en": "Vegetable soup",
+      "fil": "Sopas na gulay"
     },
     "mealTypes": [
       "lunch",
@@ -2174,6 +2365,12 @@
         "Fry the onion in oil in the pot, then add the other vegetables and the lentils.",
         "Add water, salt and pepper and simmer for 30 minutes.",
         "Serve hot with the bread and a little yogurt."
+      ],
+      "fil": [
+        "Hiwain ang mga gulay nang maliliit na kuwadrado.",
+        "Igisa ang sibuyas sa mantika sa kaldero, saka ilagay ang ibang gulay at lentil.",
+        "Lagyan ng tubig, asin at paminta at pakuluan sa mahinang apoy nang 30 minuto.",
+        "Ihain nang mainit kasama ng tinapay at kaunting yogurt."
       ]
     },
     "icon": "🍲"
@@ -2182,7 +2379,8 @@
     "id": "hummus",
     "name": {
       "ar": "حمص بالطحينة مع الخضار",
-      "en": "Hummus with vegetable sticks"
+      "en": "Hummus with vegetable sticks",
+      "fil": "Hummus na may gulay"
     },
     "mealTypes": [
       "snack"
@@ -2250,6 +2448,12 @@
         "Blend the chickpeas, tahini, garlic, lemon juice, salt and water until smooth.",
         "Put it in a bowl and pour the oil on top.",
         "Serve with cucumber and carrot sticks."
+      ],
+      "fil": [
+        "Gumamit ng pinakuluan at sinalang garbanzos.",
+        "I-blend ang garbanzos, tahini, bawang, katas ng lemon, asin at tubig hanggang pumino.",
+        "Ilagay sa mangkok at buhusan ng mantika.",
+        "Ihain kasama ng hiniwang pipino at karot."
       ]
     },
     "icon": "🥣"
@@ -2258,7 +2462,8 @@
     "id": "cucumber-yogurt-salad",
     "name": {
       "ar": "سلطة زبادي بالخيار واللوز",
-      "en": "Cucumber yogurt salad with almonds"
+      "en": "Cucumber yogurt salad with almonds",
+      "fil": "Salad na pipino, yogurt at almendras"
     },
     "mealTypes": [
       "snack",
@@ -2314,6 +2519,12 @@
         "Mince the garlic and mix it with the yogurt and salt.",
         "Add the vegetables to the yogurt and stir.",
         "Serve cold with chopped almonds on top."
+      ],
+      "fil": [
+        "Hiwain ang pipino at kamatis nang maliliit na kuwadrado.",
+        "Tadtarin ang bawang at ihalo sa yogurt at asin.",
+        "Ilagay ang gulay sa yogurt at haluin.",
+        "Ihain nang malamig na may tinadtad na almendras sa ibabaw."
       ]
     },
     "icon": "🥗"
@@ -2322,7 +2533,8 @@
     "id": "roasted-chickpeas-airfryer",
     "name": {
       "ar": "حمص مقرمش بالقلاية الهوائية",
-      "en": "Air fryer roasted chickpeas"
+      "en": "Air fryer roasted chickpeas",
+      "fil": "Malutong na garbanzos sa air fryer"
     },
     "mealTypes": [
       "snack"
@@ -2387,6 +2599,12 @@
         "Mix them with the oil, salt and pepper.",
         "Cook in the air fryer at 190 degrees for 15 minutes, shaking once.",
         "Serve with yogurt, cucumber, tomato and lemon juice."
+      ],
+      "fil": [
+        "Gumamit ng pinakuluang garbanzos at patuyuing mabuti.",
+        "Haluan ng mantika, asin at paminta.",
+        "Lutuin sa air fryer sa 190 degrees nang 15 minuto, alugin nang isang beses.",
+        "Ihain kasama ng yogurt, pipino, kamatis at katas ng lemon."
       ]
     },
     "icon": "🥜"
@@ -2395,7 +2613,8 @@
     "id": "potato-wedges-airfryer",
     "name": {
       "ar": "بطاطس ودجز بالقلاية الهوائية",
-      "en": "Air fryer potato wedges"
+      "en": "Air fryer potato wedges",
+      "fil": "Potato wedges sa air fryer"
     },
     "mealTypes": [
       "snack",
@@ -2456,6 +2675,12 @@
         "Mix them with the oil, salt, pepper and garlic.",
         "Cook in the air fryer at 200 degrees for 20 minutes.",
         "Serve hot with grated cheese and yogurt."
+      ],
+      "fil": [
+        "Hugasan ang patatas at hiwain nang makakapal na wedges.",
+        "Haluan ng mantika, asin, paminta at bawang.",
+        "Lutuin sa air fryer sa 200 degrees nang 20 minuto.",
+        "Ihain nang mainit na may ginadgad na keso at yogurt."
       ]
     },
     "icon": "🍟"
@@ -2464,7 +2689,8 @@
     "id": "cheese-sambousek-airfryer",
     "name": {
       "ar": "سمبوسة جبنة بالقلاية الهوائية",
-      "en": "Air fryer cheese sambousek"
+      "en": "Air fryer cheese sambousek",
+      "fil": "Cheese sambousek sa air fryer"
     },
     "mealTypes": [
       "snack"
@@ -2515,6 +2741,12 @@
         "Put the filling in the middle of each pastry sheet and fold it into a triangle.",
         "Brush them with a little oil.",
         "Cook in the air fryer at 180 degrees for 8 minutes."
+      ],
+      "fil": [
+        "Haluin ang ginadgad na keso, tinadtad na parsley at asin.",
+        "Ilagay ang palaman sa gitna ng bawat balat at tiklupin nang tatsulok.",
+        "Pahiran ng kaunting mantika.",
+        "Lutuin sa air fryer sa 180 degrees nang 8 minuto."
       ]
     },
     "icon": "🥟"
@@ -2523,7 +2755,8 @@
     "id": "tuna-sandwich",
     "name": {
       "ar": "ساندويش تونة",
-      "en": "Tuna sandwich"
+      "en": "Tuna sandwich",
+      "fil": "Tuna sandwich"
     },
     "mealTypes": [
       "snack",
@@ -2583,6 +2816,12 @@
         "Add salt, pepper and some chopped tomato.",
         "Spread the mix on the bread with lettuce and cucumber.",
         "Roll up the bread and serve."
+      ],
+      "fil": [
+        "Patuluin ang tuna at himayin gamit ang tinidor.",
+        "Lagyan ng asin, paminta at kaunting hiniwang kamatis.",
+        "Ipahid ang palaman sa tinapay na may letsugas at pipino.",
+        "Irolyo ang tinapay at ihain."
       ]
     },
     "icon": "🥪"
@@ -2591,7 +2830,8 @@
     "id": "peanut-butter-banana-toast",
     "name": {
       "ar": "توست زبدة الفول السوداني والموز",
-      "en": "Peanut butter banana toast"
+      "en": "Peanut butter banana toast",
+      "fil": "Toast na peanut butter at saging"
     },
     "mealTypes": [
       "breakfast",
@@ -2636,6 +2876,12 @@
         "Spread the peanut butter on the bread.",
         "Slice the banana and place it on the peanut butter.",
         "Top with chopped dates and serve."
+      ],
+      "fil": [
+        "I-toast ang tinapay kung gusto.",
+        "Ipahid ang peanut butter sa tinapay.",
+        "Hiwain ang saging at ipatong sa peanut butter.",
+        "Lagyan ng hiniwang datiles sa ibabaw at ihain."
       ]
     },
     "icon": "🍞"
@@ -2644,7 +2890,8 @@
     "id": "date-oat-porridge",
     "name": {
       "ar": "شوفان بالتمر والحليب",
-      "en": "Date and oat porridge"
+      "en": "Date and oat porridge",
+      "fil": "Oatmeal na may datiles at gatas"
     },
     "mealTypes": [
       "breakfast"
@@ -2690,6 +2937,12 @@
         "Heat for 3 minutes and stir halfway.",
         "Add the chopped dates and banana slices.",
         "Serve warm."
+      ],
+      "fil": [
+        "Ilagay ang oats at gatas sa mangkok na puwede sa microwave.",
+        "Initin nang 3 minuto at haluin sa kalagitnaan.",
+        "Ilagay ang hiniwang datiles at saging.",
+        "Ihain nang mainit-init."
       ]
     },
     "icon": "🥣"
@@ -2698,7 +2951,8 @@
     "id": "dates-peanut-butter",
     "name": {
       "ar": "تمر محشي بزبدة الفول السوداني",
-      "en": "Dates stuffed with peanut butter"
+      "en": "Dates stuffed with peanut butter",
+      "fil": "Datiles na may palamang peanut butter"
     },
     "mealTypes": [
       "snack"
@@ -2742,6 +2996,12 @@
         "Spread peanut butter inside each date.",
         "Sprinkle coarse salt on top (for example Himalayan salt).",
         "Add almonds or walnuts. A good snack before the gym."
+      ],
+      "fil": [
+        "Pumili ng datiles at alisin ang buto.",
+        "Lagyan ng peanut butter ang loob ng bawat datiles.",
+        "Budburan ng magaspang na asin (halimbawa Himalayan salt).",
+        "Lagyan ng almendras o walnut. Magandang meryenda bago mag-gym."
       ]
     },
     "icon": "🌴"

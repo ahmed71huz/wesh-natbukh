@@ -46,6 +46,7 @@ export async function waitForResults(page: Page): Promise<void> {
 /** Welcome: pick the language, press Start, land on the meal screen. */
 export async function startWizard(page: Page, lang: Lang): Promise<void> {
   await gotoApp(page);
+  await tid(page, 'lang-menu').click();
   await tid(page, `lang-${lang}`).click();
   await expect(page.locator('html')).toHaveAttribute('lang', lang);
   await tid(page, 'start-button').click();
@@ -157,6 +158,7 @@ export function loadScenarios(): ScenarioFile {
 /** Open a seed, switch the language on Welcome, then click through the six Next buttons to Results. */
 export async function gotoSeedResultsIn(page: Page, seed: string, lang: Lang): Promise<void> {
   await gotoApp(page, { seed, hash: '/' });
+  await tid(page, 'lang-menu').click();
   await tid(page, `lang-${lang}`).click();
   await expect(page.locator('html')).toHaveAttribute('lang', lang);
   await tid(page, 'start-button').click();

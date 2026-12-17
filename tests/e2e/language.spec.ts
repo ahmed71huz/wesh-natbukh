@@ -34,9 +34,11 @@ test.describe('language and direction (AC-1.x)', () => {
 
   test('AC-1.2: English sets lang/dir and no Arabic script is left except the language button', async ({ page }) => {
     await gotoApp(page);
+    await tid(page, 'lang-menu').click();
     await tid(page, 'lang-en').click();
     await expect(page.locator('html')).toHaveAttribute('lang', 'en');
     await expect(page.locator('html')).toHaveAttribute('dir', 'ltr');
+    await tid(page, 'lang-menu').click();
     await expect(tid(page, 'lang-ar')).toHaveAttribute('lang', 'ar');
     expect(ARABIC_SCRIPT.test(await tid(page, 'lang-ar').innerText())).toBe(true);
     expect(ARABIC_SCRIPT.test(await page.title())).toBe(false);
