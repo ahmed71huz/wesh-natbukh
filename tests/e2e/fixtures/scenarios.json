@@ -29,9 +29,9 @@
         "cucumber-yogurt-salad",
         "mujaddara",
         "tuna-salad",
+        "chicken-kabsa",
         "pasta-red-sauce",
         "eggplant-stew",
-        "chicken-kabsa",
         "shrimp-rice",
         "okra-stew"
       ]
@@ -55,6 +55,7 @@
       },
       "expected": [
         "dates-peanut-milk",
+        "dates-peanut-butter",
         "hummus",
         "cucumber-yogurt-salad"
       ]
@@ -198,10 +199,10 @@
         "okra-stew",
         "cucumber-yogurt-salad",
         "tuna-salad",
+        "chicken-kabsa",
         "kofta-oven",
         "pasta-red-sauce",
         "eggplant-stew",
-        "chicken-kabsa",
         "shrimp-rice"
       ]
     },

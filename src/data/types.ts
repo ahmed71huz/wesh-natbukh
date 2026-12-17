@@ -24,7 +24,7 @@ export type RecipeUnit = (typeof RECIPE_UNITS)[number];
 
 // Groups used to organise the ingredient grid.
 export const INGREDIENT_CATEGORIES = [
-  'vegetables', 'fruit', 'meat', 'seafood', 'dairy-eggs', 'grains-bread',
+  'vegetables', 'fruit', 'canned', 'bakery', 'meat', 'seafood', 'dairy-eggs', 'grains-bread',
   'legumes', 'nuts-seeds', 'spices-sauces', 'pantry', 'other',
 ] as const;
 export type IngredientCategory = (typeof INGREDIENT_CATEGORIES)[number];

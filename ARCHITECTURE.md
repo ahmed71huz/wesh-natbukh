@@ -139,7 +139,7 @@ export const RECIPE_UNITS = ['g', 'kg', 'ml', 'litre', 'piece'] as const; // uni
 export type RecipeUnit = (typeof RECIPE_UNITS)[number];
 
 export const INGREDIENT_CATEGORIES = [
-  'vegetables', 'fruit', 'meat', 'seafood', 'dairy-eggs', 'grains-bread',
+  'vegetables', 'fruit', 'canned', 'bakery', 'meat', 'seafood', 'dairy-eggs', 'grains-bread',
   'legumes', 'nuts-seeds', 'spices-sauces', 'pantry', 'other',
 ] as const;
 export type IngredientCategory = (typeof INGREDIENT_CATEGORIES)[number];
@@ -524,7 +524,7 @@ A screen builder needing another key reports a CONTRACT ISSUE. No tatweel; Arabi
 | ingredients.title | What do you already have? |
 | ingredients.subtitle | Tap everything you have at home. Salt, pepper, oil and water are assumed. |
 | ingredients.selected | {count} selected |
-| category.vegetables / fruit / meat / seafood / dairy-eggs / grains-bread / legumes / nuts-seeds / spices-sauces / pantry / other | Vegetables / Fruit / Meat and chicken / Fish and seafood / Dairy and eggs / Grains and bread / Legumes / Nuts and seeds / Spices and sauces / Pantry / Other |
+| category.vegetables / fruit / canned / bakery / meat / seafood / dairy-eggs / grains-bread / legumes / nuts-seeds / spices-sauces / pantry / other | Vegetables / Fruit / Meat and chicken / Fish and seafood / Dairy and eggs / Grains and bread / Legumes / Nuts and seeds / Spices and sauces / Pantry / Other |
 | equipment.title | What equipment do you have? |
 | equipment.subtitle | Recipes that need other equipment are hidden. |
 | allergies.title | Any allergies or dislikes? |

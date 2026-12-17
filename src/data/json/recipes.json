@@ -39,11 +39,6 @@
         "unit": "g"
       },
       {
-        "ingredientId": "carrot",
-        "quantityPerAdult": 50,
-        "unit": "g"
-      },
-      {
         "ingredientId": "garlic",
         "quantityPerAdult": 5,
         "unit": "g"
@@ -76,18 +71,20 @@
     ],
     "steps": {
       "ar": [
-        "قطّع البصل واقلِه في الزيت في القدر حتى يذبل.",
-        "أضف الدجاج والثوم والفلفل الأسود والملح وقلّبه حتى يتحمّر.",
-        "أضف الطماطم والجزر والماء واتركه على نار هادئة 30 دقيقة.",
-        "أضف الأرز المغسول واتركه حتى ينضج.",
-        "قدّم الكبسة وفوقها اللوز."
+        "قطّع البصل وقلّبه في الزيت بالقدر حتى يحمرّ، وتقدر تشيل شوي منه للتزيين.",
+        "أضف الطماطم والثوم المهروس والكركم والليمون العماني (اللومي) والفلفل الأسود والبهار المشكّل والملح، ودبس التمر إذا حبيت.",
+        "أضف الدجاج وقلّبه حتى يتحمّر ويأخذ لونًا.",
+        "أضف الماء واتركه يطبخ نصف ساعة.",
+        "إذا كان المرق كثيرًا فخذ منه شوي، ثم أضف الأرز المغسول واتركه حتى ينضج.",
+        "قدّم الكبسة وفوقها اللوز والبصل المحمّر."
       ],
       "en": [
-        "Fry the sliced onion in oil in the pot until soft.",
-        "Add the chicken, garlic, pepper and salt and stir until browned.",
-        "Add the tomato, carrot and water and simmer for 30 minutes.",
-        "Add the washed rice and cook until tender.",
-        "Serve the kabsa topped with almonds."
+        "Chop the onion and fry it in oil in the pot until deep golden. You can keep some aside for garnish.",
+        "Add the tomato, crushed garlic, turmeric, dried lime (loomi), black pepper, mixed spices and salt, plus date molasses if you like.",
+        "Add the chicken and turn it until it browns and takes colour.",
+        "Add the water and let it cook for half an hour.",
+        "If there is too much broth, take some out, then add the washed rice and cook until tender.",
+        "Serve the kabsa topped with the almonds and the fried onion."
       ]
     },
     "icon": "🍛"
@@ -629,16 +626,18 @@
       "ar": [
         "قطّع البصل والجزر والطماطم والثوم.",
         "قلّب الخضار في القدر بالزيت خمس دقائق.",
-        "أضف العدس المغسول والماء والملح والفلفل الأسود واتركها تغلي حتى ينضج العدس.",
-        "اهرس الشوربة وأضف عصير الليمون.",
+        "أضف العدس المغسول والماء واتركها تغلي حتى ينضج العدس.",
+        "اهرس الشوربة بالخلاط أو الخلاط اليدوي، وانتبه لأنها حارة.",
+        "بعد الخلط أضف الملح والفلفل الأسود وبهار الشوربة والكمون، ومكعب ماجي خضار واحد إذا حبيت، ثم عصير الليمون.",
         "قدّمها مع الخبز وسلطة الخيار والخس."
       ],
       "en": [
         "Chop the onion, carrot, tomato and garlic.",
-        "Stir the vegetables in oil in the pot for five minutes.",
-        "Add the washed lentils, water, salt and pepper and boil until the lentils are soft.",
-        "Blend the soup and add the lemon juice.",
-        "Serve with bread and a cucumber and lettuce salad."
+        "Fry the vegetables in the pot with the oil for five minutes.",
+        "Add the washed lentils and water and boil until the lentils are soft.",
+        "Blend the soup in a blender or with a hand blender. Careful, it is hot.",
+        "After blending, add salt, black pepper, soup spice and cumin, one vegetable stock cube if you like, then the lemon juice.",
+        "Serve with the bread and the cucumber and lettuce salad."
       ]
     },
     "icon": "🍲"
@@ -1251,13 +1250,15 @@
         "قطّع الباذنجان مكعبات واقلِه في القدر بالزيت حتى يتحمّر ثم أخرجه.",
         "اقلِ البصل واللحم المفروم والثوم في القدر نفسه.",
         "أضف الطماطم والماء والملح والفلفل الأسود واتركها تغلي 15 دقيقة.",
-        "أعد الباذنجان واتركه 10 دقائق وقدّمه مع الأرز المسلوق."
+        "أعد الباذنجان واتركه 10 دقائق.",
+        "اسلق الأرز المغسول في ماء مملّح حتى ينضج ثم صفّه، وقدّمه مع المرق."
       ],
       "en": [
         "Cube the eggplant and fry it in oil in the pot until browned, then remove it.",
         "Fry the onion, minced beef and garlic in the same pot.",
         "Add the tomato, water, salt and pepper and boil for 15 minutes.",
-        "Return the eggplant, cook for 10 minutes and serve with boiled rice."
+        "Return the eggplant and cook for 10 minutes.",
+        "Boil the washed rice in salted water until tender, drain it and serve with the stew."
       ]
     },
     "icon": "🍲"
@@ -1609,14 +1610,16 @@
     "steps": {
       "ar": [
         "انقع القمح المجروش في الماء لمدة ساعتين.",
-        "ضع اللحم والبصل والماء والملح في القدر واتركه حتى ينضج اللحم.",
-        "أضف القمح وقلّب على نار هادئة حتى يصبح القوام متجانسًا.",
+        "ضع اللحم والبصل والماء والملح في القدر واتركه على نار هادئة ساعة تقريبًا حتى ينضج اللحم.",
+        "أضف القمح واتركه على نار هادئة ساعة تقريبًا، وقلّبه كل شوي، وأضف ماءً حارًا إذا نشف.",
+        "اهرسه جيدًا حتى يصبح القوام متجانسًا.",
         "قدّمه ساخنًا مع قليل من الزيت فوقه."
       ],
       "en": [
         "Soak the cracked wheat in water for two hours.",
-        "Put the lamb, onion, water and salt in the pot and cook until the lamb is tender.",
-        "Add the wheat and stir on low heat until smooth and thick.",
+        "Put the lamb, onion, water and salt in the pot and simmer for about an hour until the lamb is tender.",
+        "Add the wheat and simmer for about an hour, stirring now and then, adding hot water if it gets dry.",
+        "Mash it well until the texture is smooth.",
         "Serve hot with a little oil on top."
       ]
     },
@@ -1920,13 +1923,13 @@
       "ar": [
         "اخلط اللحم المفروم مع البصل المبشور والبقدونس والملح والفلفل.",
         "شكّل الخليط على شكل أصابع.",
-        "ضعها في صينية مع شرائح الطماطم واخبزها في فرن حرارته 200 درجة لمدة 20 دقيقة.",
+        "ادهن الصينية بالزيت، وضع فيها الكفتة مع شرائح الطماطم واخبزها في فرن حرارته 200 درجة لمدة 20 دقيقة.",
         "قدّم الكفتة مع الخبز."
       ],
       "en": [
         "Mix the minced beef with grated onion, parsley, salt and pepper.",
         "Shape the mix into fingers.",
-        "Put them in a tray with sliced tomato and bake at 200 degrees for 20 minutes.",
+        "Grease a tray with the oil, add the kofta and tomato slices and bake at 200°C for 20 minutes.",
         "Serve the kofta with the bread."
       ]
     },
@@ -1989,13 +1992,15 @@
       "ar": [
         "تبّل السمك بالثوم والملح والفلفل وعصير الليمون.",
         "قطّع البطاطس شرائح رفيعة وامزجها بالزيت.",
-        "ضع السمك والبطاطس في القلاية الهوائية على 190 درجة لمدة 12 دقيقة.",
+        "ضع البطاطس وحدها في القلاية الهوائية على 190 درجة لمدة 8 دقائق.",
+        "أضف السمك بجانب البطاطس واتركهما 12 دقيقة.",
         "قدّم السمك مع شرائح الليمون."
       ],
       "en": [
         "Season the fish with garlic, salt, pepper and lemon juice.",
         "Cut the potato into thin slices and mix with the oil.",
-        "Cook the fish and potato in the air fryer at 190 degrees for 12 minutes.",
+        "Put the potatoes alone in the air fryer at 190°C for 8 minutes.",
+        "Add the fish next to the potatoes and cook both for 12 minutes.",
         "Serve the fish with lemon slices."
       ]
     },
@@ -2500,13 +2505,13 @@
     ],
     "steps": {
       "ar": [
-        "اخلط الجبنة المبشورة مع البقدونس المفروم.",
+        "اخلط الجبنة المبشورة مع البقدونس المفروم والملح.",
         "ضع الحشوة في وسط كل ورقة عجين واطوِها على شكل مثلث.",
         "ادهنها بقليل من الزيت.",
         "ضعها في القلاية الهوائية على 180 درجة لمدة 8 دقائق."
       ],
       "en": [
-        "Mix the grated cheese with the chopped parsley.",
+        "Mix the grated cheese with the chopped parsley and the salt.",
         "Put the filling in the middle of each pastry sheet and fold it into a triangle.",
         "Brush them with a little oil.",
         "Cook in the air fryer at 180 degrees for 8 minutes."
@@ -2690,74 +2695,55 @@
     "icon": "🥣"
   },
   {
-    "id": "egg-mug-microwave",
+    "id": "dates-peanut-butter",
     "name": {
-      "ar": "بيض بالجبنة في كوب",
-      "en": "Cheese egg mug"
+      "ar": "تمر محشي بزبدة الفول السوداني",
+      "en": "Dates stuffed with peanut butter"
     },
     "mealTypes": [
-      "breakfast",
       "snack"
     ],
-    "equipment": [
-      "microwave"
-    ],
+    "equipment": [],
     "allergens": [
-      "eggs",
-      "dairy",
-      "gluten"
+      "peanuts",
+      "nuts"
     ],
     "ingredients": [
       {
-        "ingredientId": "egg",
-        "quantityPerAdult": 3,
-        "unit": "piece"
-      },
-      {
-        "ingredientId": "cheese",
-        "quantityPerAdult": 30,
+        "ingredientId": "dates",
+        "quantityPerAdult": 100,
         "unit": "g"
       },
       {
-        "ingredientId": "milk",
-        "quantityPerAdult": 30,
-        "unit": "ml"
+        "ingredientId": "peanut-butter",
+        "quantityPerAdult": 40,
+        "unit": "g"
       },
       {
-        "ingredientId": "flatbread",
-        "quantityPerAdult": 1,
-        "unit": "piece"
-      },
-      {
-        "ingredientId": "tomato",
-        "quantityPerAdult": 50,
+        "ingredientId": "almonds",
+        "quantityPerAdult": 15,
         "unit": "g"
       },
       {
         "ingredientId": "salt",
         "quantityPerAdult": 1,
         "unit": "g"
-      },
-      {
-        "ingredientId": "pepper",
-        "quantityPerAdult": 1,
-        "unit": "g"
       }
     ],
     "steps": {
       "ar": [
-        "اخفق البيض مع الحليب والملح والفلفل في كوب كبير.",
-        "أضف الجبنة المبشورة والطماطم المقطّعة.",
-        "سخّنه في الميكروويف دقيقتين مع التقليب مرة واحدة.",
-        "قدّمه مع الخبز."
+        "اختر التمر وأزل النوى منه.",
+        "امسح داخل كل تمرة بزبدة الفول السوداني.",
+        "رش عليه ملحًا خشنًا (مثل ملح الهيمالايا).",
+        "أضف اللوز أو عين الجمل، وهو سناك مناسب قبل النادي."
       ],
       "en": [
-        "Whisk the eggs with the milk, salt and pepper in a large mug.",
-        "Add the grated cheese and chopped tomato.",
-        "Microwave for two minutes, stirring once.",
-        "Serve with the bread."
+        "Pick the dates and remove the pits.",
+        "Spread peanut butter inside each date.",
+        "Sprinkle coarse salt on top (for example Himalayan salt).",
+        "Add almonds or walnuts. A good snack before the gym."
       ]
     },
-    "icon": "🍳"
+    "icon": "🌴"
   }
 ]

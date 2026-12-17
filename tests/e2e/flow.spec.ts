@@ -32,7 +32,7 @@ test.describe('pinned lists agree with the independent implementation', () => {
   }
   test('data facts: seed list sizes', () => {
     expect(seedScenarios['lunch-basic']?.expected).toHaveLength(16);
-    expect(seedScenarios['light-meals']?.expected).toEqual(['dates-peanut-milk', 'hummus', 'cucumber-yogurt-salad']);
+    expect(seedScenarios['light-meals']?.expected).toEqual(['dates-peanut-milk', 'dates-peanut-butter', 'hummus', 'cucumber-yogurt-salad']);
     expect(seedScenarios['family-allergy']?.expected).toHaveLength(20);
     expect(seedScenarios['empty']?.expected).toHaveLength(0);
   });

@@ -30,6 +30,8 @@ import './IngredientsScreen.css';
 const CATEGORY_KEYS: Record<IngredientCategory, TranslationKey> = {
   vegetables: 'category.vegetables',
   fruit: 'category.fruit',
+  canned: 'category.canned',
+  bakery: 'category.bakery',
   meat: 'category.meat',
   seafood: 'category.seafood',
   'dairy-eggs': 'category.dairy-eggs',

@@ -10,6 +10,7 @@
  */
 import { useData } from '@/app/DataContext';
 import { useWizard } from '@/app/WizardContext';
+import { INGREDIENT_CATEGORIES } from '@/data/types';
 import { useI18n } from '@/i18n/i18n';
 import type { ResultItem } from '@/logic/filter';
 import { formatQuantity } from '@/logic/format';
@@ -27,11 +28,15 @@ export function ShareBar({ chosen, samplePrices }: { chosen: ResultItem[]; sampl
 
   if (chosen.length > 0 && data.status === 'ready') {
     const list = mergeMissing(chosen.map((item) => item.cost));
-    const buyRows = list.lines.map((line) => {
-      const ingredient = data.ingredientById.get(line.ingredientId);
-      const q = formatQuantity(line.quantity, line.unit);
-      return `${ingredient ? pick(ingredient.name) : line.ingredientId}: ${q.text} ${t(q.unitKey)}`;
-    });
+    // One block per group, in the same order as the ingredients screen. Empty groups are left out.
+    const buySections = INGREDIENT_CATEGORIES.map((category) => ({
+      heading: t(`category.${category}`),
+      rows: list.lines.filter((l) => (data.ingredientById.get(l.ingredientId)?.category ?? 'other') === category).map((line) => {
+        const ingredient = data.ingredientById.get(line.ingredientId);
+        const q = formatQuantity(line.quantity, line.unit);
+        return `${ingredient ? pick(ingredient.name) : line.ingredientId}: ${q.text} ${t(q.unitKey)}`;
+        }),
+    })).filter((s) => s.rows.length > 0);
     const total = `${roundRowSar(list.totalSAR).toFixed(2)} ${t('currency.sar')}`;
     href = whatsappUrl(
       buildShareText({
@@ -47,7 +52,7 @@ export function ShareBar({ chosen, samplePrices }: { chosen: ResultItem[]; sampl
           return contains.length > 0 ? `${name}\n   ${t('dishes.contains')}: ${contains.join(t('dishes.separator'))}` : name;
         }),
         buyHeading: t('detail.buy'),
-        buyRows,
+        buySections,
         nothingToBuy: t('share.nothing'),
         totalLine: `${t('detail.total')}: ${total}`,
         notes: [t('notice.allergy'), ...(samplePrices ? [t('results.sample_notice')] : [])],

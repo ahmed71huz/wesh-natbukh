@@ -50,7 +50,7 @@ describe('message and link', () => {
     people: 'P',
     meals: ['One', 'Two'],
     buyHeading: 'Buy',
-    buyRows: ['Onion: 300 g'],
+    buySections: [{ heading: 'Vegetables', rows: ['Onion: 300 g'] }],
     nothingToBuy: 'Nothing',
     totalLine: 'Total: 3.00 SAR',
     notes: ['Check labels'],
@@ -66,7 +66,7 @@ describe('message and link', () => {
   });
 
   it('says there is nothing to buy instead of an empty list', () => {
-    const text = buildShareText({ ...base, buyRows: [] });
+    const text = buildShareText({ ...base, buySections: [] });
     expect(text).toContain('Nothing');
     expect(text).not.toContain('Total:');
   });

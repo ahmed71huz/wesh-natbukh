@@ -53,7 +53,7 @@ export interface ShareMessage {
   people: string;
   meals: string[];
   buyHeading: string;
-  buyRows: string[];
+  buySections: { heading: string; rows: string[] }[]; // one block per ingredient group
   nothingToBuy: string;
   totalLine: string;
   notes: string[]; // allergy warning, sample-price warning
@@ -61,8 +61,8 @@ export interface ShareMessage {
 }
 
 export function buildShareText(m: ShareMessage): string {
-  const shopping =
-    m.buyRows.length > 0 ? [m.buyHeading, ...m.buyRows.map((row) => `- ${row}`), '', m.totalLine] : [m.nothingToBuy];
+  const sections = m.buySections.flatMap((s) => ['', `${s.heading}:`, ...s.rows.map((row) => `- ${row}`)]);
+  const shopping = sections.length > 0 ? [m.buyHeading, ...sections, '', m.totalLine] : [m.nothingToBuy];
   return [
     m.title,
     m.people,
